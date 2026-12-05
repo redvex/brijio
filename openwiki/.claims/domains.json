@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:e69cab1553e5cfd339d9a305d554a04e3500774ec6fa9058a6fae91c26884014",
+  "claims": [
+    {
+      "id": "claim_8da696042c1746dcba4bd21f0fdafc30",
+      "statement": "packages/shared owns the canonical protocol shapes (WebSocket envelope, auth/presence, browser capabilities, tab listing, uploads, downloads, fetch) and the shared BrijioBackgroundController; protocol definitions live only there and must not be duplicated in servers or extensions.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L110-L116",
+          "version": "repo-lines-v1:sha256:311b5d04dc6cc8f98fc8a7884f74198dad0187218ded597f308e8adf791db3ac:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODcxMzE5ZjkwYzI4MWJjZDlmMGMxNGRhZDc4ZDFmN2MyY2E4NDVjNzYwYWRkNjU0NjIzMWMwNGYzOTE3MTdhMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjNiNjRkYzdiOGZiNzIxM2UyNzMwNzgxOTNhOWNhMGE2ZTNiMjVmY2I4MjFhNTA2ZDQzYzM2ZTEyY2NiNjEyOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTBhYTg1NGY0NDZjMGU0MjYzMzM5OWY5MWRkYmE4YWMwZjBlOGM2ZDcyMTkwNTk2MmNjNmNhZDZkNzliZTUwMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjM3NzcxZmJkMzY0YTRiNDU3MmYzNWI2ZmM1MGVhNTNkNDQwMDQxZTM0NzYyNDZiZTFhNjY1YTM1ODg2NGI0MiJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1-L40",
+          "version": "repo-lines-v1:sha256:fbadabe714fbd9b77ce0c9aa274d8f8240d5b217e61d21671506e29e608ba9f9:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MjAwOTY0YTk3ODYzNTUyMmIyYWIwOTBjNjUwNjVkOGVmOGU4NWM0NzMwYmIyZWIwNDYwZDM0YzY3N2RkYmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEwNDk5YjIwM2YzM2E3MTk0MGVlN2I3MzA0MjlhOGVlYjM5OWI1NzgyN2Y5ODU2NzcxZDVjMTg1YWVkODhiMTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUwNmFlMzg4MjM0NDMwYzE5OTgxYmRkMmRlYWY4Yjc2YjBiYWMzOTNmODEwNGFkYjU0ZTE0YjhhOGE4NzVlZDYifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/index.ts",
+          "version": "repo-file-v1:sha256:d77b9a3749a19ded81f80482377b5b0bba2345a7350c90d61c357b00ef42ee6e"
+        },
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L1-L80",
+          "version": "repo-lines-v1:sha256:1a60d525fd7ed00ffb338ec78159a55a9ad07fabbbe85267ff93675d1024d55c:eyJzZWxlY3RlZExpbmVDb3VudCI6ODAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyMzM2OGUzODZlNWYwNTE4M2EwYzRkNzE1NGE5NzAxMjU5OGEyZThkOTJhMWJjZmI3MGRjZmJmZjkxODRhNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4ZTAyZWZhODE0NTVjOWNhMDc2YTVhYTllODkzYmNlNDQwNmFkMmRkYTA5OWU1YmE0N2Y2YzRiZjAwNjFhZGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM5ZDg1NjQyN2M2YzNmYTRiNWIxNjFjOTQzZGNhODFjYmE1ZjE2MGQ5N2I1YWQzMzlhMTU0ZGQ2MmE0NDM1NDUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_44271f14533f4b9eb0b7e329756d3938",
+      "statement": "servers/websocket owns relay authentication, presence, and routing; it authenticates both sides with the pairing token but routes messages without needing to inspect payloads, and presence is runtime-only and lost when the socket closes.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L110-L116",
+          "version": "repo-lines-v1:sha256:311b5d04dc6cc8f98fc8a7884f74198dad0187218ded597f308e8adf791db3ac:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODcxMzE5ZjkwYzI4MWJjZDlmMGMxNGRhZDc4ZDFmN2MyY2E4NDVjNzYwYWRkNjU0NjIzMWMwNGYzOTE3MTdhMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjNiNjRkYzdiOGZiNzIxM2UyNzMwNzgxOTNhOWNhMGE2ZTNiMjVmY2I4MjFhNTA2ZDQzYzM2ZTEyY2NiNjEyOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTBhYTg1NGY0NDZjMGU0MjYzMzM5OWY5MWRkYmE4YWMwZjBlOGM2ZDcyMTkwNTk2MmNjNmNhZDZkNzliZTUwMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjM3NzcxZmJkMzY0YTRiNDU3MmYzNWI2ZmM1MGVhNTNkNDQwMDQxZTM0NzYyNDZiZTFhNjY1YTM1ODg2NGI0MiJ9"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L1-L60",
+          "version": "repo-lines-v1:sha256:8f855d20702ae8ac1f54bad2a95e7e10c1c1b02d6c9995285c210d2d8b9c7483:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwODVmNTEzMTBkZWFmOWMzMjk0OWUyYjgyZGM0YzNhMjM1ZWVkNWI2ZWU5NWIwMmFlN2EyMTcyN2U5NTVkZmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiZWUxZDBmZTk5YzY5ZmZiN2NmZTA2NWRhYTNjY2FmZWU1NDI5M2ZiNWFjOTZkYWMyOTMzMjNkMTU4YjhhZmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjODYzODc2MjE4OTI2NDBhMjUzMmMxZWIwNDBiZWMzY2JhMzE4MGRkMjcyYjdiY2NjN2Y4ZjMwNmQ5ZmNhOTUifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/index.ts#L1-L15",
+          "version": "repo-lines-v1:sha256:e0f6605a7e1def495322c60b48db3217cea305f32ac47b42db2662db837a1240:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzYTZhZjc0YjUxYTVlZDZjNzI1ZjllNGIxN2VkYzdiNzkzYjg4NGZmZTY2YmVjNjg5ZjkwYjljYTdlOGYxMDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwM2NmYWIzNjhmMDM1ZWFlZDY5ZGRmODMxMzhmY2VhYTI0OWUwYzRhY2MzZWFkYzdhZTE4MjcyNDcwZmI4MjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L1-L40",
+          "version": "repo-lines-v1:sha256:20469389b82cdaed454b4724e7d4666553ccbd7523c72e9d64a08d8d693685ba:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3ZjI3M2I4MTQ2ZmM4NjZiZDE2NzM5ZTVmZjBlYjc0MzJjZGFiYzIyY2E3Mzg5MGMzNTNlNjlmNDNmMGM2YjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3NmFkMGEzNTg3ZjQwOTIxMTNjNTJkOTc4ZDU3M2RkMDg3Yjg1ZDA5MGE1Y2JmZTAxMmNjNGMzMmZhMWU2MzMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_34e63ffe14054ed2ac548f7403020ae1",
+      "statement": "servers/mcp owns the agent-facing MCP surface: tools, resources, prompts, skills, the HTTP server, daemon, doctor, and demo site; it reaches browsers through the WebSocket relay and returns structured results.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L110-L116",
+          "version": "repo-lines-v1:sha256:311b5d04dc6cc8f98fc8a7884f74198dad0187218ded597f308e8adf791db3ac:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODcxMzE5ZjkwYzI4MWJjZDlmMGMxNGRhZDc4ZDFmN2MyY2E4NDVjNzYwYWRkNjU0NjIzMWMwNGYzOTE3MTdhMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjNiNjRkYzdiOGZiNzIxM2UyNzMwNzgxOTNhOWNhMGE2ZTNiMjVmY2I4MjFhNTA2ZDQzYzM2ZTEyY2NiNjEyOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTBhYTg1NGY0NDZjMGU0MjYzMzM5OWY5MWRkYmE4YWMwZjBlOGM2ZDcyMTkwNTk2MmNjNmNhZDZkNzliZTUwMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjM3NzcxZmJkMzY0YTRiNDU3MmYzNWI2ZmM1MGVhNTNkNDQwMDQxZTM0NzYyNDZiZTFhNjY1YTM1ODg2NGI0MiJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/package.json#L1-L51",
+          "version": "repo-lines-v1:sha256:fb05f369ae4a742448dd044462e41529fa6a4a63727b9ee16c43bf05b941a9f4:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2ZmIwOGZkYTFhY2I5NTdiNjExNmJkMzc4MTFhMWZlNDFhMDE2MTFjMDYzMWVkYmY3ODZkNjg4OWEyN2E1NWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts",
+          "version": "repo-file-v1:sha256:21c772698ff263dad4bfdabb0a52096b5a8d749a6010dfe66fd6d0326ab5b758"
+        }
+      ]
+    },
+    {
+      "id": "claim_8aadcd6e698546eaac5faa2000775232",
+      "statement": "clients/extensions/chrome and clients/extensions/safari are thin adapters over the shared BrijioBackgroundController; they wire platform-specific message handling and manifests while the controller owns connection state, approval, timeouts, and action orchestration.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/background.ts#L1-L40",
+          "version": "repo-lines-v1:sha256:a2c153f30a33a20ff84263c1b9d6f189b4b6a6684be42cad5f02de6060bb96eb:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MjAwOTY0YTk3ODYzNTUyMmIyYWIwOTBjNjUwNjVkOGVmOGU4NWM0NzMwYmIyZWIwNDYwZDM0YzY3N2RkYmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyMzIxNTUyZjY2M2VkZmJhNjc4NGE5NmQ4MDZhYTEyYWYyZWI2MTBmZDY4MGFjM2E2MWJmZjA4ZDNlODE0YjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE4YWNjNWM3NmMwNDQ0ZWU1YjU1ZjQxY2FiY2NiYzRkZWFlYmU1YjQxZmRjMjY0NThlNzFkODJlZTgxMDQ0MDUifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/package.json#L1-L24",
+          "version": "repo-lines-v1:sha256:9efe4448a67a3245dd38dab21dd8fbf6d22036fcc879ad8101f4942a2989315a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2ZmIwOGZkYTFhY2I5NTdiNjExNmJkMzc4MTFhMWZlNDFhMDE2MTFjMDYzMWVkYmY3ODZkNjg4OWEyN2E1NWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1-L40",
+          "version": "repo-lines-v1:sha256:fbadabe714fbd9b77ce0c9aa274d8f8240d5b217e61d21671506e29e608ba9f9:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MjAwOTY0YTk3ODYzNTUyMmIyYWIwOTBjNjUwNjVkOGVmOGU4NWM0NzMwYmIyZWIwNDYwZDM0YzY3N2RkYmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEwNDk5YjIwM2YzM2E3MTk0MGVlN2I3MzA0MjlhOGVlYjM5OWI1NzgyN2Y5ODU2NzcxZDVjMTg1YWVkODhiMTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUwNmFlMzg4MjM0NDMwYzE5OTgxYmRkMmRlYWY4Yjc2YjBiYWMzOTNmODEwNGFkYjU0ZTE0YjhhOGE4NzVlZDYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5bdc54606ea14c45bab4ac01f615ff57",
+      "statement": "clients/extensions/firefox is placeholder-only, containing just a README reserving the client boundary; Firefox packaging, permissions, and user-control behavior must be designed in a separate ADR before implementation.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/firefox/README.md",
+          "version": "repo-file-v1:sha256:65e3e3edcf91af5aaea5cf54c92515cf4105807fa85218baeaf5662e50bc0eda"
+        }
+      ]
+    },
+    {
+      "id": "claim_97f5fb2fbd2c4500b57e2ad13c37e641",
+      "statement": "Cross-layer changes follow the path from AGENTS.md: shared protocol -> WebSocket relay -> MCP surface -> shared controller -> Chrome adapter -> Safari adapter -> integration tests, updating the protocol or ADR first then relay/server then browser adapters.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L120-L128",
+          "version": "repo-lines-v1:sha256:d7956f30a288d0da36749276753cd9cc5577bf0bc7754a3c062871d6dd6f8841:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTQxZmE0YmZlOTZkNTk3MDgyNzU0YWIzNzBhMjZhN2U3Y2Y2NDBlYWIwOTcxYjFmNmY4MjU5MjMzYmJhYWJlNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjM3NzcxZmJkMzY0YTRiNDU3MmYzNWI2ZmM1MGVhNTNkNDQwMDQxZTM0NzYyNDZiZTFhNjY1YTM1ODg2NGI0MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjFlNDRlYzFkMWIzZmM0YzNmNjhkMTkxYThkYTRiMWQ0YjA5OWI4ODA1NDYxMzk4NThlYzk1ZjUzZjE4OTdmOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_23a89aa9398b485d994472a69b8ef47c",
+      "statement": "Product and business framing is owned by README.md, docs/project/POSITIONING.md, docs/project/CAPABILITY_MATRIX.md, and docs/project/ROADMAP.md; the capability matrix is the canonical product contract for capability and support status.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L16-L28",
+          "version": "repo-lines-v1:sha256:259dafc62ee534879f78f50ef8dbc100e69e73eb920df75474dc9220309ba4cb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjMDZlODExMmVhYTU2ODhlZDM1YTQ5ZDU2NWQxYmE0MzU3MzkzODUwNDNkZDZlZTQ4MTYxNjEwMDMxOGQ2ODAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc5ZTA5MDNhY2ViZjliMjE3Y2MxZTRmMmEyMDNhMTgwY2JiZmQ1ZmQ4N2QzYmNjZWFhNmY5OTZlOGMxNzNlYmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE3ZWEwZTBhYzMyZjZiMjk3M2JjMDViYTVlMjlkYzE5MWQ4MGQ4ZDlkYTI3ZmQzZTQ5NTNkM2VkNDZiYTNjODUifQ"
+        },
+        {
+          "resource": "repo://README.md#L1-L15",
+          "version": "repo-lines-v1:sha256:896413d074dbf06c6209756ef5976e1bb27d9607f33a1176326e203e20d2b1f2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxZGE3MTFlYTA5ZDY2Mjg3MTc0MDE3YjMyODVkNmVjM2VlNTRlNGFkMWU4ODI3MmVmNjk5OTljOWYxZjdhNWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhMjRkMDMwZTUyY2NlMzFhNTQwNDY3ZjAyNDQzNjJkNDg2ZDQ2OThhYmZlMzE4MjkxMjUyNmYxZDIyYmE5NDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEifQ"
+        },
+        {
+          "resource": "repo://docs/project/CAPABILITY_MATRIX.md#L1-L40",
+          "version": "repo-lines-v1:sha256:bc2bca42b3cc9f35695a0ba4f2629aa193111bed064854518131bffbe76522e4:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1ZmQ3ZmM4ZjgxMzBjMTYxMDMyOWMxOTdmNzY5NTlkOTNiNTg5MDBhZTAyZTg3YzdmYjRiY2VhYzE3NjgxNmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU0OWI5NGQ5ZDc3Y2NmNzAzMWNhZDhhMjgwZTM2NzZkMjhlMGUwNmE5MGE0NjM5YzNjZTQxZDIxNTY1NGQ0YzgifQ"
+        },
+        {
+          "resource": "repo://docs/project/POSITIONING.md",
+          "version": "repo-file-v1:sha256:ba42706a28df132df19f8ae08d8bb0a3e15d39c03f19aabad4e9fe5696602e85"
+        }
+      ]
+    },
+    {
+      "id": "claim_f01afd9ea0d949a3aeb1e2679c869a59",
+      "statement": "Security and trust documentation is owned by docs/security/THREAT_MODEL.md, docs/security/TRUST_BOUNDARIES.md, and docs/security/SECURITY_GUARANTEES.md, defining trust boundaries, guarantees (no cookie/credential export, no cloning, no continuous monitoring), and threat mitigations.",
+      "evidence": [
+        {
+          "resource": "repo://docs/security/SECURITY_GUARANTEES.md#L1-L60",
+          "version": "repo-lines-v1:sha256:47206b1c0fa1b41b27708bfd78f199b50e46738d1b523910aeceb19c8e141caa:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViYjI4MmY2NTBlNjM4MTNjMjY2NjdmODYyNWJhOTVmYjM1M2FjMDQ0Yzc5NzIxZDU2NzA1Y2I2ZTU4OGY5NzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYwYTU0ZmM3ZjVkZTI5YTI5ZjIzNTkyNGVmNjk0YzI5YTk1NTkxMWNmOWE0ZDRlMTg4MjYyODNkNjE3NTQ5ZDgifQ"
+        },
+        {
+          "resource": "repo://docs/security/THREAT_MODEL.md",
+          "version": "repo-file-v1:sha256:3834ef41b7cfab6d8f74090137951457198afb0a14be8c7e2f80b629dbc08e4e"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L1-L60",
+          "version": "repo-lines-v1:sha256:8f855d20702ae8ac1f54bad2a95e7e10c1c1b02d6c9995285c210d2d8b9c7483:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwODVmNTEzMTBkZWFmOWMzMjk0OWUyYjgyZGM0YzNhMjM1ZWVkNWI2ZWU5NWIwMmFlN2EyMTcyN2U5NTVkZmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiZWUxZDBmZTk5YzY5ZmZiN2NmZTA2NWRhYTNjY2FmZWU1NDI5M2ZiNWFjOTZkYWMyOTMzMjNkMTU4YjhhZmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjODYzODc2MjE4OTI2NDBhMjUzMmMxZWIwNDBiZWMzY2JhMzE4MGRkMjcyYjdiY2NjN2Y4ZjMwNmQ5ZmNhOTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5ae7c3bdc69647b3b8b7396dcae5704f",
+      "statement": "Design history is owned by ADRs in docs/architecture/decisions and completed feature/operational explanations in docs/artifacts; an ADR is required before implementation for new product capabilities, cross-package protocols, architectural boundaries, auth/privacy changes, browser routing/lifecycle semantics, or materially new dependencies.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L52-L69",
+          "version": "repo-lines-v1:sha256:c79396e421658416ea617203efce297efc18ff938b82bc886db12c7d4faa7807:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5ZGNiZDAwMWZlYmQ2YjMwZjJkY2E5ZDRiYjgxZTNmMDJkODhmN2M2MzAwYzRmZDllNzY2ZjQyOWMzN2VlNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgxYzg1YjdiMDEzYmIxNzQ3OWMxMDZlOTExMjkzNGUyZTczZGFlNzU2Njk4ZTBiNDBiNmI0NDU5ODkzOGFjYTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk0NTU3NTgwNmIwZGJlNzNmMDE2OWZlMDI0MmVkYTEyNTI5ZGY3ZjRiYTEwZjQyMzBmOGQ0MmRiNzdlOWI1MjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjYjZjZDRlOTNkYmZhOTJjOThhNzljMDIxMDVkYWQzYTAwNGViMWQ1NTI1ZDliM2M5NzljZWQ4Nzg0MTE2MzcifQ"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0001-initial-project-skeleton.md",
+          "version": "repo-file-v1:sha256:3047a4c4fb38db20d28dd30587a2d9560dcebd45788874400d1d065ece03701a"
+        },
+        {
+          "resource": "repo://docs/artifacts/first-mcp-page-context-resource.md",
+          "version": "repo-file-v1:sha256:3c309969eee372943a71c03a87121d6d251b4278fdd491a9ac396295cac53f00"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-05T16:49:17.919Z"
+  }
+}
