@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:0149ca53b28c445d08cd81501120632b2356b3fb9a4d54d32755f0ca6c1e6da2",
+  "claims": [
+    {
+      "id": "claim_9fbfe967c6fe444ca09d8dd9a5ac7adc",
+      "statement": "read_current_page implements progressive disclosure: it always fetches and returns the structured PageContext first, then optionally fetches 1-based readable content chunks (maxContentChunks default 1, capped at 10; startContentIndex default 1) only when includeContent is true, the chunk budget is > 0, and context.content.available is true; it reports nextContentIndex for continuation and returns invalid_tool_input for out-of-range maxContentChunks (0..10) or non-positive startContentIndex.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L123-L163",
+          "version": "repo-lines-v1:sha256:27b52fcb54a3559d93a021cbdb8c00d8885eb143f9093959792810d006899b32:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4OTRmOTIyMTEyMzNlMjExOGQ5OGJmMmNlMWFiY2IzMTI1YmQ1MTAwM2UzOGIxMjRjOGQ2YTcxZDZiZWI1MzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2MjY3OTM1ZmM2MzM0NjVkODQ4YjQwYTRlZDY5NjdlN2I3YTMyM2Y4MWNkNTNjMTEwYWUyMTAyOTY4N2FhMTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhmNmM2MzcwZTcyMjQ3ZDczYjJlZTBjNjJmZDM4M2E3MWYxYzg3MGIyMDQ5MzliZTVkZWRhMDRjYjQ0MDVjZmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhNzY4NmQwY2E3ZmExNGM3Zjc1ZDUxZjIxODk5ZmY1MTAzODc0MDgxZmIzNTc5ZTk0ZmZkMjM5ZTFhMjk1ODkifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-reading-tool.ts#L58-L150",
+          "version": "repo-lines-v1:sha256:51c93fb48a3b1cfd3dfe0f8adeff1710510079a6e754579b6e9231a1af7cfd95:eyJzZWxlY3RlZExpbmVDb3VudCI6OTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjMGIzYzJhYjk4NDg5MGE4MjJlNmZmNWMwYzk4NGZiNzFiZjY0ZmNjM2Y1MTkyNWQyYTQ3NzMxYjMwMTg1YWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxODViMWUyNzgyNDg5MzYyY2Y3MWYyODg3NWM3NThkMmNkYTk5NjEwYjQ1M2E5NjMxYTVmNmQ3Mzc3M2FhMDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAxNzRhOWEyZGEzZTY0NWJkOTUxMzRiNmZkZGIwODQ1OWQwNGUxZjBjYTY5YWIyNTIxM2VkZjRkYjJiNjVhMjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFmMjY0ZDVjMjQ3YzYxNTg1Mjk5NDM5YTY3MGJjZTc0OGQ0MmRhNzI4NGEwZWIyZmQ2YjEzMTg3NDE0ZTg2ZmUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c522f19c6c344fd0b923968a1073b30f",
+      "statement": "chunkReadableContent splits readable content into byte-bounded (UTF-8) chunks using 1-based indexes, splitting on blank-line block boundaries and only falling back to character-level splitting for oversized blocks; index below 1 or past the last chunk throws invalid_index, and each chunk reports truncated indicating whether more chunks follow.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/page-content.test.ts#L40-L60",
+          "version": "repo-lines-v1:sha256:a605ced4814002169197089f4d55ba05e2094e47ac1645e226c5184b51b87c1c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiODkyZGYwZWE3N2Y3OTAwNTQ4OTM1N2JlNmFkNTUyMTRkZWZiZmEyZGIxOTc3YTllYmZmM2JlN2IwZjMyYjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgxZTEwYTM5OWI0MmI4ZWQ4Zjc0MzdlYjliNThjZjE4ODhlYzcyNjVkNzI1N2Q2NDlhZTZiNjMyOWM4YjJkYzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1MGIyOTVkZTU4ZTZjMjJhOWEwNGJhNDYwOGY1MmU3MWM4ZTkyZWQ2YTI1ZWUxYTk5NjhiMTVlZjI4ZWNjODkifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-content.ts#L23-L66",
+          "version": "repo-lines-v1:sha256:dced877932e7abaecbc5ce872e669fec07c5bfc706f8d74e6e3b21667021f380:eyJzZWxlY3RlZExpbmVDb3VudCI6NDQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4OGNlOGFmZDg5YTRlODQ2MjkzN2Y1MWY0NDUzZGU2YjI2NmVkZmIyMjU3NmVhNDIxMDg3NWQyOWQ0YmNlYWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkYjM1YTA5ZTY4MzJiYzg2NWI0YzljM2FjZjY0M2UyNzc2YTA4ZTY2N2Q5M2VhYzdkZWI5OTczNzQ2YTg2NTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4YWZiZDljOWI2MzljMzExYjM3M2UyZDc4NjgyNjQ1YTdiZDg0ZGRiNGEzMjc4OTQ3MTczOTVjZmU4NTFmNWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZGNhMmM2M2IwOWY4NDQ1ODUzNmE0NTI3NzNkZWRkZGNiYTk1ZTY1YWY0NzY5ZDhmYzgzZTFhNzIwZTk3YmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3e6bf25836f14d9581df54a977c9b7e1",
+      "statement": "pageContextId is a module-scoped pageContextVersion counter in content-handler.ts incremented by a pageshow listener registered by the content-script entry via registerPageNavigationListener (stored on globalThis to avoid duplicate listeners on re-injection per ADR 0043); extract_page_context stamps the response with the current version, and any action request whose supplied pageContextId differs from the current version returns a page_navigated error with a StaleContextDetail (kind: page) before performing the action; omitting pageContextId skips the check.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/content-script-entry.ts#L340-L345",
+          "version": "repo-lines-v1:sha256:fde107310ae43c832aab493aabdaf4a87e4f990c31f549a0ebb1e9aefd98f0f8:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU2YWMzYzZiMDllOTI1ZmYzMzgzYzU4M2VlNGUxYjQxM2QxZDVmNmYwMDFiMWJlNDhhMjhkNGMwM2UwM2RmYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTQyMDkwNTg4NmE5NTMwMDMzYjgwZDdmMGFjNTE2YjA2ZDE0N2RlOWM3ZmZkYTljOWE4MzBhZjY1MjAyMmRlNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDZhYjg1MDVhZGJmNjc1ZDdiNDRmNThjOTZkMWQwNWVmY2Y4MjUzYTI5OWU3NWQwZDI2OGE5OGQwNWRhZjVlYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDJmYjUwNTMzMjQ0MDQyZDNiMGU2YTIzZDNlNGMyNzZhZTk4NzI3ODg3NmM5MWY1NjQwMTkwNWY1MDgwZTc4ZSJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/content-handler.test.ts#L1365-L1388",
+          "version": "repo-lines-v1:sha256:9d0dda20803f8f6723fdc6008f59f34eb2f86a6b747e1c49456f1074d461b208:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0MmVhYzU1NTE4NjU2ZDU2YzNkNWUyOWU0NzQwMzhlYzViNDllZjQ2Yzk5ZGFkYzI2ZTZhNTQ0NzRhZjI4MTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhNDVmMGU1NzhlMGJmMzgxODVkYzQwNTk1YzQxNTAzY2Q3NzYyMjMxMmFkYzE5NDJkYzVhYzQwYjY4ODYwMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxZTc5MjIxNDFiNTllNWY2ZDk0NmY1ZTRlYzA2YmE5NWY5MTg0YTIwOTQxMTIwMDg0MDUxMTYzMzgxMzgyZDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk3M2Q0NjE5YzcxODIyNzQ2YjFmNDFlZTYxMTdjNDJhOGJiMmYxYzJjMmUwYTI1MjkwMTgyYzk3NDA1Mjc0ZTUifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/content-handler.ts#L178-L224",
+          "version": "repo-lines-v1:sha256:6ebff64eaafc3d864844f3772f8d1c6a08d33e803ad39d5f21a34f869e952a9a:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxMjk0N2M5NDZkYWMxYzQ5ZjVhZDdkNmNmZjUwN2E3OGM1ZGM1MzYwZTE4NjIwMWQyMjkxZWUxMmUxMjczYTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkOTA2MTM3MDQwMTU1ZDM1OTc3NWUyNDBlN2NjYmNiNGFmMWU0NDk4NWMxOGM0YWQxMWFlNDVhN2E4Nzc4YjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk0MDY5MWRjZDJjOGFmYmE4MTNjZWVlMTBjYWIwMjAyOTE4Y2RmOWIzYjQzYmYyNGU2OTdjYjQxZjg0NjYwNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJkMTRiNTE0ZDdiODE0MzA3MDI0ZTVhMzViYWRiMTgyYzJjZmQ5YzcxYTRlY2M5M2RlOGRmMzU2ZjUzY2U0MDMifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/content-handler.ts#L30-L73",
+          "version": "repo-lines-v1:sha256:58de422455648932097fda4885e59024dc259d0fc5151a30bb33e577fb7236e6:eyJzZWxlY3RlZExpbmVDb3VudCI6NDQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1Yzk0NjJmZGU1OTliMmFmMDY1MTc0ZmZmOWZjMzk0YzE0Y2VlZDUwNjgwMzA0YTkwYmE2NTM5OGM5YzRiMzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ2ODY4Njc0ZTE4Mjg5OGZjNDgxMGE0ODMwZWFhYjUxZjI2ZDY5MTY3MDY2NWE1MjgwMjkxYWIzNTkwMDJhNDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc3ZTVjMjgzNzM3ZDM3YmYxZWY5Y2QwMTU4OTVlNDVkYTU0MTBhNWRhNjk3OTYwNzEwOWM1NjA0ODIxOTE4NWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a63a7a01263849afa68833e8a2109fac",
+      "statement": "visibleContextId is an FNV-1a hash (ctx_<8-hex>) of the safe visible form state (label, type, required, requiredSource, disabled, readonly, sensitive, valueState, filledBy, checked, multiple, option selected/disabled states, validity reason) computed by computeVisibleContextId; action requests whose supplied visibleContextId differs from a freshly computed value return a stale_context error (kind: visible_context, reason: visible_controls_changed), and this check runs after the pageContextId check so navigation is reported first.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/content-handler.test.ts#L1715-L1760",
+          "version": "repo-lines-v1:sha256:7aeefeec4faa0de1409f022f8db6e155aabe5d77b66b8b084b6b94e4e826fb7e:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlZDFjYjhkZDgzZDliZDFlYWU3M2MzMGU3ODVlNWRmNWNhM2QxMjI2ODU4YjlmNjk5N2NlNGU0YzdmOGVlOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxYjQwMDU2ODZkZTU4ZTg3Y2YwM2FmMWI1YjdjZjZiNTNhN2FkNTU0MTZhYzQzYmVhNWFmZThlY2UwNjJmZmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMxZjI4Mjk4ZGM2N2RhZTA3ZjU3NDFjYWEzZTZmMzhjMjJiYjdkMTFiNmQ4NjFkZGJmNTU2OGNiODk2NmQ0YmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMwYzk2YTc3NmM5N2ExNjA3YzkyMmFhOWQ4NjVlN2NmNmI4Y2Q0NjBhMTA1OGJkMGI4M2U1OGRjMDBkZDMxNTkifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/content-handler.ts#L202-L214",
+          "version": "repo-lines-v1:sha256:cddaaf2f1c72fd65e9282f003d6c67bb592564316a3f598fc03ee6b44470f847:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlYTA2NTY5N2JhNjI1NmI5NmMxNDZjZDAwN2E1YjJmNjI2MjA5ZTA5ZjkzNThhZDA0NzI3MzVmMDg5MGNjMDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU0NjQ2MThmYTc0NWY0ZmYzYTU4MWZlODcwNDYxNzU1ZjU0ODhhODg5M2NkNWE2OTE1YmNiODE5ZmNhZGM3YWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA0YjlhMGIxNmI5OTEwYmFhNWQwYTRkY2FmZjhhNjBjNDI5NjMzYmYyYWUzY2JhY2M4MjAyOTA3NTgwZDEwY2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE5OGUyYzRhMDVmN2U4MjAwMzE5MzBmZjBhYThmODhlM2I0YTY0NmZmYTkzNjI1NDQ1YmM1MDRlZmFiZDlkZTUifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-context.ts#L215-L240",
+          "version": "repo-lines-v1:sha256:36894567203b409e80717e1063c75e4a3659554627d3426b70d41797e5fb375c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4ZDE4M2ZlNGNkYzEzNjhlZjdlYzRiZDE3YTRmYmRjMmMxNTA0YzMwNjM2YWVjOWUwNWZkNWMzZTExNDEzYTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkZGRlMjIxZmUwOGY3NmY0NTY5ZGJkMjU3YTM2MzA4ODBkMmZkODk0NmU3YjM1OTk3NTQ2MTcwZDBhNTZjM2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwNDgwYmI2NGQ0ZTg5ZTFiMTFkMjc2YmMyYjc1MGM1NTY2NTM3MjZlZDljYTMwMjc2MmUxZDFhNDI1MWJjOTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhiODcxYzMzM2RlMTg4MzUzNDhkODI3OTllMjkwZTNiZDMwYmQ1MjQ5MzY1ZjY1NzFkOGJjYjYwZDMzMzgzNjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b9983f8ed7df4edf8e43863c69e35612",
+      "statement": "Structure entries (links, actions, forms, form controls, editables, headings, landmarks, images) receive per-read positional ids of the form bb-N (1-based index within their visible sibling collection) from createId; these are short-lived targets passed back to action tools, not stable DOM ids, and target resolution re-queries the same selector lists by position (e.g. findClickTarget uses a[href] or ACTION_SELECTORS filtered to visible, non-disabled elements).",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/content-handler.ts#L1201-L1268",
+          "version": "repo-lines-v1:sha256:17b061ef7deb7afb62b6636612afe0b64d415aa7d7537151b11abd76ec05a1ac:eyJzZWxlY3RlZExpbmVDb3VudCI6NjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkYWUwNTczMDdmODAwNDZiNWUxZGFlZDViNGE2Njg2NTZjM2ExODc3OTVhZTY1ZjI5OTQ1N2VhY2M2OWYxY2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4NmRhZmVkZDc5MTgyZDE5M2NmMDk2NmMyYzk0NTQ4OTI5ZjNiNTcwYjMxYTE5NWYxYmE3ZDQ5NDFkYjkwMmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcwYjJlOGM5NTg5NGIxYjBhOWIxMjE3YjgzYzQxNmI0MzU5YTA4NDJhZDZkOTNlNDc3YWQ3MjZlYzBjOGFlNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEwYTY2YTJjMTU5NWJkYjlkNGVmZjFjOTVjMGFhZmU1NjViYmQyOGNlNGFmYmY2MzFiZGI5NzdiZTY3MjliYTgifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-context.test.ts#L31-L48",
+          "version": "repo-lines-v1:sha256:8823c8fab883b77363a5661d772daa1009652ac91c0bf771b63960f128b9e77f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiNTUyN2RjZDc2MTlmMWNlYWRiN2EyYzA1ZTI4NWY0MWQ1ZWU2NTdiZTdkYzdkN2RiN2JiMTkxNjkyNTBhNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0Mjc0YThiMjg1MDlkNDY0YjU0YTlmYjBiODkxNDE3N2IwNzg2MjlhZDE1NDRhMTM4ZmY1MWEyZjJkZDk1NjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU3NGMwYmQzMDBhMDdhZDU5MzhhOTIxOTg4ZDU4ZGQ3ZmZhNDJhOGFjYWMzZTAyNDFkMzdkZmUyYWIyNDZjNjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2NzhhOWZhNjNiNTBmMDJmNmNiYzFlYTk2MjJiNWMwODFhYWY3Y2Q0ZmVmZjM2ODJjYTFmZDVjNGJjNmI5MDYifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-context.ts#L28-L62",
+          "version": "repo-lines-v1:sha256:53213446d0b6fb9d903737051f1637174873276970eb6ed6fd7da77941e167f2:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3MmQwODBiOTMxNzAyNzgzYjUyMjI0ZmQzYTJkNDVhN2IwMDFiOGQ3NmQ4NGFkYWY0YjNiMjdhZjFlNDc5OTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiMTQ5OTQ1MTJlMDRmOTZlNWEyZmNjMzcxMTMxZWZhZDE0OGRmZTIyZTQzNGYwMzc2ZmJmMmU1YWYzYjU0M2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg3MDdhZTUzMWU4OWJmYWQyYWJjOWI5MjAzYWU2MmY5MDYyZDcyZGRlNzMxMTAyYmY1YTMyNzJlYzBkOWEwYWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b45b40ec4c8f4c2bb99823775820ccaf",
+      "statement": "Each action performer re-validates the resolved element against optional expected* fields (expectedText/expectedHref/expectedRole for clicks, expectedLabel for form controls and form submit, expectedText for editables) using case-insensitive substring or pathname/role comparisons; a mismatch returns stale_context (not page_navigated) with the kind and expected/found fields populated, while a missing element returns target_not_found.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/content-handler.ts#L1284-L1370",
+          "version": "repo-lines-v1:sha256:4d848e0247d384ae31753859b7e0d4a512151fa8de86ead0f2f4ebdba92fc6a7:eyJzZWxlY3RlZExpbmVDb3VudCI6ODcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhZWZhOWE4ZDY1YzRkZTg2NWQ4NGQ5MGI5MDgxOGRkZmQ5ZTM3MjBhNzkyMzYyNzk4ZjgxYTFmOWZjNGI0MjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3ODUyZWQ1NGY4ODRjZTNjMGJiZmRhYWI2NWYxYzU4ZjY0OTUwNTU1ZDcyYTc4NGZjMzQ0MWU5YWQyNjRjODUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiZWQwZDMzMDE2ODU1ODZkOTNlMWUwM2JhMTNiY2NlNWMwYTY1MWE0NDM3YmUzNzE0MTk1ZmQwYmIxZWQxODQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjliY2E1MmRmM2MyZjZmMDlkY2RlZmZiNWY4NDUyZDFkZTY4YmY4NjQ4MGI3ODVlZDUxYThkOTJiMGI0MDE1OTUifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/content-handler.ts#L1520-L1620",
+          "version": "repo-lines-v1:sha256:b78fb4c346f0026849b68788bb92b2d2ae9361ee9e1fd0e984301a4d5bf177eb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0ZTJkNWJhYjYxM2NjNWI0MDgyMGE1MjFiZTc3MzMxZDcyYWYxZmZjNDA1NWM1NWQyMGNkYTg4Y2Y5YTBkNWM0IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI5MzNiNjI1NTU2NzA4NTBmY2Y4MjVkNjVjNDdhY2I3M2YyN2UzZmI5ZDlkZWNjOGUwNWEyZDlkYzNmYmVjMTM2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJiZDQzOWM2MTUzMTYzZDIyN2VjNDI5NjRhOWRjZjJmYzNkYzIwZDhkYmYwMGFjYTllODQ5NWRiODliNDZjOGQ4In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_a092e1968f904dec86696e5b9cd7a62e",
+      "statement": "Form actions capture computeVisibleFormStructureId (a stricter fingerprint omitting value/filled state) before mutating, then addVisibleContextStaleness compares it to a fresh value after the action; if it differs the success data is annotated with contextStale true, contextStaleReason visible_controls_changed, and a currentVisibleContextId, so the agent learns the IDs are stale even on a successful action.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/content-handler.test.ts#L1765-L1795",
+          "version": "repo-lines-v1:sha256:9f7ba73f0caf84aa3754fb2e4cbb317ebcc3693206f716a1f3f998096260e4ed:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhN2E3NjAyZjZiN2EzNzg3YmE3ZmU3M2MzN2QxN2FmNDMzOGJlMDkyZWU2MzAxZjlkZThiMmZkNzU4ZmQxNjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0ZmJiYmZjNGRkODFkMDg5OTc3YWNhNDFlYWI4MWVhZTMwMmEwNzhmM2JlMDJhNWI5NTE4NzA2MzQ3MzRkYzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkOTdmZmEwN2I3MDkxYzkxODdkZWI0MTAyY2JhMmNkOTIzZWI1MGI2ODA0OTQ3NzExN2Q5NzFjOGJjYTE5ZGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMzZmQ2NGQ2NGJlM2U4OTU5MzY5ZjY2ZDRiMDdkMWIzMWM1YzgyN2Q3MzA1Mzc5NGI0ZTgyNWRkZGI0NTc0MjUifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/content-handler.ts#L241-L269",
+          "version": "repo-lines-v1:sha256:bc7e01e70bda01f6136a661dcc4172c0fb7e40777ac3ceb280a2d1379467eb1f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkYzBlMjY2OGU5OTIxYTJlMTg4NjcwNzIxOTQyMTNlMjMzNjhlMjUxMjQ2NjdkOTYxYjc2OWQ4MzVjZTE4OWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0MTU4NmZkMzg0MGU2NDUxMmEwZjEzYmUyNGNkY2UyOWEyNDhlYzgyMDA0YjE2Njg1ZGI5NTYxODNlMThjM2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU2ZGZiMDg5MjFlMDJkODlmNWU2MDQ5NjY3NzEzYWY3YmFjOGE0NDg5MzAxNDUxNTc3MDRlMGI2ZWYwM2VlN2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljYjkyZGM0NjY0YzA3YTVkMmMxOTMxODVlOTE5MWJmMGZjNjkxYjdiZThmMmYzNTFmZGNmZTZlMzE0MDBmNWUifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-context.ts#L243-L262",
+          "version": "repo-lines-v1:sha256:b118e202327cffd0794f77d4b841d6fa0487aabd100b6ff0a44bbc4cd8822d96:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5NWJhYWVlZjFjMTdjZmNjMDU1NWQwYTVhYjI2NmJmNDVmNDIyMjljMzRmZTViMzAxNWU0MjZmZjk4MzQwMDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1ZjFkNmQ3ODAwYmYxMjFhYWZjY2UyOWY2YzYzODQ4NjNkMWIzYTdhZWMyYjE4MTQ3NzBlZWY1NTVmMWUzYzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJiMThkMGY1NTkwNWJkNzNjYTcyNWYwNGJiN2RkMjA3Nzk1ODBjNzljZWRiMTQ1ZWM0ZjdjMmI0Mjc2ZWZhYmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjNjRjNTZkMjc1MjllODNiNmMyZjUyNzZiN2U5NTcxMDI4ZjFiOTA4MWMwNzdhMjAyMGZhMzMzOTU2YWUzYjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_77b856b4f9fe4c33a15bcf72581dfcdf",
+      "statement": "executeBatch checks visibleContextId up front (returning a single stale_context entry and aborting if changed), threads pageContextId into every action, and after each action compares locationHref to the pre-batch URL; a URL change always aborts remaining actions with page_navigated regardless of continueOnError, while continueOnError only controls whether ordinary element-level errors abort or are recorded-and-skipped, and readAfterActions appends a fresh extract_page_context read as the final result entry.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/batch-handler.test.ts#L155-L165",
+          "version": "repo-lines-v1:sha256:5ab249f16b31e957ea663f5d24564f29bd6ada1ef5afe95a55f4c81a4410e2b8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5NjY3MGY4MDJkOTUyN2E1YjI2YTFkNGQ3MDllYTJmNTE0ZTM0YTc0ZGY1ZmZhMjc2ZjVhNDhmOGU4MWQzYzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4MzFiZWIxZTdhMGRmN2RlZWQ3YmRmZTZkNzllZTQ0YTI4MTAzMzJjMzlmYzIwNzY5YWU2Y2VlZjAyMzVkODUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhNTg0NTBiNDJmYWViNzkxZWZjMjk2YWNmZDQyODY5YWJjNGMyYWQ4Zjc0NmVlMWZjZmU1Mjg5ZTRkNDVlZWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAzMDM0NzI4MmU5OTIwMmVlMDNjNjdiNTBkZjNkNWFjNmRhYTcxOWM1OTQzNzEzNzEwZThlYTg2MTNlY2M0ZWIifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/batch-handler.ts#L108-L160",
+          "version": "repo-lines-v1:sha256:55f60298a561931d7bba4356504919e2a93fd007b6de2685c87566c86a9141f2:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlNjQ3ZjQzMjdmYjFmN2VlM2U2YzIyMDhlNWJjMDYxNGIzY2E4YjNjZDI2MjNjZjI3ZTg4NDcwMTBlNjhmZDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1OWNiODUyZDNkZTQxYzUzZjEwNjNmMmU1OGE1MjFjZTVhODZlYzg4ZTJjMWMzZjVkNDY0ZjQyYmE1ZTkxZDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlYmQ0NTY3OWE0YTg2NmRiMDRkZWJhZTY1YTAxN2NhNDczYzQyZWUzNWRhNjc5NzdlMjczZTkyZDM2ZjI4OGYifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/batch-handler.ts#L161-L212",
+          "version": "repo-lines-v1:sha256:f4222b520a857a5a5f3cf1368cefd0d8339895c5eac64c71c9d94ea0f43a01d8:eyJzZWxlY3RlZExpbmVDb3VudCI6NTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlYTJlZWVhM2ZhMjQzZWU5ZjhmZjRiNmNkNjNkN2RmYTMzOGU5ZDc1MmVkMGM0ZDk3NDg0YjJiZGVhZTVlNjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExNTgyMmExODk3Nzc2NDllOWVmZWFjNzQ5NDg3NGViNTM2MDlhYjJkNDdmMWU3MzE4MTI3YTkzOTg4NzZjOWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f38395d4b52a45019a6405cba8b17d17",
+      "statement": "Page context and readable content exclude hidden/aria-hidden/script/style/template/noscript/display:none/visibility:hidden elements and hidden inputs; form controls report only safe visible state (valueState, filledBy, required, checked, multiple, options, validity) and never raw text values, so passwords and other input text do not leak into context or readable content.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/page-context.test.ts#L57-L80",
+          "version": "repo-lines-v1:sha256:b1a9abbbf67dbaf7eff644287d5b8fa6d65bfdf0d5b9f562878954fdc0a5b918:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlYWM5Y2M4Yjg4YjI1ZTYxMmU1NGQyOGE2NTAwMWYxNmVhYmZiOWM5ZjliYWUxNjgzOTlmOTY2MzllOWRjNmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE3ZTkzYTBkNmMzNzE1NGM2OGExMjJiYjkyM2I1NGY2NmVlNWNiODM0NDliOWViNGIyZDQxMjg4MGJiY2NjMjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwZjcyZTRlMTQxNjk3NDg4ZTQ1NjBjZjdmYWUzYmI3ZjVmOWI0ZjBiNGI0ZGM1ZGYzMzIxZDI3NDkzMmQyNTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxZDFjY2UxZGNiN2NmNDFkNTEwOGI0OTBlOGQ3ZjI1ZTQzMGYzNWQ5NTlhMTg2OWMwYjJiMDBlNzE0NDExZmIifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-context.ts#L140-L210",
+          "version": "repo-lines-v1:sha256:ada14e1d7e2991e6f3d8cb89abe7630784375b222e0bf0aa899edcd0991fef6a:eyJzZWxlY3RlZExpbmVDb3VudCI6NzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhNGIyNjExN2U3YzkzZGRlZWMzZjZjYTM1NDFjMGQ2MDk2ODU4YmU3NTRlOWU0MTg4ZWVkNTlmNjJjZGRjNzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4YmFkN2E1ODM0NmMwZjNhNzc3Y2EzNGE0NDU1ODU5ZTUwODhhNTdkZDhjZjkxM2E3ZTIxOGRiMGJjNjg5ZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2ZWFkN2Q0ZmQyYWU0NDU4MTU1Y2U0NWI5OTdmZTRkZDA5YmEzNzBhODEzMDlkNDc4YjQ1Mzg4NGU4ZjNlZGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlkNzM4ZTI0OTE4ODg0NmJhMDU3Mjc1ZTBkZjY1Njc4OWQ0MmQxNDZiZGJhNjFhYWM3Mzg5NjEyNDEwZTYyM2EifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-context.ts#L710-L740",
+          "version": "repo-lines-v1:sha256:187dc0fad35998482376650a301103801eadbbf1c5f779f7b94face5783b4b4d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjNTUzMjUzOGJhMDFkNWY3YTE2ODhjZGMzOGQxYTMzNWI2YjlmMWFhNTI4ZWQ3ZDZkZDMwOWM0ZjcxY2U2ZGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkNmRiMTRmMDQ5NWFkYzE2MjcyMGRmMzA4ZmI4ZjFjNWRkNDk1OTU2NWY2YjBlYWIyZTRmZGY0YjliYzZiNDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ5Yjc3YmQ5Y2U3YTUxMTY2NGIxZjExOWYwNGJmNjljMDk2MTI0MmFmZTZmOGIxMzYwZDljMzZiYjc0ZDBjMGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0MGMwOWIxMmE0MzVmNzYyMjY2Y2ZiNDA3NDU2MzJmMzdhODQ0MjE2ZWQ1ZGE5ZWM4ZTk3YzQ5NmM0NGJkM2EifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_48d4ce1bb42a43bebbca640b72c5c62c",
+      "statement": "Page data is also exposed as MCP resources: browser://page/current returns the page context and browser://page/current/content/{index} returns a single content chunk whose index must be a positive integer parsed by parsePageContentResourceIndex (invalid URIs return invalidResourceUriResponse).",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L832-L882",
+          "version": "repo-lines-v1:sha256:f9e53e0de05944aa53347b384abc30f959cd40bd37ca2cfa1b4af0fd70abddb4:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiY2FhMmU2Yzc2NjkwNTYwNWFmODA5MTMwNDI1NWVhMTNlYzA1OTA4YTcyMjg0NmZkNmRjYjQyYmIxZGRhZDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ5YzQwZmRiOTk3NDIwYTlmZGU1M2IwZjQyMmJkNGExMzhlNGVhNjlmNjVjZTQ1OTBjYWU4ZTc3MjIyMDYyZGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhiOWQ1NzhlZDc4NTI5ZmZkZGRlZTE4ODNmMDI5NjY4MWZhYjhkMDdlODIzOTAzMDkzOWM4MWY0Njg3NGZjMTcifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-context.ts#L100-L125",
+          "version": "repo-lines-v1:sha256:68a77c57ba19cdfbbd6fe6dbcbb530d688a73556078030a40699f9e210a68712:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5YzMxZjZhMGEyOTQ0NGU1MjcxNjM4ZjBjNThhNzEyYmFiYTc4ZDFlMWY1MjNlYmZhNWNiYzc4MTRjMmRiOGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3Y2FmNGFkNWJiMzE0YmZkOGRkMWFhNWMxNGQ0N2UwZTk2Mzg0ODdkNTI3NjlhZTVkNzYwNWI4ODU4YzJkNDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVjZTMzYmVhZWVkYmUxOWU5NzQ0MjFhZGUyOWNjZDYyMzk2N2Q2ZWY2YjE3OTkyNTEwZjAxNzM2MzUzNmQ3NjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkMzEwMjA5OWYzZmMxZmQ0ZDI2ODMzZGQ2MTY1Y2Y3ZjRlMWFiNWNjMjUzMjRkYzAwYWE5MjAyMTdkNGY1OTYifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-12T01:10:22.612Z"
+  }
+}

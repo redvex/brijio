@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:762ebd0701a5ebf021e82fc66d3b1dae15be7a98ba1164c949a36ef679784b3e",
+  "claims": [
+    {
+      "id": "claim_5e617f82b04b4fbaae5bb27235c60749",
+      "statement": "Brijio's core product boundary is reactive and user-controlled: the browser extension connects only after explicit user action, agents ask for browser state or actions through the MCP server, and there is no continuous streaming of screenshots/DOM/history or background surveillance.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L50-L65",
+          "version": "repo-lines-v1:sha256:73c4041c30287440b8cbc18976a013be55e3c11e9b878b45e4a7d691faa4c834:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkZmY0Y2UwYWUwNDdjNjNkNGQ4MDRmMDNhYWQyOTI0YmJjMDk1ZTdmOGFiMTUyNzUwYTc2YzJmM2UwZjI5ZjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyMzJiNzg4ZTc3ZjU2NTA3ZGI2NzQyYWViMzk4NWU2MGY1MDAyZTc0MDBiZmVmMTcyZmI4NDhkZTI1OTE3Y2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIyMWE1YTdhMzQwYzQ2ZjA2ZWMwNjYwMmFlYzQ3MDA4ZDJhYjYxZWM0NTA2ZGE0Njg1OWU3Yzc4NzY1N2VhMzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxYTM5ZDlmNDBhYjA1YTIzMmZjZjFmYTA5OTIxZjk3MmI1Zjc3ZDczYTg5NmE3OGYxZDEyMmU4OWI1Zjc0ZmQifQ"
+        },
+        {
+          "resource": "repo://README.md#L40-L65",
+          "version": "repo-lines-v1:sha256:468b26ad34ed57989e20c662b89c7e82904ddc41a3ecef5a49d9248f8613d493:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE0Y2NjM2M3OWFiMTRmOGRlMjE2Mzg1MDFlMDMzMzcyZDZjMzRmMTMxMjJlZDlkMjdhODJlNjVlNTg3MDRlZGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg4ODE1YTg2YWVkOGZmMDBiMDdmMWFhOTY5MjFjYWE2ZjAyMzJlZDEwODJkMDE4NDBlZjI0ZTk4NWExM2E0NWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_153f472dd67648ab821ceccc71bbb943",
+      "statement": "A single agent request flows through four owned systems — MCP Server (servers/mcp) over HTTP Streamable HTTP transport, the state-light WebSocket Relay (servers/websocket), the Browser Extension (clients/extensions/{chrome,safari}), and then the browser — with the MCP server opening a fresh WebSocket connection to the relay per request, authenticating, sending one envelope, waiting for one matching response, and closing.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L72-L100",
+          "version": "repo-lines-v1:sha256:e2a2f37bc31685fafad01f1f57bf2bc8616310d560d58d8dcd6a6e6058205532:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0YzhiNTg3ZjMyYWNiNjg0ODY4Y2NmOGFlNjAwOTE5MTM1NTFiYzJmZmY4NDgyYmM5MTZmYjNmYTM5MGZiZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1YjkzMGU4YzcxZDBjNDQ5NWY2OTNkODJjNDE2OGZiMzA2NTNjMTlhZTUyZjA5OGNlM2YzNjAxYzFjNmFhZDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdiYzhiMjc2YzY0Yjk2NTliNTEwYjU4NjdlMWI4OTA1OGQ0NGU3ZGNmNGVjZWRkOGQxMjBmNTEzMTUxMmY1NDIifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L728-L748",
+          "version": "repo-lines-v1:sha256:21ac0a10a41332219c4a834457dbb3bf29993c3b8502834ec066b705883b684a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRhZjJiMGNiM2QwOWI2MTllMDRmOWU3MzU1ZGJiMWZiMDQ2MTdjZjQyODgxNWQ0Y2IxNDg2ZThhZDg0NDU5YTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiNWM4MjYzMmZjODJkNGIyYzM0MGY0MjU1OGJhM2RmYTMxYzc2NTVkZjZmY2MxNjhiNGZkY2U1N2ZhYzYwNDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE1NzNmNzdlYWJmNjkxY2EyMmZiOTM5Y2MwNDJlNjAxYjBiMzc0M2U5NDhkMzg4MjRiZGE5ZjY0MDg2ZGJkNDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYyYjI3MTU2ODk2NGNmYzBhNzFiNTljYTBkOGFiMzZhYzFhM2EzZTQ2NGU3ZGE5YWFlOTlmNDA2MzVmZDllYjIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ef512b7371d74ae6becab305d7278164",
+      "statement": "The MCP server exposes the agent-facing surface over the Streamable HTTP transport (StreamableHTTPServerTransport from the MCP SDK).",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L204-L204",
+          "version": "repo-lines-v1:sha256:145cef54ce4ef1a9e51daa37ec316f483e2718774274249253da216268139782:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQ1Y2VmNTRjZTRlZjFhOWU1MWRhYTM3ZWMzMTZmNDgzZTI3MTg3NzQyNzQyNDkyNTNkYTIxNjI2ODEzOTc4MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQ1Y2VmNTRjZTRlZjFhOWU1MWRhYTM3ZWMzMTZmNDgzZTI3MTg3NzQyNzQyNDkyNTNkYTIxNjI2ODEzOTc4MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzg5NzI0ZWI1ODJkY2I4MTk1OTQ0NGExZmU5NzU4OWYwNGEyMzMxMTFmZGRhMDAxOTU3NzMyOWQwMDUxNTdmMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzFjYTdiNzNkNTNlMTg5NmE1OTgyNTNlOTNiYTA0OWIyNWZhNWNlODI3MTFjYjI4N2RkOGZjMzJlMDhmYjYyYSJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L8-L8",
+          "version": "repo-lines-v1:sha256:4eb0527b4e74882c6245edfc3ad783d93f2d0f46811a5d9f6a7040a555bdf8e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGViMDUyN2I0ZTc0ODgyYzYyNDVlZGZjM2FkNzgzZDkzZjJkMGY0NjgxMWE1ZDlmNmE3MDQwYTU1NWJkZjhlMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGViMDUyN2I0ZTc0ODgyYzYyNDVlZGZjM2FkNzgzZDkzZjJkMGY0NjgxMWE1ZDlmNmE3MDQwYTU1NWJkZjhlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjk1NjZlZGIwOTIyOWE3OGE3ODMwNGMxZTcyMTU5MTYzYjNiYTdhZWVjOTc5MDVlNzMxNDI3YWViYjc1MDYxNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTE3MjVhOGNmNjNlMzEyZTVjNWRhNTQ3YjQ3OTlkYTMxOGM5ODExNTNiZjgzYzJkMzJhNTk5NzI5MzRiOTU4YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1f1c712c85f9452bac313294f1fcc8d6",
+      "statement": "Brijio is a pnpm TypeScript monorepo whose workspace declares packages/*, servers/*, and clients/extensions/*, with protocol shapes and browser-agnostic behavior belonging in packages/shared, relay authentication/presence/routing in servers/websocket, agent-facing tools/resources/prompts/skills in servers/mcp, and browser-specific integration in the chrome and safari extensions.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L107-L119",
+          "version": "repo-lines-v1:sha256:a90c42f77c31c4fd0889a529a3ed7dfe00634b7626e0fea045e756be1398e404:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY0MTZjYmE1MmRhODM0OWI4NTFjZDFjOTNmMTQ0ODdiOTRmNDM0MDMzMmMxZmM3ODM3OTdkMTQyNGNiMzYwNjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmOGFiYTE5YjJkZjg5NDEzZDhkNzRjNTE2NDZlODIxYjQwOTRhNmRiNjY2ZGY3ODA2NmVjNTY3MTdhNDRmNWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIxZmQyNzE3M2RjMGIwNTA5NjUxMjg5MWMyNjZjMzlmNTc4YzJkMGVkZGYyN2RlODkwOWEzYTBiOWFhMzIzZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY0NjNiYTE1MmM2NDNjNmJlMGFmZmM4NmZiYmJmNmMzM2ExODgyNzAwYWI3NDRlNTNjZTg5OGM1ZDc1MzgxOTcifQ"
+        },
+        {
+          "resource": "repo://pnpm-workspace.yaml#L1-L4",
+          "version": "repo-lines-v1:sha256:99661f5af286f08d5d66e437f506df6a7e6b191f73541f3a6ce794b9bc204830:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWRiMDc2ZWI4MGFkZTE5ZmVhM2UwYTQzMTk4NmI2NTVmNWZhNTllZDYyNjdlMTA3ZDY4OGI2MWMzZjQyMTc5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGM1MzRlZTJhZmViNGMzZjc1OGM1NGU1YjY1Y2JmOWVkYWE5ODdmY2FhODZhZmQ4ZDQwZDNiY2MxZWNkMzIxMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5fb0204ddfff48e19bb160bfab500fbf",
+      "statement": "The WebSocket relay authenticates extension and MCP clients with a shared pairing token, derives a per-token SHA-256 scopeKey that isolates clients into one visibility scope, and tracks in-memory browser presence without persisting state.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/protocol.ts#L16-L18",
+          "version": "repo-lines-v1:sha256:a8f99f02da218cabd6e95c9cb7ffc963fa0b303b84f2c3a84212e4155ca2c78e:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjg1NjA4MjIzZTc4NDQzODUzMzQyYWZmMTlmZDg5MDk0ZjZmOTVlYjk2M2IxMDA4MDdmZTc1N2M2ZjljYTljMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGY5ZTkwNDY1YmM3M2FiMzc4MDcyNTRjMWM3Njg1MzBkYWM2MjE5ZmNlYjdkYTgxZTljNzc3OTFhMmFiMjNkMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L42-L52",
+          "version": "repo-lines-v1:sha256:ce946d8c2b0aef458f44bd8b8f88eb3cba94f8b3fb864b1d19908e811bd1b16e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2OWZjNjY5MmUzODhjODY5ODE1ZjI5YjRjMGUyODQ2MzA0YWIwNzEzMTliMTdjOWZmYTQ0YmM5ZGY4ZGIwOTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkyMWQ2NDE4YzBhOGRhYjA5NWQxOGI2NTE0YWQyMmE0MTcyNGM2ZTk2YzJmZTgxN2E1NWQ1MDI2NjNiYTZhNzkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_082c7546013b410e9894f094b68c7387",
+      "statement": "docs/project/CAPABILITY_MATRIX.md is the canonical product contract for capability status, docs/architecture/decisions holds the ADRs defining design history and boundary decisions (with multi-tab work in ADR 0062 threading tabId through the action stack and ADR 0063 adding open_tab), and AGENTS.md is the source for agent invariants and ownership boundaries.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0062-thread-tabid-through-action-stack.md",
+          "version": "repo-file-v1:sha256:0e14b1ec7626ee25a7cdf57a45c4bd4f9a26e11986504072a4ce80ccec3bbfe2"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0063-open-tab-action.md",
+          "version": "repo-file-v1:sha256:db79ee600db5a83e31a9fb764b37418f9face30de9f3965f9c9c6b6ca3795252"
+        },
+        {
+          "resource": "repo://docs/project/CAPABILITY_MATRIX.md#L1-L30",
+          "version": "repo-lines-v1:sha256:02ca103fa8bb7636eb32b008abf02a00e34d2a0f96bf60739b4353b477459686:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1ZmQ3ZmM4ZjgxMzBjMTYxMDMyOWMxOTdmNzY5NTlkOTNiNTg5MDBhZTAyZTg3YzdmYjRiY2VhYzE3NjgxNmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkY2YyMDExOWY0YWY1ZWMwNDFkMGZkYTMxZGRjMWUzYjYwNmY1MDEzNGQzMGZmNDg3YjgxYzg0YzQ5ODVhODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNjMzM5YWMyMzI1NmEzZGJlYzkwNDBmMjk1MDc5YzZmNzg4NDM4ZGVlMzI5MGQyZGQ0YWM5NDlkMTQ1OTM4N2IifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-12T01:10:22.612Z"
+  }
+}

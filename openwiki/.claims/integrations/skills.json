@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:19af108104ad7377f45b072f2fa8b99c651b546914856b2599e675f622dba295",
+  "claims": [
+    {
+      "id": "claim_a7d685b1eff44a35b0d2e9ef73385b94",
+      "statement": "Each Brijio skill is a directory under servers/mcp/skills/ containing a SKILL.md with optional YAML frontmatter (name, description) and markdown body; loadSkills reads only subdirectories containing SKILL.md, skips directories lacking it, derives name (falling back to the directory name), title (first H1), and description (falling back to the first non-heading paragraph truncated at 200 chars), and returns skills sorted alphabetically by name.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/skills.test.ts#L95-L150",
+          "version": "repo-lines-v1:sha256:ec6c182495ee2d781ed0cbfac988e9e63bb830a62dfb2d4c859e227a11f6ae5a:eyJzZWxlY3RlZExpbmVDb3VudCI6NTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxZWJmYjFkYjU1MjUzMzBlOTljZWNlZjQzNGU5ZWJiYWJiNzdlOGVjN2NlYzBjYTc2NjRkNzY5ZTVjZDEwZGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MjIwZDFjOTgyNmFiYTNiYzc2MTRjOWQ4MDMyZDY3MDU1M2ZhZmI1ZmE5ZWQyZmU0MzZhMGRlZDQ3YjgzYjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4YzExYmQ0NzUyY2Q4OTkwZTA2YjFkYmI3MjM2NmUwMDJjYTNhNjdmZmNlMWM2NjcyZGVkMTU4NzMyOTYyY2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNmY2VjNWU0ZjkyNmIyYzY5MzVhNWNkNzNkZWYxNzI0OTlkNzY1YjMwYmQ1MWMyNTA2ZjBjM2ViMDYyZmI0NjQifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/skills.ts#L52-L89",
+          "version": "repo-lines-v1:sha256:061e582e522c46b40058b44717ff325600da918d9f6ac4686690bf80335df600:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzZmY2NTYwMjE0YmEzOTQyY2JlNmZkNGU5ZWZiN2YyMmVmMTY5N2JhMzBhY2UyOTUxYjFlYTFjNmVmMGFiNWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY0NzVlOTRhOTA0YWM0OWIzMTU0ZDQ2NzJhNjZlODYyOWI4NmRhYzc0ZTNlMjkzN2JlNjkyN2FlM2RhMTFjNTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlMTIzY2QyM2Y3OGY5Y2NhMDY4ZDFlMTIwNTc4MjA2MWEwNzFmNzZhMjAwZDMyNjQ1NTRiYmE3OGJhZDdhMTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc3ZTUxNzIzM2RlMTMzMDNlMDBiODQwYTczNTc3OGQ5ZWQ3MGVlMWQ2YjAwOTRkNzI4MTM2MzUwOWIwNmEzMWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2125bdbda7184075983f99bd73c2956c",
+      "statement": "skillResourceUri builds the MCP resource URI in the format skill://brijio/{skill_name}, and createBrijioMcpServer registers each loaded skill as an MCP resource with mimeType text/markdown serving the skill body (without frontmatter).",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L853-L899",
+          "version": "repo-lines-v1:sha256:3674a7265d431b6166d1a0085c4b3fcbff35d050cb045e157644795d78bab2a8:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4MmM0YWNiMTAyNzViMmE4YmY2MzZkYjk3MjU1YTAxNWUwZTZhOWU4YTcwMGNmZDYzZGJkNDNiNTIxYmFiOTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyZjM4OWJlNDk2NGY1ZTcxYWJkM2M0YTUwYWQ2MjUxNTBhNjRlMWUwMWY4NzJmY2I5NTI5MzkyMWI5NTA4MGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYyYWZjNmU1ZmU3N2ViZGE4NmFjZTI0MzBlYjM0NWJhNTdmZDkwYjgyMmRjODY4Nzk2OWE2NmViNmRhMDgyZjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmMmRiNTgwOWM0YzhlMTAzNzJmZWI1NWJjZjJkNWQyMTQxZmMzYjg4NGQ3OThlNTI4ZDhlOTEzOTM4YzA2NTUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/skills.ts#L106-L110",
+          "version": "repo-lines-v1:sha256:d3748f6f5a8bedef76c0a64cc7406fbc1e5f1a66a5c190a72381cd2d97065f85:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWFmMjJjZjA3MzI1OTJjMjQ3MTQxY2JlNjFlZmExMTAxMjYxMmY1YTMxMjJiOWFmOWJiYWY1MmY1NzI0ZDE5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDc3YTdhZGVjNzNmNzM0NzdlMWYyZjhkNmEyODIyMGFiNDdhMzQ2Y2M3YmNhNTE3ZWI3ZmI4ZjJkYmU5MDRiMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTY1N2FlMWFiZjM3ODI0MmE4MTgyYzM3MDQyNDg4YzI3YmZlMDI4Y2FjMWIyYjU1ZTA0ZGVjNmU2OWY2ZTE4NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTMzNjM4ODZhNzgwNGM3OGVjMjczNDc2YWE3NmQ1MGM5ZjVhN2FlMWQxNDk4NmUyM2JjMjQ1MDRkMTE1NzBkMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_de0fef163da84a8e8d2b1e34826f59ba",
+      "statement": "createBrijioMcpServer registers a single brijio-context MCP prompt that, when invoked, maps loaded skills to name/title/description summaries and injects buildContextMessage output: connected-browser guidance, multi-tab targeting, the available-skills list with the skill://brijio/{skill_name} URI format, and a Key Pitfalls section.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L901-L942",
+          "version": "repo-lines-v1:sha256:dfd4f822c3c309ee6f956751d2ee9343f38a61df39087823f94f2186e893dd66:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhYWU4YTBjYTc2Zjk4ZjdiN2RjNzk4NDk1MWQ2M2U1N2RiM2M2NDU1NzljYTUxYmFkNmE1MzlkNjE0ZWRiYmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1ZDE2ZDMwNjYzMWRlMTcyMjA0NzdjNjA2MDYyZTEzMTliMGUyOTI0NWI3ZmJmMzhhNzc3NWFhMDk4ZGQzZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUyMmMzMWVlNmZjMDQxN2I1ZGVkZWFmNjQ5MmJiYmM3ZDM5Nzk2ZDgxNzlmNGI4ODYzNmM2NWNjNTQzYmIwYjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIxMTZhZGE3M2IyNTY3YTRiMWQ2ZGQyN2Q4MmZlYmFhMDMzODljNGFiZTQ1ZmVhNjMyOGIxMTlkOTk1YWYzYjgifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/skills.ts#L116-L158",
+          "version": "repo-lines-v1:sha256:47f5993952520c84e683605cc95a9fb96576f7eba9daf42bf410b46f48a1fbfe:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiMWZlNThjMGZkM2Q0OGY5ZWM0NTg3ZjRlYjIwM2Y2NDM2M2RiN2FhZmE4NDJlOTkyYjgyZmQzZjFlN2UyMWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3ODc4NTk0NzcyN2MwMzUyZmNhNWQ0MjAyOTFjYjVmZmU0MWVhZTM4MmI1OTYwNzIwNzViNTljZDNjZDAxY2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYyNmZlMTA0YjU1NGQxMTE4ZmEzOThkYTAwMDk4YWViZmYwN2JiODFlZGFiOGMwYjQ4OTljZWIwNzRmMDY0MjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE5YTgwMGUxZDFhNmY3OTEwYjBkYTdmZmJkZTcxY2Q2Mzk5YWMyZTkzM2U1OTAwYmM2ZGZjYTE5OGY3YzQzZmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8360830fc71f417ab5304dd6197dff82",
+      "statement": "resolveSkillsDir computes the skills root as ../skills relative to import.meta.dirname, resolving next to both TS source and compiled JS output, and loadSkills returns an empty array if the skills root directory is missing rather than throwing.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/skills.ts#L91-L100",
+          "version": "repo-lines-v1:sha256:d2c8f8ad2034fce93f1dde00d90728dbfc932184744b2a9085448d7856e2678e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4MDQ5ODBjZGRlZjEyZjk5NmM0ZjJkODRlZTY4OWY2YTc2ZGQ1MjAwMWMyNzIzMDEzMTA4YjIxODAwNWY3NzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQyMzYwYzhiYWYzMGU1YjI0NDBjNzk1OWMyNzE1NTc1ZmY3YjlhM2E3OWRhNjBiMjI2YTZlYzcwNDI0YWZkNmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhlMjQ1OGQxNTEwZmVlODJkNWJlNTkzNjc0N2FiZmY2YWY3Yjc2OTlhZjFlM2U1OWRjY2NmMjNiOWZjYWUxNjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6029fba089134767b9db5781ebc1ccf0",
+      "statement": "The using-brijio skill is the orientation entry point agents should read at session start; it prescribes reading the relevant skill via read_resource before any browser action whenever even a small chance exists that it applies, and the session flow of list_browsers -> read_current_page -> choose/read skill -> act.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/skills/using-brijio/SKILL.md#L1-L24",
+          "version": "repo-lines-v1:sha256:a9d481d964e2c57308659b998d99fb4445ba92f9916c89364d9d544c92cad981:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE1NjE1NTRmNGIyMGNjMDU5ODNhZDIwYjZhZTg4YTUxNjQ4ZDUyYzdkYmI5ZTRiN2Y0YTNlNmFmNmRmM2U1NWEifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/skills/using-brijio/SKILL.md#L26-L62",
+          "version": "repo-lines-v1:sha256:fc0e70dde64b9293b7e27e0c60372285bd014e131090b1356e252d2a9f53a8a4:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjZTJkYWQ3ZTVlNjMwMTM3ZGY5ZDJlZTlhMDAwNTRjZGMyMDgwNDcxM2M1MGFmNDFjNmNhMmRmZmI3YTcwYWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkNGI1YWM5N2I4OWU3Yzc3N2UxZWRmY2YxNTgxYzc0ZjI1N2YzYmFkZDcyMmY2NDgwYWI2MDNjMjJjMzk1YjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5ZWZhOTI3NmEzMzQ4Zjk1MjA0ODIyZTFjNTdmNWU5ZGJhNTdlOTkwZDE2MjI2ZDA3MmE1NDAyM2IyODgwOGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhiNDY3NGY5MWM3NTBiOWI1MTFjYjY0Y2M1MzE5ZDAxZmFlNmE3NzVhNmRlOTY4YjUxNzNkZjg1MDkzYWQ1MzkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e86c0fe8fac4402588c88db9d7ce0101",
+      "statement": "The skill catalog comprises using-brijio, form-filling, data-extraction, web-qa, navigation, comparison, accessibility, ecommerce, onboarding, and monitoring, each exposed as skill://brijio/{name}; each skill's SKILL.md documents when it applies and full workflows (e.g. navigation covers click-through and direct URL navigation plus open_tab).",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/skills/navigation/SKILL.md",
+          "version": "repo-file-v1:sha256:58347dffd6b717def0df0a31817751f005e19f8b8aa88f23c4202d7e323fcf4c"
+        },
+        {
+          "resource": "repo://servers/mcp/skills/using-brijio/SKILL.md#L43-L74",
+          "version": "repo-lines-v1:sha256:170f0af013042efae53db7f9211a6f7f68fbad4d09a493701cfb85a2c97136f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4YWJjZjMzOTdhODA4OTI1MTc2MTc2ODk3MGVhOTY5ZDVjZGEzNDI5MTk3MDhmMmRlNGVjMWIxMjc4ZWQ3M2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YmE2YTVmMjVmY2I5NTkwZDNiM2UzNWRjODMwNjM3MGQ0YWJhODAxNGQxMTY0MmRmNWYyZTM4ZWE5N2JiYTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3NTE5NmI1ZDA3NzZiNjBkYTVlMGI0YzA1YjY4ZWY5MWU0NTgzNTQyZDY0NDI0YTdjMjU0NjI1NDUyNjMyZTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUyOTdmMWY3MGU0ZjhiNzNjYTIxZjlmNzM5NzNhMWY4OTE4ZTFkYjA3ZDlhNThlMzE0N2YxYWQxYWU0NDk2MTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ee4ddd7e41864ccb8d0902b2f9f239fd",
+      "statement": "AGENTS.md requires that when tool behavior changes, relevant skills under servers/mcp/skills are updated together with the tool, its tests, MCP registration, the capability matrix, and relevant OpenWiki workflow pages.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L137-L139",
+          "version": "repo-lines-v1:sha256:463a0df34d1277fa781a7164cf19e00388b47812aae4d894aadc39dd704a8273:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjc5NWIwOTMyMTZjYjVlOWMyYWQ3ODczY2NjNGExNTU4NzNlOTVjZmU1ZWVhMTA3YTBkYTE2YmFjMWYyOTU3MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDkxYWQ2OWRmNDIxY2JhOGUxYmFmZmI3MzAyNzFhNWMxNDViZTRiMjQxZWI0OWEzMTYxODVkMWYwNWY3YTY2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2M2NjQzZGUwYTE0MzFjOWJiODI1NGI3YThlNGM5ZjI3NTliMmRkNDYzZTQxNDUyMjkxOWZlY2U4N2VjMmNhNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmYxYjIwZTJjYjQ4OGUyM2M3ZmViNjY3NWZhMWYyZTJlM2NkMmYyZTM4ODg5YWI4YWI0Y2U4NzE2NmE2YTgyOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_05b8e7ff1651453a868329f4ad2bd149",
+      "statement": "parseFrontmatter is a line-based YAML reader recognizing only name and description keys; it strips surrounding single/double quotes, ignores unknown keys, and returns the original content as body when no --- frontmatter block is present.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/skills.ts#L160-L200",
+          "version": "repo-lines-v1:sha256:3cd985aa6439e9a1c95c096fb914572fe9b2a89416ba38eaa50caa592da0dafa:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MmE0MjkzODJiMmUxNDcxOGUwZTM3YjA1NzBhOGExNzAyOTkxZmNkODQ5OGNkODQwNjBhOGJmNGYwNTAxN2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRjZGFhZmYxMjFmZDFmNmIwYjc4NTc2NDg2NzY0MTBhZjA5M2YyYmNkMzE5YTMwY2M3OGZjZjAyYTc5MjYyZjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJiOGZjYTgyNDQwMjc5OGNiNzVkNGRmNjk5ODk0NTVmMzMzZWJhNTg3ZjVlY2U5NzczYzVmMGMyMTk3MDIzNTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIzYzQwZWEyMmQ1YzZhMDBiYmVlMzI1MTAzMTY0MjllM2RlYWI4ZGI2NDc5NDY0ODViM2Q2NGYxYjZjMGVjZTkifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-12T01:10:22.612Z"
+  }
+}
