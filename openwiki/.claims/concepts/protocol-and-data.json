@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3af80a081b8f1d9fc4c942aa2f67a975ab75fd0c71b179fccd192640a8dbeace",
+  "claims": [
+    {
+      "id": "claim_090cf37c95f24a2798eba8a5d4e26970",
+      "statement": "Every Brijio message on the wire is a WebSocketEnvelope (aliased BrijioEnvelope) with type 'message', an optional request/response correlation id, an optional target carrying browserInstanceId/tabId per-call, and a discriminated payload; only the BrijioErrorEnvelope uses type 'error'.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L1-L12",
+          "version": "repo-lines-v1:sha256:51f1335b2e48daaa63dd8802caa2bab26625734d062229191e5bc94360f41247:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyMzM2OGUzODZlNWYwNTE4M2EwYzRkNzE1NGE5NzAxMjU5OGEyZThkOTJhMWJjZmI3MGRjZmJmZjkxODRhNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ5NTA1ZWJjNDRiZGNmMWZlNGI5ODcxNTRlYjhmNGVjYTlhYjQwOGY5ZmUwM2NmNGQxYzI1NWEyZWNiOGZhNjcifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L191-L210",
+          "version": "repo-lines-v1:sha256:0a42c970d107e881967972b36f075e087d9ee191cf51af12f3c4075fd743f563:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkZWE2YmRhNWU1Mzc0MmRkZmU4NWMwOWRhZTBmYTgzNjhlMTFjYmRmZDlmMzE2ZjIyYjZiN2QwMWM0Zjc2NDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcwYmM5MTU5NTRlM2M2OTRjNDMxOGMyNGRjZDRjNmJhMTE0MWUzNmI3ODg3M2EzNDAxMTQ0M2JkODNhZDliM2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI1OTI3ZDg3ODhkNTZiMzFlYzM0MDJiZWNmYzZjNzRiMjFmMTNkYTY4OGQzZTVjZWJjYmUyOWE2OTY5Y2FmY2EifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0961698c5df646db94509b139f4b3381",
+      "statement": "Browser/tab targeting is carried per-call in the envelope target (browserInstanceId, tabId) and read by the relay when selecting a browser, not derived from hidden session state; the relay forwards the envelope unchanged to the chosen extension.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L1-L12",
+          "version": "repo-lines-v1:sha256:51f1335b2e48daaa63dd8802caa2bab26625734d062229191e5bc94360f41247:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyMzM2OGUzODZlNWYwNTE4M2EwYzRkNzE1NGE5NzAxMjU5OGEyZThkOTJhMWJjZmI3MGRjZmJmZjkxODRhNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ5NTA1ZWJjNDRiZGNmMWZlNGI5ODcxNTRlYjhmNGVjYTlhYjQwOGY5ZmUwM2NmNGQxYzI1NWEyZWNiOGZhNjcifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L280-L310",
+          "version": "repo-lines-v1:sha256:0c0e1dfc919c0310442e45d8a051c6605e014a87080f5996ffc9b2bd6f25619e:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjMGIxNDQwMTczNjhkN2QyZWVkYzdjNTc1M2FlNTY2NGNhZTk5MWEwMWE4ODVlMWM3OWJmZTg0ZTNjOTJmNTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkODAzYzAwYmY4M2JhY2Y1Mzc4NmMzMGNlYjk2MDI5MjAxYjMyYmNjNjQ5YTgxNjM3ZThjZWFmZjRmOTZmMmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiYzY3NGI3YjZkZmRiOGVmYTY4NjUwY2NjY2VmYTFkNTlhZmFmODJhNTdiYmZiYmExOWE1ZjM2M2M0YTJlZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFlYmUwNGEzOTAwNDVkZTBjNmY1NDYzZTUzZjQ2YTMwM2E0MzYyYzJjZjA4NDBhNDFiMTNiZjM5ZjUxODRmYjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0da671afb6e34a6f8e071e524f171d70",
+      "statement": "Request/response correlation is by the envelope id; the relay keys pending requests by scopeKey:requestId and routes an extension response with the matching id back to the originating MCP socket; messages without an id are uncorrelated events.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L1-L12",
+          "version": "repo-lines-v1:sha256:51f1335b2e48daaa63dd8802caa2bab26625734d062229191e5bc94360f41247:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyMzM2OGUzODZlNWYwNTE4M2EwYzRkNzE1NGE5NzAxMjU5OGEyZThkOTJhMWJjZmI3MGRjZmJmZjkxODRhNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ5NTA1ZWJjNDRiZGNmMWZlNGI5ODcxNTRlYjhmNGVjYTlhYjQwOGY5ZmUwM2NmNGQxYzI1NWEyZWNiOGZhNjcifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L242-L275",
+          "version": "repo-lines-v1:sha256:22c1337ef70a97809990d339c68064deefa23455e45aeba5d8547364f3ec1e19:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIwYmJhZjJjNjAwYjE2ZDJjNmFmOTMxMDRmYTE0OWM4NmYxZDhjNGU5NmFkOGNhODM4MTA0ZjRiMmNkZTMwN2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEyZjQxZjIwNWJmZGY1OWEwMmIzZTQ0N2Q3YmU1OTcxMmQ5YjY5YzFkZDkyODg1YTJlZTU5MWY2YzQxOGIxYTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c26f0276bd1a4c86af79c8a844ce994c",
+      "statement": "parseBrijioEnvelope is the single entry point for incoming frames, returning invalid_json or invalid_message BrijioErrorEnvelopes on failure, and a suite of strict is*Envelope/is*Payload guards discriminate and structurally validate specific payloads (e.g. rejecting out-of-range content indexes, batches outside 1..20, invalid approval metadata).",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L1038-L1080",
+          "version": "repo-lines-v1:sha256:f8a56befceb4d472c345629248113a4c6e682e358afb0a2cc44aefad3f340f85:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjYWExZTFmMWViZmYxNWFkZWE2NGQxODBlZjZmNWM4ZjdlNmQyYWY1NzUxOTI3NWExNWY4ZTUwNzdlM2YwZjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlMGY3MjkzZDE1NmE2ZDEyNTI4ZGIxMjkzMzc5ZTUyYTVmODM2NzA0NDI5N2IyMjgyYjk3ZmYyYzg2MDQzOGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhOGM3MGI4YTM0NjE5ZDEzNGRjYjlkNjVlY2RkNTJlMGQxNzE3ODFjMGI3Y2FmM2IwNzkyNDdlZGIyMmMzZTkifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L1600-L1700",
+          "version": "repo-lines-v1:sha256:111e4d3bb9fae60893ed586f22833db345cdd464226d01fd05d5899528681feb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIyNTBkMzdjNmQ2NmE5NTYwYWE5Nzk3ZTI5MDVmOWQxZTc4NzNjZjMyMWMzYTYxYTM1NDA3MmI0MjkyZDQ5NjUxIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI3NGY0MTdjNTQyNjMwMjFlODY5OTIyOGFjNGJkOWNlYjFlMDY1MDAzMTVlODQ5Zjk1YjM1NmVkNDdmZjc5ZjIzIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI1YjUzZDZlZTk3NzhmMzFlMTFiMzJiNzBjYjkyMTY5ZWU4MDhhNGFiMDIxMjBjMzc2YjgwNzVlNzMwZTJjYzA5In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_242212fc58b7463b8f636a2e7b99bf4b",
+      "statement": "packages/shared/src/protocol.ts is the canonical source of the protocol types and guards, re-exported from packages/shared/src/index.ts as @brijio/shared; the relay's protocol.ts only re-exports auth/presence helpers plus createScopeKey and the MCP server keeps a local agent-facing view, so changing a shared shape requires updating relay, MCP server, and extensions.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/index.ts#L1-L14",
+          "version": "repo-lines-v1:sha256:d77b9a3749a19ded81f80482377b5b0bba2345a7350c90d61c357b00ef42ee6e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmZTg1MjU4Njk4Zjk5NTg0NGU1MTJiOTE4NGVjZTk0OGU0NzQ0OWMyNTFkM2Q0N2Y3NzVlZDZjNjNmNTA4MDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxMWY0YmI3NTgwZTg0NjA1NjQxNjgyZTU2NjUyM2M1ZjE1Y2ZhZDZmODkzZjAwOTg0YzRhZTZhOGUyODQyOTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/protocol.ts#L1-L10",
+          "version": "repo-lines-v1:sha256:6d0c1eb868438a541fb47382597c1c48206be464f8109b1048ae2ad177c19977:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhMDM1NGEwMmY1ZmVlOTQzNjQyOGRkNTc1NzQyNWIxYWY0MDY1YWRlMGFjNjYyYWJiZWZkMTFkNmZkNmFjNWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBiNzE3NjJmNTI1YjVjNGYzNWMwZTg0YTk0ZGI0OGQ4YzJiZmE0OTNlNTc0MGM3YWVjZjQxNDkzN2M1NmJhMjMifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/protocol.ts#L1-L18",
+          "version": "repo-lines-v1:sha256:00b3c794d41dc765680393e2e0f95bc1a9baf356fffdecb56c2ed2e0a206843d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4MmIzZjMzNDY2OGEyOGMxNmJlYThlNjQzMDdkM2JhMDYxY2YyNDM2YjlmODAwNWI0OTRjZmM2ZjMyOTFjNTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_87a35ed6cb67477a8ff2c54516ee8492",
+      "statement": "BrijioRole is 'extension' | 'mcp'; an AuthPayload authenticates with role and token, the relay validates the token against its accepted pairing-token set, derives a SHA-256 scopeKey, replies with auth_success, and dispatches subsequent messages by the authenticated role.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L19-L37",
+          "version": "repo-lines-v1:sha256:584e429b28f469b79fa5b9ed67db01d9bea4adf6eff9d5885bb4ecc4e7686f79:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyYjEzODgyNzBmYTlmZDNkZTM0ZDI1YWVjZDc2ZTRlMGRhNzFmODVhZmJhMWU2NTE0YWU0MDMwZTI1M2RlNGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljZTJkMmUyZjg0MWI0ZmQ5NmQxZDY1YmU4Nzg4ZDI2OGIxOGIzZDBkZGYyZmE0NmU0YTIwYjcyZmY2MTUzNzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRmN2FiNjA0NzAyMDc0MTY0NjE0ZjlhZjEyNDdiMTQzZTA1M2I3NDc3MWMyOGRiYmM2ZGE5OWFhMDIwOTA3ZDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk4MjZiNzhkYjhmMjE2NTdiODM4ZTU2NTQ2ZTY5ZjMzZDJmN2NmMjVjMzY2MTJjNzE4Mjg1ZTJhY2U5NWVhZjkifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L150-L195",
+          "version": "repo-lines-v1:sha256:2c3cddaf76513ba2d708f136d3097c9cef5d3c66768da879dc9c46d39fb704ee:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExMDBmZjE4YzU0YTYxMDJhYTYzNGE2N2QzN2I3NmIxZDJiNjc2OWU5NmE5NTg0Nzk2NTg5M2NjMmNmNTdjZmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhhZWNhYmIwNWJhZWQ0NDliNmVmY2I2YjA2OWRlYjlkNzFiOTAyOTFjMzJmOTAxOGU2Zjk4NjMxNTBkNjM3OTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIwMGM3MmU3NDMzOWFjMDE0ODI3NTZlZDQ0YmZiNDlhYmMyYTZjMzVmZDhiYzlkNmU2OWQ3YTIwOTZlNDU1ODEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_826da9a5dc094ceb97da4bf5b911c7e3",
+      "statement": "After auth the extension receives a browser_presence_request and replies with browser_presence_announce carrying BrowserPresence (browserInstanceId, label, browserName, profileName, capabilities), which the relay upserts into a per-scope presence table keyed by scopeKey:browserInstanceId, preserving connectedAt on re-announce and refreshing lastSeenAt.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L39-L57",
+          "version": "repo-lines-v1:sha256:d7fdd184931fbb962b82199c7cb92c653849e01a2e2501ec42f718052352056c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiNmFhMDAyOTc0MzlhYmE4MjljMzIyMDA1NzRlMzZjNmQzZmY5NTc2ZTU1NTJlZGNlNGI1OWJlYzQxZDI5MjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFhMTJiNTY3YWY4NWQ5ZGVlOGFlNGQxZWQ3OTQ3MDcyZTczNjA4ZjJjYzBiMjFkYTBjMTM5NmQyM2EyOGY4YjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVmOTQ2NWFlOGNjNjExNDIxN2IwZTMyOTA2MzFjMjg3OTM3NzhiYzIwNmJmZTE4MTVkMjE5OTkxNjEzOTc1ZGUifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L225-L255",
+          "version": "repo-lines-v1:sha256:fa5dcd034cd0980e2d47f0b5a12dacc243973a9111a94954dab5d7c48c626894:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZDk5MWY0YmI1OWE0OGRmNTdlY2M5ZTA4NTUxNTJhMjEwYzg0ODY4NTJlNjg4YjRmNzZiNmEyYjk0ZTJlNDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRkNmE3ZDE5OTY4MjEwZmQ2MmQyYjFmODc1ODRhNjEyY2RmMDhiMmNmY2ZiNTMwYzgyNWY3M2I3YWQ2M2FhZjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcwOGRlNzgwZjkxODNhOWNhOWY0Mzc3OWUzNzdkMzM5MDI4Njg1YzNkMGVkOWFjYjFkMWZmMTc4OTJlMjgwMTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d100f6be1dfd4fe9901dbe01bc9a4231",
+      "statement": "BrowserCapability is a fixed union of capability flags advertised in BrowserPresence.capabilities and validated by isBrowserCapability, covering reads, actions, batch, navigation, file upload, download/fetch, and screenshot.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L21-L37",
+          "version": "repo-lines-v1:sha256:17063420fa63252f57446384b1c9927ea1fe34a6bde89c9ffae2799bb632c9eb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmZDY5NTNlMWY2Y2FkZjg1YWIwOGViOTA4M2Q5NWJhNTQ3YTI2ODBhNzdhZTU1NjgyNDA2MGQzMDU5MTVhZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljZTJkMmUyZjg0MWI0ZmQ5NmQxZDY1YmU4Nzg4ZDI2OGIxOGIzZDBkZGYyZmE0NmU0YTIwYjcyZmY2MTUzNzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE2N2I5NTNhMjRiNGI0YTJiNTc3YmYwMjk1NWE4ZGY1MGNhOGJiZmE0MTgzYTY5OGI4MjVmOWU5ODA2NzRkYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk4MjZiNzhkYjhmMjE2NTdiODM4ZTU2NTQ2ZTY5ZjMzZDJmN2NmMjVjMzY2MTJjNzE4Mjg1ZTJhY2U5NWVhZjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e26f05306c2140a799c76ef467564881",
+      "statement": "TabInfo (tabId/windowId as raw Chrome/Safari IDs, title, HTTP(S) url, active, supported) is exchanged via list_tabs request and tab_list_response (ok/error), with the relay forwarding list_tabs to the extension and routing the response back by id.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L59-L88",
+          "version": "repo-lines-v1:sha256:e0ed47b292ca214744f38eaa0dfe0943f23073ec71a3d9706dac8c19261d4662:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiODk1MjJmOGJjNDRjM2NkMjZmNDdhNDM4Njc0ZmM3NjM1MDNmYTNhMzBmOWFmNDRmZGE0NWRjNjc5YjZjMDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRkNGQ0OTVmMmNjYmNhYTU4NGEzMTg0YzA2NmEzMjc5MGM0MzgzYzFiNzM2Y2Y1ZGNhMjQ2MjdjMTVlNzMxMWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0MDhlZjIyMTBjMDViODY2MWZhNGI0NDY3YzBjZGZhYzRmOTAzOGNlMGMwZjY4YzVhYTE0Yjc1ZTlmYzgyYjQifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L312-L340",
+          "version": "repo-lines-v1:sha256:626a966dbb0bc9bd439d7ead6563420ac880af1a44cc3c8a80eb8ae0b26000e7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2NGViYzFiZDNjOGI0MDFiY2EzZTQxY2QwMzM3YmRiMjVkY2M0M2FjODUwYTk5NTg1MDBiOWEyYTI4NDc4NjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiMTUxNmExMTc3YWJlYzA2NTkzMzNlNGUwZWRlNDMxMGY0MjNlNDQwMThlNTI4NzNhM2YxYWRmN2ZjNzZlMWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRhNjcyYTljYjI2N2Y3YmMwY2ZlMjUyYjVjZDZlZjcyYTljZTY2NTAwNDNkYjhmNTI0ZDE1NzliYThiMGQ5YTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc1NzVhYTFhNDZiNDI0NjdkYzFjNjRmNjdhZDIxODQ1NWRhZGJiYzg4ZDEwYTUxMmNiODA5YjI5MmY5MWVjNTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_755e30e36ab840959563c473c81e924c",
+      "statement": "Large file uploads use a chunked staging handshake (stage_file_upload_start/chunk/complete with an uploadId, plus staged/ack/error payloads) that targets a browser via target.browserInstanceId, after which an upload_file perform_action references the staged file.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L90-L175",
+          "version": "repo-lines-v1:sha256:34600f1f5dc8d42ee18d88784727d79971486a8cb09f09a0eeebb66fa51a91c9:eyJzZWxlY3RlZExpbmVDb3VudCI6ODYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwYjE0YjY3M2NlNzUwNGQ3ZGUzMTgxMzMwNjVlNGEzYzAxZTM1YjE0NGEzYzY3MzJhYzMyNGM0MmE5OGZiMmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxZDE1ZTJkZmI1NzY0ZjBlNzIxN2VhNDE2ZGViNzk3MmU1MDE1ZGI4MDgzMzgzMWUzMmM2ZWIxYWJhN2M1MmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiMzQ3ZjIxODgwZDRiNmI5OTVhNDAwNDk4NTU1YzBjMjc5OTkwOGY0ZDQwZTM3YmU1MjliZjM5NGEyZTk0OWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVlYTkwYjQxOThjMjM0ODFjYzExZTkzNmQwZTA2NWQ4MWMxOTdjY2RmNTQwZWQxNjk3YTMyODI5YjNjY2MxMTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bc49d1c3962140a893370779cad2139c",
+      "statement": "download_status requests report DownloadInfo/FetchResourceInfo items with a DownloadState and a capability of full or not_supported; download_file initiates a browser download returning a downloadId and initiated/initiated_fire_and_forget status; fetch_resource streams start/chunk/complete/error messages sharing one fetchId.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L177-L260",
+          "version": "repo-lines-v1:sha256:144308336aadbfb342b055f4e8077661888ec4abf52df48364eb6d061ea35201:eyJzZWxlY3RlZExpbmVDb3VudCI6ODQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViYTRiMjM2Yzk3MTljYWFhYjI0NmEwNzdlMmJkOTNkYjkwZjFmMTZjMjlhYTIxYTE2ZmY2NjE2ZWMwYjQ0ZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0MWIyNGEwMTkwOWI1ZTllZDcwOWYyYTc5NTJjZDdiOTRjNjQ0ZDAwZDAzMDk0OWE1YjkyMjY2NWYzNGMwZDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEzYTBjN2MyODkzNzY3YWU3MTcxMzJjOGMyYmY3MmQxZjA3NGYwOGI3NjY1OGY0M2VmMzZjMDUwYjBiZDMyZDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYzYjlmY2RkM2U3OTI3NTVjZjE4NjdmOGEzNTc4NTgwZmVmMmE2OGI2OWExZjBjMDNhYTAyMDk5N2JlZTkwNmYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_80de491512eb4466be385954ba581382",
+      "statement": "perform_action wraps a discriminated action union (click, write_text, set_checked, select_options, submit_form, upload_file) with structural targets (ClickActionTarget, FormControlTarget, EditableActionTarget, FormSubmitTarget) and optional ApprovalMetadata, and each action returns a typed result-data shape via action_result with optional contextStale flags.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L420-L540",
+          "version": "repo-lines-v1:sha256:951523ce64985a03e640a75cfcfcef6ee52ec311854e8a2a24b26c55863b943c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwNDE2NjJiZDdkZTg0MzhiMmUwNDM1MzEwNzA4ZGVjMTQxYzFlMTM3ODdjMGMzMWY5NDg4OWFjZGQ5OGQ2NDFjIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIwM2FkZTZmMzhkZGUzMWNiMGY5ODU4NTE1ZjNmYjliNzVmNWY4YmVmYjdmNDhmNDIyYTM5ZDk1MTlmMDM4ZGM3IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyOWQ4ZGE1MjViNmM2ZjJmNDc5MzE4ODY1N2FhMDdlZjU2ZGQ1NTQ5ZTE2ZjY0MjQzZTU3Zjk2MWM0NDI5ODUwIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_4c431cf05c48495d8aebed0715eca6b1",
+      "statement": "perform_batch packs 1..BATCH_MAX_ACTIONS (20) actions with optional pageContextId/visibleContextId/continueOnError/readAfterActions, and batch_result returns either a whole-batch error or per-entry BatchActionOutcome/BatchReadOutcome results with an aborted flag.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L542-L600",
+          "version": "repo-lines-v1:sha256:76d7cc61541c8f26cd0e3e0be805e8528c4445114ac3129ab5d842712f60bfaf:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmM2Q3OTk3OTYzZjg3ZDcyOGU0YjU5OTZiZjIxNjI2YmVkYjk0Nzg0YjY5NzAzNjk2MWU5MWY1NzdhNDk3ZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBmMmFkYmQ1N2ViOGIyYWY5ZGUwMDBjNGFiNzIyMjg4YTYwODg2ZWRkNjFiYzQ5ZTliYzJlNjlhNWM5Yzc1ZWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMzYmM5NTlkZTBiYTc0ZTNmODFhNjczNjE1MWEyODZhODlkZDYwOGNiMTAzZDYxYTI4YmNlMGRjNDcwY2M0ODIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f9d16b606cdd405aa79baef680ac44dd",
+      "statement": "The protocol covers get_page_context/get_page_content reads (with a 131072-byte default chunk bound), navigate_to_url and open_tab navigation responses, and capture_screenshot responses with base64 image data plus dimensions, each with a narrow per-surface error-code union.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L14-L18",
+          "version": "repo-lines-v1:sha256:b54cfb0ffcd453ec3a5d1a0e9dda21b76ea53c1db5d8e4bdb582dcd1642a94c3:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjg5YTBjZDNhNTIzNzgwMDFkNmMyYjc4NmJmOGQ2NjQ5NTlhZTk2OWVkYTNhMTVmNDI4NTgwNGZjOTI4NmFlZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzZhMmFmZjBhZTJmYjFmNTlmZWE1MTk4NTQ2MGRmYjVjNGMwNTNiMjRlZGI0Njc3MTk3Yjg4Y2MxNTkxZjk0NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2IzMjBkZDgwNjlkODMzOTczYmNjOGVjOTRkYjIwMjcwMzA4ZjNkMmE5NDkzN2U3NGFmNDVkYjE5OTE5NDQ0YiJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L700-L790",
+          "version": "repo-lines-v1:sha256:f21130811486db12f6f860e07ba071f2271b31fb2a651f316df9dcb0f3ff6dc9:eyJzZWxlY3RlZExpbmVDb3VudCI6OTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIzODU0MmI5NDU5ZDYzNzcxNDFiYmJlZGY0ZDUwMWRmNGJmM2Y3Mzc2YjA1YTZjMTZiZmQyODNlY2M2YTVhNGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxMjYyMDM5Zjg5ZGFiN2UwNjZmNjJmMGZkODE4MDczMzdlNWUxZTczOGQyZmQ2MDMyMTQyZTU3N2JhYWQwODQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlZWQyZTViNWRkOGI5MjQ5MTE2NmI2YjkwMzljYjNkMDc4ODhlYjZmMWIwYjFjM2ZjZTA3NWM3NWVkN2Y3ZjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmYjY0NGU2YzAwZjI1YjI2ODNjMTc2ZTZiNTk2MWI5MjM0YjAwNzE3OGY1YWY5NzA3MTRhNmJlZTJlMzYwZWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_278435acb039464b8393dbcf59d1f73e",
+      "statement": "BrijioErrorEnvelope is the only non-message frame, carrying a BrijioErrorCode and message plus an optional browsers array the relay populates for ambiguous_browser_target; createErrorEnvelope builds these and per-surface error-code unions narrow codes for specific responses.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L300-L320",
+          "version": "repo-lines-v1:sha256:872beb0a92102f8d089e204585e0d2d980dba6c609f09fc837e71563ad6b7b96:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmMTBhYzQwZmFkOWNlNWJkMjMwN2IwNzNkNTgwYjc5Y2Q4ODdiY2JjMTM3ZjNhNWNkZGM2ZGMzZTcwMDYyMWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlNjdkOGQzMjZkNDQ4ZTY1MmQxZmRiNWIyNDBlNWNmYzE2N2NjNGIyODNkZWEzNGFhMThmNzY1NDZmNzM5ZmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1ZjA3NWQyZGQxZjIyODU1NTQxMDg4YTA5YzI3YzIyMzQzM2UwNjIwNDZhYjUwMTUwNGJlMzdmMTk0ZmE1YzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkZjI3NjdhYzNlMzlhMDg5MGZkMWQ3NGRkOWI0YzM1ZjQyMzFjMDA2NzYxZjdiOTg1NTliNWRkNmUxMTQ0MjEifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L325-L360",
+          "version": "repo-lines-v1:sha256:c582d5d3dd7258256b6085d7fe599c22849b63f53784925a764dcca4011b45bf:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1ZmQ4N2IyYTVlN2Q0MmQyMjMyMmIxNWQyZDEyNzNlMWFlYzVmODg0Njg5YjI2NTE4NGZkNTgxZTJjZTQ1OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY2MTYxM2FkMmM2YTZjODFhYjFhNWNkM2Q3MjJmMzIzODU0YzRmMDgwNDgwZTM0OWM4M2NiYjViZDMxZDI5ZTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY5Nzk5ODZiOGRmMTAyYTEyZTBmNzNkOWQ2NmNiNzVkMWM2YmUyOTkyMTUwOTI4M2ZjZWNkYTk0MGFlNzQ4MDYifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-12T01:10:22.612Z"
+  }
+}

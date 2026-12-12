@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:44e5551c05c81292ce737b0f74e7134890d82b69673c8546a4254f46acf9d0b6",
+  "claims": [
+    {
+      "id": "claim_e328ecb4f9e741beb48a390b20039b17",
+      "statement": "BrijioBackgroundController in packages/shared owns WebSocket lifecycle, reconnect backoff, keepalive, request routing, and approval gating, and is injected with browser-agnostic adapter interfaces (ActionAdapter, TimersAdapter, StorageAdapter, SetupAdapter, PageReaderAdapter, PageActionAdapter, PageBatchAdapter, PageNavigationAdapter, PageOpenTabAdapter, PageScreenshotAdapter, DownloadAdapter, ApprovalAdapter, TabListerAdapter, createWebSocket); the Chrome and Safari background modules only differ in adapter implementations.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/background.ts#L337-L560",
+          "version": "repo-lines-v1:sha256:4d1a14095180c7a5d58259da3199cda859d8d10fc04d6780aa40f30eb13e1941:eyJzZWxlY3RlZExpbmVDb3VudCI6MjI0LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJjNDBlZGJkNGQ3N2U2NTc1ZDQ2YmE0M2RjNTI1MjViMGExMWQ2NDQ2NTBhNTE2OTdiNzVhYzEzNmM0NTRmODljIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0ZDVjZDJmYjRmM2RmODg0NTE1MjU1YjM5NTIzZjJmOGI1NDcyYmVlYTlmNTY2ZmZjYTIwNGRiODAyNTYxMDQxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI2MGUxNjVhYWUzMDQ4MWViMDhiYmI0YjcwMjk1MTEyOGE5Nzk5M2IxM2NhZDhlNDNhYjc3NDYwMTliMTE3OTVkIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI1NzIyY2E5NjlmMDJiZTNjMTQxN2U5MmFhOTI3NDZjNGY0M2YzZTRkNmM0NTEzMzljNmY0MDliMDYxMDA2ODM2In0"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/background-entry.ts#L201-L246",
+          "version": "repo-lines-v1:sha256:a3b9a83a2c75a9edc209e0dcc1c38e2d5aeddc59a1e5ae20b33efab30e2a7bb1:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViZDQ5MGJjMTQ1NTdjZmRlOTNhYmQ1MjgxY2RlZmZlM2Y1OGMwMWNmNjRiNDk1N2Q5YzA3MWE5YTQzMzdhM2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMyYjVjZGQ0MTkzNzI3ZDZiZGY3MmYyODIzNDJhMGZiOWZkOGVhOTQ1YTU0YTNjZmRjMmRlYmJlMDY4NmE3YzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEyNzcwNmRjZmVlMmY1ZGYzMDU1ZWE0NTE3YWI3Mzc0YzE0Y2EzZjQ0OThlYjNkM2VkODQ1Mzg3OWQwYTNmZmEifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L287-L344",
+          "version": "repo-lines-v1:sha256:4f527340375f98d40a5695578a9d816ecd6ca5c64c869e2190bbc4dfff81e619:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxMjg2NmQ2MjFmNmJkMGRlMTFkZGFjMzBmMzc5YWNiZmJmYzFiYTU1YjY0MzEwMDU3NmJmZjc2NWZhNWI3OWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg1NzY2NTdjNjI4YjA4OTQ3YTA5YzZkNjAyYjllMjRjZjQ0M2I2OWM1NWRhMTJmODYzM2VkMDliMTVhZTc2OWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0N2Y2NDc1ZmM0Y2ViODM0NzRkNTVlNWQ0YjI0MzBjZjBkNzE0MmZjNjFhZGRmYjNjYWMyNTEwYzZiOTU5YjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d6dd19b054c5420bbc32796efeecb02e",
+      "statement": "The extension connects and authenticates only after an explicit user action (action click calling controller.handleActionClicked, or a connect popup message calling requestConnect); there is no automatic connection on install and no ambient background behavior.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L37-L52",
+          "version": "repo-lines-v1:sha256:7f292e2c18bce83f6c33f8ae5a22400a37c4a1de528040a114b871e61c345c33:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5ZGNiZDAwMWZlYmQ2YjMwZjJkY2E5ZDRiYjgxZTNmMDJkODhmN2M2MzAwYzRmZDllNzY2ZjQyOWMzN2VlNGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ2ZDEyYWVmNzQyNWFiMjEyMGNkZDkwYTk3ZjM5M2I0OGUyNDhhNTAzMjA0MzYzNzRjNTA4ZTNhMGZmNmU4YjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE1MmYyNDE2ZjUxM2QzOTczMWQ1NjExYWY4ZTQwYjQyZGNmMTZhZWEzMDQ0MGNlYjVmMmY1YmExNTkwYzJiN2UifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/background-entry.ts#L226-L228",
+          "version": "repo-lines-v1:sha256:0bd2dec99845821fc3c3211ff371500c5f6f99a59e49bcdfc211f4e4804fb6b0:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzRlZjM3NDE1ODkzN2UyZjhhMDU2MDUxODMwN2RkMGQxNmVjZDU5NDRhNzZjNjMxZjRmN2JjMWU1MDJhZjBhYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzY3MDk4NjNlZjU3NmZlZDBkZTdhZmIxNGYwZDczNTYxOGE2MDEyNzNlM2ViOWE0OTBhOGNiNTRhODI3ZGQzZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDEyZjE0M2Q3NGQzYjQ1MGViNmVkMTI0Y2NlOTMyNzRjODBkNzQ1NDZkNDUwMmZkMzIxMDc4ZGIwMGZkNzFiOSJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L397-L430",
+          "version": "repo-lines-v1:sha256:4e4b57d15eeac07e8c2b73f921c6afb2c798ec3fc02dc47e90a2d0b19ebc4044:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzMzk1ZGNhODk3NGY5ODhhNzRiZWRjOTQ5NTNiYTYyZDliNmI0ZWUwN2MzNDRmNjVkNjEzNmQ0YjRhZTg1NTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkNjgyOGQyMWNjMzgyYWZlZTIwZmU4NDY5OThiOWQwNGNhN2ZmNGNhMTc3YmI1Zjc3N2U3ODZkNjYwNTg5OWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4ZTY2ZjE3ZTliMzQ4YjYxYjZlZGE5MTcwZTVkODJlZDljNjA1YTM3MDRhYzAxZTNhNzk3MTQwZjFlYTgyOWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9ab1d3bf1077483bbbfc1ca3485ea55a",
+      "statement": "BrijioBackgroundController tracks ConnectionState (disconnected, connecting, reconnecting, connected, error), drives the ActionAdapter badge from state transitions, and exposes getConnectionStatus with state, pendingRequests, lastError, and reconnectAttempt used by the popup.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L15-L23",
+          "version": "repo-lines-v1:sha256:be46f757ba306f6c2e107e7588354ce67f280442ffc49649e963f42c62172feb:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2ZkMjBiOGJhNDNiYmVmYjY2NjJhNDEzN2U2ZmZjMWRkZWM5YmFmZmQwMjM0ZTY4YTMyODVlMjJkYjE5MThkOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzJlZTEwNjNmODg2OGRhNTg2MmMyZTI1MTg5MWY1YjZjMjg2Y2NiYWRiM2QwMDkxNDc3NTc1YWFmOGU3YzcxMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODE2YjBhZmEyNmNjOWZlZmZjYzU2NDNlNDI2M2VmMjE5YWE3ZGMyOGQ2OGIwOGQxNTM3ZDc4NTI5ZWZhNmQwZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzQzMmUzZjM1Njk3ZTUwM2JkMDA3NGZiMWJhNGY3NzNlYjJjYzVlNmFjMTcyNTAwZmMzOWU3ZjA3ZWY3NjdhYiJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L440-L470",
+          "version": "repo-lines-v1:sha256:b32f7c267c4e646da4e1cddeca2c86a2c794648a57948e42e6cee1f722793d4e:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmOGRkNDEyMzBjNTdkMzhjMTNkMjZiMTBiMDcxNzAxMmMyNmViMmE2NDk4NDI2MzcxMDBhYzdjZmQwYjQ4NWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNmM2U3MzUwOGQ2YzE4MGY3MTU2NTRmMTk3YmIzYjc4ZjRkMDQxYWNmMjk0ZjhlOTNhZGU2ZjAwOTgzNTMzZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUwMzdhZDI0ZGM2ZGE2ZWIzY2ZmZWJmZjgyY2E1YzIyZGViNjE4MWRlZDkxYmIzMzIyZTkzNzdhN2U4NGE3YmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d8a0359a175b493c9514086f2f0ff4a9",
+      "statement": "Reconnect after unexpected close uses exponential backoff with jitter (1s initial, 30s max, factor 2) and is suppressed when manualDisconnect is true; an explicit disconnect clears approvalSessionGrants and suppresses reconnect.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L483-L500",
+          "version": "repo-lines-v1:sha256:0f09bbf8e6f4247f433f6eef25123d6017a888b62aae8caf470d356d64dcc464:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3YzExYjAxY2MzYTgxNGI2ZGRiMjMyYjViMjg1OTkwMjY1NzU5Mzk0ZDU5OTk4NzQ1OGYyZDY0N2RjNjJjM2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzZjkyZTMxODM5OTNiZGE5MmI3YjkxZmVhY2Y0OTBhZjYzYWU0ZmYwOWY3ZTMwMGU1MGI1N2Q3OGM2MGJhZTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5MGZlOWExZTZkYTFkZTljYjkwZmY2NWVjMDAzNTlmZjE2MWQ2NWU0Y2JjMGQzMGFjMDBmNDQzODZjNzRiZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQwYWU2MzkwODljNjZiZjdjYmMxODJiMTYwMTVlNTExZDg0N2I4ZDJiOGNhZjRkNTNlMTJlODMzZmQ1ZjA5MWYifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L502-L540",
+          "version": "repo-lines-v1:sha256:50d62c00c7c829dc449ac8956de17b0ccf0e1f9a2e27f2bc2251e603fba51265:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0ZGIzNTc2MGZmM2M3MDc2YzE3ZmI3OGM1ZDlmMTIzNDM0ZTcwNTc0Zjk5YTM4MjIzNDA5YmNjYzU0NDEyZmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1NTU3OWFkYmE2ZDk1YjMxYTFkZDk1N2I3YmQzZTBiZjlhYTFjYmEzZjY1NTNmZTczNmY4MjdiZjAxNWU0ZTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU1YmM5ZDdjOGM0NGRmZTdmMGZlYzEwMjc1YWZmZDM5YjY4ODQzNWM1MDRkOTM4ZThhYWFlYTEzYTM2OGU0ZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI2ZWU5YzM2MjdmZjc5ODY4M2VlMDA5YzdlOTI3MWE4OTg4ZTZlZTU5YjEzYmVjZGM0ODE2MDI5NDk1YTEyMWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bc2ab54cd06043f3a7959df0b37bd8d4",
+      "statement": "The Chrome manifest is MV3 with a service_worker background, host_permissions http://*/* and https://*/* granted at install, permissions activeTab/scripting/storage/tabs/downloads, minimum Chrome 116, and no content_scripts entries (content scripts are injected dynamically).",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/manifest.json#L1-L40",
+          "version": "repo-lines-v1:sha256:a389ff181dadd0ff46f415bba4054e6e60bbcd0615d4a3d2f6e8bef78b937ca4:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2ZmIwOGZkYTFhY2I5NTdiNjExNmJkMzc4MTFhMWZlNDFhMDE2MTFjMDYzMWVkYmY3ODZkNjg4OWEyN2E1NWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e5f786c3f285470a93828ecbcf0da688",
+      "statement": "Per ADR 0030 Chrome grants broad host permission at install, so hasRegularPageAccess always returns true and only isRegularPageUrl (http/https) gates page eligibility; there is no runtime permission request flow.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/permissions.ts#L1-L15",
+          "version": "repo-lines-v1:sha256:40d65c495a372d61f000a940c71797467e93cf03c939ab79ee3bf2e4807c04d2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExZThhN2JhMTBmNmEyYTcxNDk0ODdiMzFlYzRkNmQ0Yjk1NDg5Y2MxNjdhNjkxZWZjZDE0MzUyODdjZDdiODYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8b95fcee5aa040df9b2e6ee18d0d17e9",
+      "statement": "The Safari manifest is MV2 with non-persistent background scripts (browser_action not action), inline *://*/* host permission, and statically declared content_scripts for http/https; a manifest test verifies non-persistence on iOS/iPadOS and persistent:true on macOS via create-platform-manifest.mjs (ADR 0051).",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/safari/manifest.json#L1-L35",
+          "version": "repo-lines-v1:sha256:408cda1bc648c2fb17c8cf78eda350d894765da0a90527456e44274e85336c1e:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2ZmIwOGZkYTFhY2I5NTdiNjExNmJkMzc4MTFhMWZlNDFhMDE2MTFjMDYzMWVkYmY3ODZkNjg4OWEyN2E1NWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/manifest.test.ts#L24-L46",
+          "version": "repo-lines-v1:sha256:5bdef58ad304099e9d0b7ae0db87018d9335d9e291e0ec9be3f720eac9a94176:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0N2UyODk5MWZhNGU1ZjkyNTIwOTY2N2IyZmYyY2YxZmM1ZDczZTgxNmIwZDRiODNjZThhMzZlNDNjNzgwZGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1ODBiNzY1MThkYWU5NzlmYWViZDAyMzY3YTI5MjkyYTUwZDk3NjA5MjI1MWEzOGE2Y2UzMDg4MGJhNDI4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY0NDQ5Yzc1MGFiMzE3YTBmZTkxNDhlOTJiYzczN2EzNGJlZjVhMzdkNGE3OTQ2N2NhNmY5OTM5MTVlN2Y1ZWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d6e82ad3630e48249e1c4b70c0883752",
+      "statement": "Per ADR 0019 Safari grants broad host permission at install, so both hasRegularPageAccess and requestRegularPageAccess always return true.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/safari/src/permissions.ts#L1-L25",
+          "version": "repo-lines-v1:sha256:8a9db02cb836738cffc575a7eb9b3a21744a2c0fb5d55ec22de5c3dec6c0b36c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1NDJkMTBlYWUzMTQyYTNhNDM1MmNkZGZkMDEwM2Q1MDA0ZTNkYjU3MDNiNWJlOWE5Yzc0OWQ1Y2E3OWQ4ZWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8699536806a74985aa014d2012edbda9",
+      "statement": "Safari only supports text badges: SafariActionBadge.setBadgeColor and setBadgeTextColor are no-ops (ADR 0019), while setBadgeText and setTitle are functional.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/safari/src/background.ts#L192-L216",
+          "version": "repo-lines-v1:sha256:69c64b47b61397b85bc005eba8e6baeec1253d1c440db4b895b11588522e8eaa:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0OGJjMDY4OWYyZGI0ZmYzOTYwNjk1N2U5M2UwODBhOWI4ODA2MTdmMjlhYmQ5ZjMwOGRiYWEwOWFiYjUwODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYwNWU4ZmFjZmYyM2Q2MTRhYWFlMWMyMDY4N2MxODcxNTM3MTkyMjIwNmVmNGI3MjJmMWMwM2Y4N2VmYWEzNTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3ODE5MjM2NGM2NmJlMDdjM2JhNDlhY2M0MDA5YTE1NzBmN2ZmMjBlOTAwNjRiYjdkNWZkNDc5ZjgyM2YxNzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6524293b31014ab290976c829ded132a",
+      "statement": "Safari has no browser.downloads API: SafariDownloadAdapter.downloadStatus returns capability 'not_supported', and downloadFile is fire-and-forget via tabs.create returning status 'initiated_fire_and_forget' and downloadId null, whereas Chrome uses the full chrome.downloads API.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/background.ts#L172-L225",
+          "version": "repo-lines-v1:sha256:2c027d88473ce0f359996bfe91f1895ba7684f19e5f331d01565d332e835beac:eyJzZWxlY3RlZExpbmVDb3VudCI6NTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmYjVjYjM4ZTgzYWNhNGY5NmQxM2I4ZDAzN2MyNDhjMjhkODJjYmY4MjkyZDg3ZGZiNmRlMjgxMGEwZjM4MWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRiMmVjMmIzOGQ0ZmNkZGFkYjYwZDRkOWZiMGU4Y2M5ZmQyZGZjNTlhY2FhYWIzMGYxZGRjNjM1YjhkODE4YmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMxMDI3NWNkNTYwZjBiNGQwZDc1NGUzMDNhMzdiMGVkYjJhNTQwYmZhMjQ2NDdhOGQzNzM0ODgyZDJiOTgzMDMifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/background.ts#L283-L306",
+          "version": "repo-lines-v1:sha256:4971658e632d83801260cc6ed4caa2d3c52cf16857ca6101e545f3c0b612795f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1Mzg2MDlkMGNhYzY2Mzk3Zjk2ZDEyMmYwMmI3ODc3Y2M2OWZmYjJjMGUzMzM1N2Q1ZjI0NTI2NzFmYTc4OGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRhMWJkZDVkOTczYTExZTkwMTFlZWYxNjUzMzU0ODJlY2MyNDQ3ZmI2ODFhMzQwY2I5MzgyYmJjZjdmZDFkMmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFjMDhjYjdiODU0OTI2NGYxNWIyNGMyM2EzOTJiOTQ2YjM0ODM1ZTMyMDg1NGUwYWM1YTA1MzNjNTZjOWMzNmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2e684e2469794c308f74049f5671be8d",
+      "statement": "Chrome's popup uses promise-based chrome.runtime.sendMessage while Safari's MV2 browser.runtime.sendMessage is callback-based and is promisified in the Safari popup wrapper (ADR 0031); both use the shared initPopup for all popup logic.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/popup-entry.ts#L1-L25",
+          "version": "repo-lines-v1:sha256:8c846343947648865770fb0c4b923e0087a311220dbc56d45a308a4704713bcc:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzNWY0ODczMTk4MmEzMzdlOWZjYTA1MTg1ZWZmMmI0OWU2NTU0N2E5M2VjZTFlNDlmNTVmNTdiZmI0YTMxMzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/popup-entry.ts#L1-L36",
+          "version": "repo-lines-v1:sha256:0437d9f30d50312f26f0cd96b7720495df7190f4ba53509973f9e7f5f1f076df:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3MWRmNzQ2NGUzNzI5YzA4NjUxOWIwYWQ4NjdkNGRlODA1ZWE2ZmU4NWM5ZmM2NDliYmIxZDhkYzcwOTUwMGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/popup-init.ts#L1-L14",
+          "version": "repo-lines-v1:sha256:eab8c0b1009bcc551737fef5bdd09c2c551a219ffa7a3d2366bc030bd16b146a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwMTUwNWFmYTJjMGE0MDhlMjJkYjllMWQwMzdjNWM5YTU1OTI2NTQ2NTkxMWM3YmUwYWFlOThiZmNlN2Y1OTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzNjkyZjBlOThmODk3YTUwMzZkOGI2MmYxM2UxMzYzNWNkMGRhYTkzMGZjYjZkOGY1ZTAwMDA2MDliYWFjMzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ1YWM4MzMxZDRmYWFiYTcyYjkwZWNjY2I4ZjhkY2I5MDI0NTY5MTk5ZTQ4ZDg0MDljMjE0OWY4MDQ1Yjk3OTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9c4eeefa1d904281adcec8e5ebb5b42b",
+      "statement": "Sensitive actions (submit_form, fetch_resource, download_file) require user approval via ApprovalAdapter: getActiveOrigin reads the active tab origin, requestApproval injects content.js and sends show_brijio_approval rendering Approve/Approve session/Deny buttons, and unrecognized or malformed responses default to deny; session grants are cleared on disconnect.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/background.ts#L91-L150",
+          "version": "repo-lines-v1:sha256:cb4f657d0efdbd874bbe4b4392297ea76b778e0bd4bce905378b237dc416defa:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1NTc4NzZhYjIyNmUwYTM2MDFmNWU1Mjk0ZDUwNGZiZGU4ZjdkYTlkN2JmZTVkZWRlMDQxODUxYzBkZGUzMWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkY2Q4ZTcxOWJhZjMyZmE3ZDY2NTIzNmQxNGZiNWFkOGJmNTg4Y2VhNjVjOTk0MDAyMjY3YzZhNWNkODY2NDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEzMTNkMWY2OGFkMjQyMzg0ZDNmOTI3YjZlZTNkODQ3ZGJlYzk2NjIwMTNlNDJlZDkyZGU5NDAyM2QwYzNlMWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlMWEzYzQ1OWI2NTU4MDVmNTdjYjgzMGM0YWVjZmI1YzUwYzQ3MzI5N2U3Zjg4ZDUxMjJlN2NmNzBmZmMzZTkifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/content-script-entry.ts#L75-L135",
+          "version": "repo-lines-v1:sha256:977b6736b212ded5dc0c4335703656a8cfae2400cc62089dc23713f829596260:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5YzAyMmJiZWNhN2FlMWQyY2M5M2E1YjljZDQzZGFmZmM3ZjUyODcyOGEzN2Q2M2UxNDJmMzMwOGZiZTU2ODAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIyNDAzNTU2ZDI4ZDE3YWQ0NmM1YmEwYmQzNDEyNjljYWNlNWY1OTAzN2MxMzgyOTllNDJhNTViZDQ4YWE1M2QifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L237-L280",
+          "version": "repo-lines-v1:sha256:98b5166f51dd24e40f6d9bbe94a3d667350f543c7eb2990eac50cde541dbbeb0:eyJzZWxlY3RlZExpbmVDb3VudCI6NDQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMyNDQ5YzY0MTMzYmYyNzEwMjMyMjE4MGRlODYxMGQ2MWE1MDkzZmVmMGYwMDY0YjdmNGVlYWFkMjkzOTY4OTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0NDNjNjdmOGEzN2JkOTUyYzQ3MWQ2ODBlMTA5ZTYxZTU3ODlmYTRmMTY5NDMyOTdiZTM4MjBmNjIwMTE2ZjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4MjZmNTY4OTY3YmY4NzAxZDI0YjRjMmM4MTNjYzAxN2VmMjZmYzQyNGM5OWI1MDYyMzkwYWI4ZjkxNTRlZjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRiMTc3ODJjOWVhYzhjMGFhMDc2ZTgyZDBmYjhhMjQwOTYzZGE2NGJiMzgyOWU2MWY2NzdiZmYzZTk5OTM3YjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7c5088cce1b44b8bb932e68b419f16f8",
+      "statement": "Safari persists desiredConnectionState in browser.storage.local and calls reconnectIfDesired on background start and on a brijio_page_active content-script message, compensating for MV2 non-persistent background by resuming a user-requested connection without a new implicit user action.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/safari/src/background-entry.ts#L286-L320",
+          "version": "repo-lines-v1:sha256:697201b41e3689db79a96e4b61912e507fbbedf728fe7c19f4dd248e31a6cbd7:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5YjMzZjJiYWJlYjNhMTg2MTE2MDZhNzgyZjRlZDBiNTk2YjNjZmJkNGU3OWIyMzg3OGExZmZlMTYxMTJhMTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiNDUxZWUzMDQ4MjY1NTE4YTQ4NjhjYzhhZmIwNDYwMTU1ZDM1NGMzZTVjZjE3ODc0YWU0OTNjOTBiZGZjMWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3YjU0NGZkODUxMWFlNGMyOTFjMzNjNWU0NjFhNDQ1ZDczZGM3OGJmMzBkOTBhYjM5OGNiNDljZTgwMjNiZGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU0OThhZjUyNzdkZjhjMmQ3NjAxMmJlYjgwMWUyNmEyZTM3YWE1MGY2MjU0NjJjNjU5ZDNiMjQ4YmFjOWU4NDkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5c8579ffb9d04fd8a219f6ddc088b877",
+      "statement": "Chrome injects content.js dynamically via chrome.scripting.executeScript (no manifest content_scripts); Safari declares content.js statically in content_scripts and additionally re-injects via scripting.executeScript for approval flows; both delegate to shared handleContentRequest/executeBatch/registerPageNavigationListener.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/manifest.json#L1-L40",
+          "version": "repo-lines-v1:sha256:a389ff181dadd0ff46f415bba4054e6e60bbcd0615d4a3d2f6e8bef78b937ca4:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2ZmIwOGZkYTFhY2I5NTdiNjExNmJkMzc4MTFhMWZlNDFhMDE2MTFjMDYzMWVkYmY3ODZkNjg4OWEyN2E1NWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/chrome/src/content-script-entry.ts#L1-L40",
+          "version": "repo-lines-v1:sha256:915acfe0cf7300ea59c22450f47223220b5255a1d18e0d80df1fd85483084b83:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2ZTI3ZTcwZTBlNjAxN2MzOGI3ZDk2MGJhNjJjMDczOTc2ZjgzMmUyNzA5MTdkM2I3Mzk5N2YxYjQ0ZjY1YzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjOGIyZjZjZmE5NTMwOTNkZWNmODc0NWI0MjNjMDM3MjE1Y2FjMDRjOTY1NGJkYTE1MjBjNWQ5NTdiNGQwODMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY4YTRmYWE3YTk1Y2FlODA2MzFhN2RmMTU5NzliMzc5MzQ2MTA0ZDc0NjZkY2U0MDk5MjNiMTM4MTNmMDQ4MjQifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/manifest.json#L27-L34",
+          "version": "repo-lines-v1:sha256:a085d786cfe9b3d66479d2e2376c706ac1670be64f8966117591f977e1dd9802:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1Y2QyZmI0ZjNkZjg4NDUxNTI1NWIzOTUyM2YyZjhiNTQ3MmJlZWE5ZjU2NmZmY2EyMDRkYjgwMjU2MTA0MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzA2NDhmNzdmZDVhOWM2M2IzY2RkMGFmNDlkYWExMjk5MjIwYjc1NDFlODhjYTE3ZWZlMWE2YTExNGI5ZmYyYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGQ2MjM4NGQ4MjdmZTdlNWJlYzk0M2ZmYWQxMmJhMTc1ZjEzMGZkMjA5NjJlOGI4ZDM4NjliNmI4ZTlhOWViMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSJ9"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/content-script-entry.ts#L1-L40",
+          "version": "repo-lines-v1:sha256:aa38de04a5a50070dcde465afe39dba2a162d6eef1e5b26972c1ad7005507c5d:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3MzIwYmU3OGZiNDk5ZTYxNDAwMzczNGM3ZjFiYmY4ZTkxY2I0N2E1ZmIwYmNjMWVhNWQyMDE4Y2UzYjA5ZWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3Yjc0NjA2OWQ5NDk3MmZjMWE4MjQ4NjA0NjcwZjYxYjQ0NmEwNmVmOGYyN2MzZjc2NDI0NWJiYzEyMTg4YzEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aa84517ef252425f87d29ca0dd449a45",
+      "statement": "Firefox support is planned but unimplemented; clients/extensions/firefox contains only a placeholder README, and a separate ADR is required before implementing Firefox packaging, permissions, and user-control behavior.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/firefox/README.md#L1-L10",
+          "version": "repo-lines-v1:sha256:65e3e3edcf91af5aaea5cf54c92515cf4105807fa85218baeaf5662e50bc0eda:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2NWQwODkyMTY4OWJjY2JjNWZlYTkxOGRmNmVjM2Q5M2Q2ZDBmNTRkMTMwMjFkN2ZkMzgwMGY2YjM1NWNkMGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxZDJmMjJlNzIyODkxNDJlM2Y3ZDZkMTM5MWQ1NjhjMThlODk2OWU3ZmM4Zjc0ODRmZThjNzgyODk4NzY0NjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_565b5314fdb74aa08e00c26ced7e76c0",
+      "statement": "Both adapters wrap tab navigation (tabs.update) in a 10s timeout so a hung update returns a structured result with a timeout error code, and treat a resolved-but-undefined tab as success because the browser accepted the navigation request.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/background.ts#L668-L745",
+          "version": "repo-lines-v1:sha256:364e462b4db5fac4c012d6157438b4f1e48874cfcdacac59fb0d32a6406d139a:eyJzZWxlY3RlZExpbmVDb3VudCI6NzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjMzg4NTA2NjYwZGNlOTVkNDZkNzE1OGMzZGU1OWJjYWU5YzhlNzNmMDRkNDYwYjA5M2E3YmU3ODhjYTE5OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2NzdmZTFmMWNkMWJhMmNmY2M3MGE2NjFlZWIxYWI4YTljMmY0ZTJkMTJhOWVmMjRkNTE5ODY2NDJjMDE3OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmODk1ZjQ2NDFmMTY4Yjk4MjE3ZjQwOWYwNDFlZDNiOTAxNzk0MTZiNDQ3YWJkMTUzMzhhODEwNzQ3ODQ4MzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlNDZkNWYxYzdmNWUxOTg5NDVlYjA0YWMzZjU5MjY2NzUzODZjZGNhM2NiYzUxMjdlNzk0MWM4N2U3NmMwY2UifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/background.ts#L351-L435",
+          "version": "repo-lines-v1:sha256:4826bd9ef96ea37e6300cd3a1ac328026e978487c14a71b71b69f4d0ef7058e3:eyJzZWxlY3RlZExpbmVDb3VudCI6ODUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjYWY1MGQ3ZGQxYWQ0ZTYwYTlmNzQzZmQ0NTFjZTA1ZTk0MGJmOWI3OTFmNjhjZDFhNjQ1MGU5YjU0MTA1OWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2N2IwNWMzNTFkMjJiNTNmNzM2ZTY3ZjY0ODQ5YjJlZDVmZmJkN2FmYzBlMzllNzhmODAwZmQ2YTQ4Y2ZmMmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE5NmUyNzVkOWMyZjdhOTg2NDY0NmFkNzI2NzkxMTcyMGY5ZjU2YmYyNDMxYzIwMzNjYjhjMDVhOWIzYTk3MzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4Mzc0MTk3YmQ0YTlhZDMwY2NhNzNlNjFhMzNkMGEzM2I3NmQzODFiN2NlM2NiMmJjNGI2MDFhOTc5NjE5ZDAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_009c03b5582a4b61ae407908a7ab8e7f",
+      "statement": "AGENTS.md mandates that shared protocol and browser-agnostic behavior belong in packages/shared, browser-specific integration belongs in the chrome and safari extension packages with thin adapters, and contributors must consider both Chrome and Safari for shared browser behavior and document/test intentional platform differences.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L196-L235",
+          "version": "repo-lines-v1:sha256:f1aaed8536743c8a529d6d9d2683203842e2e3b7165db1a1ebbc18836d4ea34a:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiYWVkMDQzMzYzMGQ5MzRhMjlkNjQ1NGViYTFhM2FlZGM0MjJiY2UyZTBmY2Y5ZmY0ZTY4NmY0NTVkNDk5NGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ5NDZiNTFiODZhN2U4OGQwNmQ5ZGNmMDgwODlhY2I2YWE4NDQ2MDUwOGUyODg5YjM1N2JmMDQ2NTg3YjExYzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA5Zjc4NzE0ODkzYWE3Nzk0MmNlYTFjNGEyZTAyMzFkYmI3ZmEyYTQxYTcwYzgxNDYwYTNjNjc1NjJkYTNhYWEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-12T01:10:22.612Z"
+  }
+}

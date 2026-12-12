@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:a31355956a077fd6dbceb9c3c017d92989ca408fe5a4b5e1a2d5f0c37d582782",
+  "claims": [
+    {
+      "id": "claim_83f805ce49304ef4a4bbc15e6703c396",
+      "statement": "The brijio binary (servers/mcp/bin/brijio.mjs) is the single dispatcher: it loads daemon/print-config/doctor/startup-banner/demo modules, applies the env file, auto-generates missing tokens, then hands argv to parseDaemonCommand to branch across run, demo, --print-config, --doctor, install, uninstall, start, stop, restart, status, logs, and help commands; --dev is extracted before subcommand parsing and forces 127.0.0.1 hosts.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/bin/brijio.mjs#L40-L200",
+          "version": "repo-lines-v1:sha256:abeaa0af8a87017e73a7635eb40722e4769454c75c0d52c4f40d3a695cf5aec3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI3OTUyMGU5NWFhZWIyNmJlMjNmZGUxOTAyNTJkYmUzNWEwMzhlNTJkMmExZmM3YmFkNzc3YWQ2YTE1YjFmOTJjIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIzNTA5Zjk1NTkzMjhkNjM4NTk5MDRhN2YxNWU5M2M5NTJmY2E0ODVmOWNkNDgxMWM0NTVlNTE4OWUwODgwZjNlIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIxZWU2Mzc0NzlkYWNiMDMxZWNiZjU5ZTViOTg5OTljMmFmNzZhMDhiYzFhNjQ0NmNjZmJhOGYzYmU1MmU3ZWNkIn0"
+        },
+        {
+          "resource": "repo://servers/mcp/src/daemon.ts#L43-L140",
+          "version": "repo-lines-v1:sha256:7f64f4cbbf7d65bf04686a6133aaad4f5aed536f545c1f8e1d8eeaaed9307c28:eyJzZWxlY3RlZExpbmVDb3VudCI6OTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4YWZiMzQ3Y2UxYTEzZDM0MjM4MGEyOWIwMWZmZWRmNmRkNWQwZDBjNWYxMTczNDAyM2U2NGM4YjE4MDU0ZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNkOTRkN2M4NDAzOWNkNDgxZmFjMjMwNjQzZTYxY2VjNzA0Nzg5Nzk3OTI4OThlZDUzYzQyMjI1MDNhZjUyMzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlZWI1ZDY4YmMxYmNkNDE3NWY1NDBmOGNhNWEwMDE5MjJiNzgyMDNjZTc2ODM5N2MwMGY5YjNlOTM2YTE4N2EifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_cc12a55f69bb4d659fa18869b59a1652",
+      "statement": "loadBrijioEnv resolves the env file in priority order BRIJIO_ENV_FILE, ./.env, ~/.brijio/.env, parses KEY=value lines (ignoring comments), and applyBrijioEnv copies values into process.env only for unset/empty keys so explicit shell variables win.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/daemon.ts#L141-L185",
+          "version": "repo-lines-v1:sha256:e0018803d2a53b2995a1c2ded2baef9fdeadcd9d0649fbd80b71b9cdac962412:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MzRlY2Y1MDI3YmIyNjMwZTZlNTBkMzg1NDc3NjM0ZmJlYjA4NmU0NzExYTcwZTNiMzM4NDZjZjliM2JmOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwMmY4M2U0ZWI2YzhjMGE1MWM0OWU3Y2M4MTc3ODEwNDcwNmU4OThlYmYzY2RmNjgzNGNkOGFlOTMwZjAyYjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAzYWE5ZWRkOGUyYjY4OGIwZmFhNDdhMWU3YTI4ZmQ1YWQxYmM3ODM2OGNmZjcyNGJiMTM5ZGMxMjQ3MWUzYzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkYWZkZmU5ZTI2YTY0OGQwZDEwMTAwZmYwYWJkMWM5ZTRkMWRhNWIyMDhhMTZkZThiMzQ0OTlmZTc4Y2YxZTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2b2243dda6da43fc87531197f39a9930",
+      "statement": "Canonical Brijio env names are preferred over legacy BrowserBridge aliases still accepted during the transition: BRIJIO_PAIRING_TOKEN (aliases BROWSERBRIDGE_PAIRING_TOKEN, BRIJIO_TOKEN), BRIJIO_WS_URL (aliases BROWSERBRIDGE_WEBSOCKET_URL, BRIJIO_WEBSOCKET_URL, WEBSOCKET_URL), BRIJIO_REQUEST_TIMEOUT_MS (alias BROWSERBRIDGE_REQUEST_TIMEOUT_MS), BRIJIO_BROWSER_INSTANCE_ID (alias BROWSERBRIDGE_BROWSER_INSTANCE_ID); when both old and new are set the canonical wins and is mirrored back to the legacy var.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/dev.mjs#L104-L118",
+          "version": "repo-lines-v1:sha256:113d9bb214e0e22d1e9163ebf2b88961d26e78a79c135920bd38bd414a7afdaa:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzOGNkOWE4MmQ2OTMyOTY2ZmMzNjJjYzdhMGViNDM3YjlkNTRmMmYxY2RhNDVmNDNhNjE0YWFlYTEyZjQ3MjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYzOThmNWZjZGI3ZDdmZjFjMmEzMDRlMmQ5NGU3NmE4ZDJiZWYzNTg4YmY2YmM3N2FiOTNkYWI2NzA0ODgzOTIifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/bin/brijio.mjs#L71-L90",
+          "version": "repo-lines-v1:sha256:ed94849f96a186df8510efeeaeaa9f74dea5619082f0a169f9b4024c92366f58:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkNmMxZDBkOGQyZDJiY2NiNmJlNDczMzY3YmY3ZTYzNmMwYzI0YWVkNzkyZTM5MzIyNDUzMTY0MjZkNWMxMWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRhMDEwNjdjYzQ3NDQ2N2Q4NjE4Njc2ZjVmNjFhOWJmZWM4ZDgzYjk0MjhhYWNjNDgyMGYxOTg3ODBmMDUzMWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZjNDUwZGM4ZTg0ZGJmYmZhYjY0ODcxMTNkMDFkYjU1NjljNDQ4ZDdhOWYyNDE5N2JlZjk5YTY0MTlhMjRlYjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9d6e0fce0cae434797b79010c3227a67",
+      "statement": "Server-binding env defaults are WEBSOCKET_HOST=0.0.0.0, WEBSOCKET_PORT=8787, MCP_HTTP_HOST=0.0.0.0, MCP_HTTP_PORT=8788, MCP_HTTP_PATH=/mcp; MCP_HTTP_AUTH_TOKEN is required for MCP HTTP and getMcpHttpServerOptionsFromEnv throws if it is blank; the MCP HTTP server checks the Authorization: Bearer header, enforces GET/POST/DELETE, serves /health, and validates comma-separated MCP_HTTP_ALLOWED_ORIGINS (with *.host wildcard suffix matching).",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/bin/brijio.mjs#L210-L225",
+          "version": "repo-lines-v1:sha256:002702f91201663a67f550165ade0aaf1110989600edcf91968f5b8bf59ab0ab:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiMmQ1ZGQ2MWY3YTIyZTFmMDNhMDUzN2RmZWMxYzViNGJjMzYyMTVhZTQwM2QyNmRjMWZiNGViMzc0ZmFkZmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1ODBiNzY1MThkYWU5NzlmYWViZDAyMzY3YTI5MjkyYTUwZDk3NjA5MjI1MWEzOGE2Y2UzMDg4MGJhNDI4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJhM2Q5MTJkZWRlMzkxOTdkYWUyMTdhMzEwYzkwMGNlN2M5ZDhlZTAwNGIxNzIyOWUyMGY1ZTVmMzdjYTUzZWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2MjYxMzU0ZWJiOTdjODYwZDk2NTllZWJhMzRhMjAxNzExNjRmMjQ5YTYyYmFjYmE2ZmQ2NjRhMzU4NmU1N2YifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L122-L185",
+          "version": "repo-lines-v1:sha256:b49aa556b6ceedc0e2c09d5713c6968ae385420c8225fdb3b7deabede106bdef:eyJzZWxlY3RlZExpbmVDb3VudCI6NjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyYTkyMTBiMTk0ZmVhYzE0NGM4NWZmMTA2OTgwMDNlNmQ5MTM1NzY5OWI3MTZkYTRiM2IyMDZlOGIwNmUzNmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhkNzQ1M2U1N2MzMGIxZDQ0NGU4YzE0NjY5MjE1MmMwMjFjYzI5NGUyMGRiNWU3NzY1MzdiOWZhZGZjYmU4NDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA4YTZkZjJhMDQ5ZTNhNGZjMjg1NTFkYTllNWU2ZGFhNjM3M2RlN2U0MzM5NGM3YzNlOTk4NTlkZTBiMjY0NjUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L23-L61",
+          "version": "repo-lines-v1:sha256:73e0e4d4bb9a27d64d623773b2893a3beb6a5b7c114fe9da7e6b4c9bd343ec21:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzYTZiNDZmNDIwMWQ4ODQ2OTdhMWVjM2ZkMjA2MTFhZWRmNzE3NWM5ZWRiNDIxNjQ3MzllZTgwYWU0MWJhMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwYWE5ODNhNWU2MTAyNzM4ZmJmNzI5NDZhZjE4YjBjZTQyODU5ZmU3OGI3NWYxNzkwNzY4ZTNiNTMxZThkMmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBjZGRjMDM3ODcxOTE3OTU0MzYzNTZiNTUzNjVkZGU3MDNjMjc5NGY2Njc3Y2NjZGQ4YzJiMTNkNTRmZWU3ZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5ODBkMjI1Mzk2YWIxMzcwZjg3YWViMWQ4MzEzMWMwNzAwMzEwZWY1ZTY0NjUzMDljYTcxZjM2NzRjZGU2MjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a6572c99e1074cb4bc9d7cd98c37660d",
+      "statement": "planDaemonInstall materializes a user-scoped daemon under ~/.brijio: .env (chmod 0600) with generated tokens preserving existing values, a ~/.brijio/bin/brijio sh wrapper exec-ing node, a service file (launchd com.redvex.brijio.plist on darwin with RunAtLoad/KeepAlive and log redirect; systemd brijio.service on linux with Restart=on-failure and EnvironmentFile), and a symlink into ~/Library/LaunchAgents (darwin) or ~/.config/systemd/user (linux); installDaemon loads it via launchctl load (darwin) or systemctl --user enable --now (linux); uninstall removes the link but preserves ~/.brijio.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/daemon.ts#L204-L310",
+          "version": "repo-lines-v1:sha256:cb1737b96d1081b776019f73b5158cffe661c32e4e8a72012c8679f9700e1446:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0ZTgyNzhjMGIzMzg4ZmYwODY2YTI5MTUzZGNhNzFjNDA4MmIxNzdhN2RhMWM1NDBkYTM2YTYzNWIwNzUzMDk1IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI5Y2IyZDQwZTNjZDBhYjA3Y2E2ZWU3MTI2NzIyYmRiMTY3NWUwNWM5Y2E3MjY4MWI3Zjg3Yzg2ZmRiYjEzZGQzIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmYzQ1OGMyYzFkMzE0M2ZmZTc3MDI5NTE1NmI1ZmI2OTM0ZWQ5MTcwMzY1NDdjYjIzMTU1OTlmOTNmOGM2MmMzIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI5MzlkOWU2OWZkM2Q5ZjAxNmRlNGRjNjViZDRkYjE1MDAyMGNiYjQ4MDU2NjQxNDM0ZGQ0OTA1OThkOTEwZWYyIn0"
+        },
+        {
+          "resource": "repo://servers/mcp/src/daemon.ts#L340-L420",
+          "version": "repo-lines-v1:sha256:07345b66be32fbe90b3c1a9403722cf918fc81a5d9ff2f7641df01c14838d4a0:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2Y2QxZWY3NDJkMjAxOTgyODlmZDNiNDY0M2U1YzEyMzcxOWNiNzdkMTI3NDI1YjIxOGM5OWJkNzZlNzk1OTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhOWVkY2YzNjAyYTNiMGYxMzdkOWJhZGRhMWFkMzlhOWU5ZTYwNWJjZWQwNzA5MjBlZTRhYjVkMWQzNDJjODYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFmMWVlOWZhNTY1ODE4NmZkZjE1MzM2YWFmNzdiZmJlOTY1YzM0MDM0OTI0ZGQ1ODIwMWExZTg2YzY0ZTc5MzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4ZmY3MWFmMmFjOTBiNjNlYjUzOWNhZTk0ODZkMzNkYjg1OWNjNDNmZjNlYTA0Mjg2MDNiMWMzMTMwMmZiYjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b74c915670684d56a0307d8001f43c5b",
+      "statement": "start/stop/restart use launchctl load/unload (darwin) or systemctl --user start/stop/restart (linux); getDaemonStatus checks load state via launchctl list / systemctl is-active and probes both WS and MCP /health endpoints; getDaemonLogs/streamDaemonLogs tail ~/.brijio/brijio.log (darwin) or journalctl --user -u brijio.service (linux), with --live streaming and --lines/-n validation.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/daemon.ts#L310-L460",
+          "version": "repo-lines-v1:sha256:10c898540004975305e34be59eae8a815415b93775a902a001fb18440a9fe93c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI5Y2IyZDQwZTNjZDBhYjA3Y2E2ZWU3MTI2NzIyYmRiMTY3NWUwNWM5Y2E3MjY4MWI3Zjg3Yzg2ZmRiYjEzZGQzIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJlM2NjM2I5Y2JjMzI3MjM0NDllYmM0Y2QzOTJiMGFlMTcwNDhmNGRhYTMzYTczMTQ2ZWZlNGMwZjlmZTljZDY2IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI2OWU0NmQ3MjY3MjVhMDZjZGNjZTViNzhmN2UzODg0ODY3MDdhZmJhMGEwMzY2YzRhMDU3MGNlYjBjMjkyZmVmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlZTQ5OTg0ZTAzNjIxNGViOTgzNzkwM2U3YTBkOGJiZWE1NjFhZDIyNjVlM2Q1MTg5OWIwN2IzNDBiZDliYmFmIn0"
+        },
+        {
+          "resource": "repo://servers/mcp/src/daemon.ts#L460-L530",
+          "version": "repo-lines-v1:sha256:34fc28426d794ca2529ac3676eddf54ffb75ddea85158052c725d3c8a9489378:eyJzZWxlY3RlZExpbmVDb3VudCI6NzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzY2MzYjljYmMzMjcyMzQ0OWViYzRjZDM5MmIwYWUxNzA0OGY0ZGFhMzNhNzMxNDZlZmU0YzBmOWZlOWNkNjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzOTZjODlkODZhNzY3MzhiNGU3ODc3NTM2ZTgxNjU4NDA0ZTA4MDI3ZTM5YzBmMDIyMDNkYjI2MmVjZDdjNWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4YTlmYjgyNjYzZTVhZTFiZWZlODJiNDFjNmNkYmY3OGQ1M2U5NDFmNDVmYWY5NzYzZTQ0Y2IwZTI5OWY2ZTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUxYTQyNzNlZDE5NWFhOWY0NGM3NDQ5MjZhZTkyYTUxMTUzZTZmMWZlNjA5MzNkNDBmYTE0NzUzNWI1NGIyODMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0807fdd2acab4aa7bfcfdb90b7d69117",
+      "statement": "doctor runs four preflight checks in order: config file readability (warn if missing), MCP HTTP and WebSocket port availability via a throwaway net.Server (fail on EADDRINUSE), network detection via detectNetworkPaths (warn on failure), and Node.js version (fail if major is less than 18); the report distinguishes pass/warn/fail and exits 1 on any failure.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/doctor.ts#L100-L136",
+          "version": "repo-lines-v1:sha256:295b9f662bf2e39bd978b43c89606846bb216a2198f01481c2faf7ff7bc920f3:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwMjZhYTA5ZTgyNDBkNWQyNmE0ZDJmZjlmMDgzMjkzMTM2NzgxYzMzNmUwZGQzMmVlN2IyMjJjZGNhN2JhY2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU3OGE2ZTVjM2EyM2I1MDhmMzg1MDA0OWJlN2VkZWI5OTQ0NjA2ZjZmMTFjZTQ2NmVmYTlkM2VhNTBiZDRiNDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/doctor.ts#L16-L70",
+          "version": "repo-lines-v1:sha256:469fd399fe408edef29a6b452fe7e554e53ef36f1df45e7f23f5f2af7976cd94:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2OGUxMWFkZDE1ZWM3MjgxNTdhYWZmMDExN2IwNDBmMGEyMzEzMGE2MjI1MjBiZThmNDJlNDA1YjZmNTRhNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhZWFmM2I4NjRiZjNiYjIyODQ0NTNjMWU0NmRkZTIyN2VkMmVjMmFiMDc5YmMwMGExZWRlMjI4MjA4NjNjMTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQwZTZiNjNhNDUyMzRkYjU5ZWVhNWZmNTVlZjUzMjA2ODk1MDU0OTZkZGY2OWZhYTQ2ZDI4OGYwY2RiYzhhYzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRjZjk1ZjJhMmZmNDU0NDJlMTM1ZDA0ZjY2ZmIyNTRiYTcwMTBlZTMyYmU4YjNhY2EwMDI3M2UxNzdkMDlmMjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0dcc5acaa1e74ffe903d413dc3b5f4db",
+      "statement": "Network detection priority is Tailscale (100.64.0.0/10, first octet 100 and second octet 64-127) via `tailscale status --json` with a 2s timeout and fallback to scanning os.networkInterfaces(), then mDNS via dns.resolve of hostname.local (native on macOS, needs avahi/systemd-resolved on Linux), then localhost 127.0.0.1; detectNetworkPaths returns bestHost and all reachable address pairs.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/network.ts#L39-L148",
+          "version": "repo-lines-v1:sha256:cd11a261f0c69b9f3ccab7ae2f59bde9637b3446cef90f5603166db5f8197331:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEwLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI2NDQyOWQ1ZGYyMzdiMGRiMjAxZTg1MDVkNWM1Mzg2YTZjZTUyZDNiMDgyZmNlZGM5YjU1ZmE2OTE1ODQyOGY0IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIxN2EyYjRjODZkNGU0YWM2YjM0ZTMzNGNjZTVjNTM2M2YxYzBlZjU4YWQ5OTdmODM5ZjFlZjg0NWIwMTdlMjNlIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_c12a27ef885542d3a780c932b1b9751c",
+      "statement": "The startup banner is written to stderr; in non-dev mode it lists every reachable address pair (Local/Tailscale/mDNS) with WS and MCP URLs, marks auto-generated tokens as [ephemeral] with a restart-warning, and in dev/demo mode forces 127.0.0.1.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/startup-banner.ts#L36-L147",
+          "version": "repo-lines-v1:sha256:5d34ea2c22b0831440c54da666155009bd65d0cfd6a204f35e89e9dcdaebc4b5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEyLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI1MTZjZjZkYzkwZmRiMDZkMGJmZjZlNTlkNjljMjQ1OWMwMGI2MmRjY2M2ZDIxZWQzNjViNzZjMTYwMjZkYmNhIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI3NTBiNTkyOTEyNTU1MDI3OTFmMzRhNDZiNGMzNzEyNWMzN2VjNWY3MTQ5MzRmNmQ5YWFmYjBkYmVlNWMzYzQ4IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_cc3d9308599849ada9a94d7e4b361da1",
+      "statement": "pnpm dev (scripts/dev.mjs) ensures a .env from .env.example, classifies it as configured/placeholders/incomplete, generates BRIJIO_PAIRING_TOKEN and MCP_HTTP_AUTH_TOKEN when missing or placeholder, spawns tsx watch for the WS and MCP servers with [ws]/[mcp] prefixed output, waits for both /health endpoints (15s timeout, 500ms poll), auto-restarts children up to 5 attempts with 2s backoff, and on SIGINT/SIGTERM does graceful SIGTERM-then-SIGKILL-after-5s shutdown.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/dev.mjs#L100-L130",
+          "version": "repo-lines-v1:sha256:b4a6221cc69bdd4432cbf9b99699a1eeff41b3cb35b5cdd9d7446d495eda9b2f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4NDVlNDg1ZTNmZTZkMDA4NzBlM2MyYjQyYmU3Mzc5NjZhNDdmYjQ4MWYwMzhkODAwMGZiMjFlYTE3ODZlYTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlNTgwNDAwMjBhMzJkZjUzNDI3OWU3OGE1NGNiMzNhYjdhYzczN2I3MzRmNmMzOTU4MDEzYjdlOTNkZDgyOWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc1N2I5ZGI2YzVmZjU1ZDUyNTNiMjI3ODI2YjM5ODMwOTZhMzBmMTJmN2ZmNTc3Yjg5MzhmYWQ3ZmEwZDcxOGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkzYjJhMDQwM2MyMWRhNWYwOGFlZWU4Mjc4ZTM5NTU2Y2FhMThjOWZhMTNhM2YyNDE2NzEyYjJlYzMzOTUwMDcifQ"
+        },
+        {
+          "resource": "repo://scripts/dev.mjs#L230-L469",
+          "version": "repo-lines-v1:sha256:14f80fb6f3017bb3befe2b5494433e354e34e78037e922d836b29cc034afb934:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQwLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJkMTBiMzZhYTc0YTU5YmNmNGE4ODE4NTgzN2Y2NThhZmFmMzY0NmVmZjJiYjE2YzM5MjhkMGU5MzM1ZTk0NWQyIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIyMWE3YzQzODZkMWRmNmExYzE1ZGI1OGYwMWZmMGI2M2EwZjM4NjUxNmU5MGFiYWIwMjAyMWYyOTU5MjRjYjhmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_85f4fb98fe634ac5b385c36ce8be8246",
+      "statement": "pnpm token (scripts/brijio-token.mjs) generates and prints a single pairing token to stdout, noting it is usable as BRIJIO_PAIRING_TOKEN or the legacy BROWSERBRIDGE_PAIRING_TOKEN; tokens are randomBytes(32).toString('base64url') from scripts/token-utils.mjs.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/brijio-token.mjs#L1-L19",
+          "version": "repo-lines-v1:sha256:9fb019eef8439f7d1199890da0c743d5c239a6839e24e2680c6eae68f9d9a0d0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEwZGY3ZGEwNDU0ZTZiYjBmZDU2MDNiODljYmZmMzZiZmY5NzI4YTg2OTc2MDVkMjVkMTZhNDhiZjY3YWFmYzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxMGIzNmFhNzRhNTliY2Y0YTg4MTg1ODM3ZjY1OGFmYWYzNjQ2ZWZmMmJiMTZjMzkyOGQwZTkzMzVlOTQ1ZDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://scripts/token-utils.mjs#L1-L9",
+          "version": "repo-lines-v1:sha256:1701ac01e0179587bd2016a6c242e3f662ea340c0c8d26522ca3278cb5e32fb0:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzAwNDYxOGE4NmZlNDY4ZjQ4ZGY5NDgzMzQyNDQ2ODlmNjllNGZjODMwYTJhNzU1MDY2NDljODA5MDhiNDY0NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDEwYjM2YWE3NGE1OWJjZjRhODgxODU4MzdmNjU4YWZhZjM2NDZlZmYyYmIxNmMzOTI4ZDBlOTMzNWU5NDVkMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f09b43d969544385933591804c6041b2",
+      "statement": "Docker profiles in docker-compose.yml are runtime (brijio, building from Dockerfile, exposing WS and MCP ports), legacy-runtime (browserbridge, extending the brijio service), and test (test-page, an nginx:1.27-alpine serving clients/test-page on TEST_PAGE_PORT, not started by pnpm dev).",
+      "evidence": [
+        {
+          "resource": "repo://docker-compose.yml#L1-L34",
+          "version": "repo-lines-v1:sha256:bd2d87c56b9f726afa5de556e8041743e3dd8d05295fd9786f0ce58389ac2367:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhNzNmY2NkYzk5ZWE4MzU5NjdjN2RlZTdlZmJlZDFmM2NhODcyNjBkOTI5MzE4NTBmZGQ2NmRhOGNiMTJmMWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4ZDg0YjljOGZhZjBiMWRlZjNiZDk5MzNhYTNkNThhZDI2NDExM2Q1MThhZmE4YjhkMjQyYjQxMjhmZWQzZjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_34bc97996b9948b1a1fcceafb009fa94",
+      "statement": "The Docker image is a two-stage node:22-alpine build: stage 1 builds the tsup dist/ bundle with pnpm; stage 2 installs s6-overlay, copies only dist/ plus production npm deps (after stripping workspace: specifiers), sets default ENV for host/port/path/timeout, and runs both servers as an s6 longrun service via docker/s6-rc.d/brijio/run (exec node dist/bin/brijio.js).",
+      "evidence": [
+        {
+          "resource": "repo://Dockerfile#L1-L91",
+          "version": "repo-lines-v1:sha256:a5e0892d31eafeb98671b88629aed450cc6e9e057934b697af09bcf3a2775792:eyJzZWxlY3RlZExpbmVDb3VudCI6OTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiNzRmZjJkNGQ2NTVjNjNiNTM5Y2ZiYjFhOWFkNTgyYzUwMDM3OWZlNGRlMmIwODhlYTg4NWZiMDgyOTc1ZDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwMGQ3NjAzODNmYTdiMTU2ODEwYWM3OGI2NzNhOTAyY2QzMGMzYzAyN2M2MzBhMmM0Yzc3ZGIzNDAzMzQ1YmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://docker/s6-rc.d/brijio/run#L1-L6",
+          "version": "repo-lines-v1:sha256:8bd266438a214682af22d039568e440bef96158b60011553e9d3f7dd65569a59:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzBjOGEwZjVmNzQ0NGVkYTQzY2Q2MWQ4YzY4YmFlNmUzN2Q3NGM1YjQ0NmE4OWY4ZGJlMzhlY2NhNzMyZTQzYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODg3OGMwZTk4MjE4ODk3ZThmZGUyOTg0NDY3MDBiNTFlNDljYjEyYTU4MGJiMDEyMzk3NjFlNjVjZWVjMTE5YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_29d6b83ed10e455f915cd188541c013b",
+      "statement": "--print-config resolves bestHost via detectNetworkPaths (or 127.0.0.1 in dev), builds mcpUrl/wsUrl, and dispatches to per-agent formatters: JSON-block agents (claude-desktop/cursor/cline, vscode, windsurf, zed, continue) emit that agent's native envelope and shell-command agents (codex, claude-code, gemini) emit *_mcp add commands; goose is instructional-only because it supports only stdio MCP; ephemeral tokens are annotated.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/bin/brijio.mjs#L350-L410",
+          "version": "repo-lines-v1:sha256:705102cfb30bd5d0114e867ccfe0b9830cd3165cd90aab13eb77b3abe02d2d76:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3OGE1M2NmYmJiOTFjMWU1Mjc5ZGMyODc0YzNkYTI0ZDA5MzM1ZGU4ZDFkOTE0YWNlZWM2MWQ5YzY2ZjgzNGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY0NzVlOTRhOTA0YWM0OWIzMTU0ZDQ2NzJhNjZlODYyOWI4NmRhYzc0ZTNlMjkzN2JlNjkyN2FlM2RhMTFjNTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMwZmNmOWFhNzc0NzVhMzUwZDQ5MmY4N2QwNzhhZTFjMGRiYTBhMjc2MjZkYWUwZmViMWY2N2M3MTU1NGI3NDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFjMmZiYmM4ZjlmZTg3NTI0ZDUyMjgyNDVmNjM1N2Q5ZTFmY2E1MDQ2N2M4MGYwNzEyZWQ3Y2Y3N2Q5MWMyNjcifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/print-config-commands.ts#L1-L42",
+          "version": "repo-lines-v1:sha256:cb1df10e96a18e01f352493811343ff374fd80228b4c5b6337a022f51c5d8836:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZjIyY2YwNzMyNTkyYzI0NzE0MWNiZTYxZWZhMTEwMTI2MTJmNWEzMTIyYjlhZjliYmFmNTJmNTcyNGQxOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/print-config.ts#L44-L261",
+          "version": "repo-lines-v1:sha256:89bcdb278762f9a1ddf03541b8a1f72073771cf2de663b6c10e3b8ed17c39328:eyJzZWxlY3RlZExpbmVDb3VudCI6MjE4LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwYzY3ZjAxMjE3ZjNhNjA1YTJlOTY4NWU4Yjk3ODQzOGJhNGFlNjRlNmI0NDM5NDIxYjc4NDVjZjFmMTU2OTdlIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJjZmNlNGI0NTZjMWUwZDk2OTkyOTljNjY2M2I3OTMxMTVmMDY2MTRjNzM2ZWVjZWYzYjE5MTI5YTY4N2ViNWUwIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-12T01:10:22.612Z"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:907f671e6e169ea871777d234169ce5e1ddce1a0d413d2257a9a417b3ef26349",
+  "claims": [
+    {
+      "id": "claim_752e4ec7da1d4a22aa1c943cc3479232",
+      "statement": "Brijio is a pnpm monorepo whose workspace packages split along runtime ownership boundaries: shared protocol shapes and browser-agnostic behavior in packages/shared, relay auth/presence/routing in servers/websocket, the agent-facing MCP surface in servers/mcp, and browser-specific integration in clients/extensions/chrome and clients/extensions/safari, with protocol definitions kept in packages/shared and not duplicated.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:57b5bb216125a97f07035282759332683f1c6e8d44fdd68c97e6783d2263fc12"
+        },
+        {
+          "resource": "repo://pnpm-workspace.yaml",
+          "version": "repo-file-v1:sha256:99661f5af286f08d5d66e437f506df6a7e6b191f73541f3a6ce794b9bc204830"
+        }
+      ]
+    },
+    {
+      "id": "claim_572392e29c0745d9a18bc4c122fd6a72",
+      "statement": "The root package.json defines top-level scripts that fan out across the workspace: pnpm build (pnpm -r build), pnpm test (pnpm -r test && node --test scripts/*.test.mjs), pnpm check (pnpm -r check), pnpm lint (lint:ts via ts-standard then lint:md via prettier --check), pnpm dev (node scripts/dev.mjs), pnpm dev:ws (tsx watch servers/websocket/src/index.ts), and pnpm dev:mcp (tsx watch servers/mcp/src/index.ts).",
+      "evidence": [
+        {
+          "resource": "repo://package.json",
+          "version": "repo-file-v1:sha256:7504154c7e56d2117d5479c1785a05d41dde7319b2a8efff0ceeb938ddc4ae6a"
+        }
+      ]
+    },
+    {
+      "id": "claim_6b28ba69329e487c9db769dfb6318d02",
+      "statement": "AGENTS.md defines a per-package test+check verification set invoked via pnpm --filter for @brijio/shared, @brijio/websocket, @brijio/mcp, @brijio/chrome-extension, and @brijio/safari-extension; cross-package changes use pnpm test and pnpm check, and a PR-ready CI match runs pnpm lint, pnpm build, pnpm test.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:57b5bb216125a97f07035282759332683f1c6e8d44fdd68c97e6783d2263fc12"
+        }
+      ]
+    },
+    {
+      "id": "claim_3c620d2d6f0c49908bd672009d5225c5",
+      "statement": "An ADR must be written before implementation when a change introduces or alters a product capability/user-visible behavior, a cross-package protocol or schema, an architectural boundary or ownership decision, an auth/privacy/storage/trust boundary, browser routing/targeting/lifecycle semantics, or a material dependency; it is created as Proposed (with Mermaid when architecture or message flow is relevant), awaits explicit user approval before implementation, is marked Accepted after approval, records superseding relationships when replaced, and never reuses an ADR number.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:57b5bb216125a97f07035282759332683f1c6e8d44fdd68c97e6783d2263fc12"
+        }
+      ]
+    },
+    {
+      "id": "claim_2ccbc344666c4289b083b920600330b4",
+      "statement": "An ADR is usually not required for bug fixes restoring documented/tested behavior, tests for existing behavior, documentation-only corrections, behavior-preserving refactors, narrowly scoped tooling or dependency maintenance, or implementation already covered by an accepted ADR; if such a change nonetheless requires a new design decision, the ADR workflow must be followed.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:57b5bb216125a97f07035282759332683f1c6e8d44fdd68c97e6783d2263fc12"
+        }
+      ]
+    },
+    {
+      "id": "claim_2a1f11d9fa0342c39f1b4ec9e3e09d32",
+      "statement": "For behavior changes AGENTS.md mandates TDD: write or adjust a failing test that fails for the expected reason, implement the smallest change to pass, refactor only when necessary keeping the test green, then run the relevant verification; for doc/config/tooling changes where a failing test is not meaningful, validate with the narrowest applicable formatter, linter, build, or direct inspection.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:57b5bb216125a97f07035282759332683f1c6e8d44fdd68c97e6783d2263fc12"
+        }
+      ]
+    },
+    {
+      "id": "claim_7e1634a5468746f28d8f90a8d79fb47c",
+      "statement": "pnpm dev runs scripts/dev.mjs, a Node.js orchestrator (ADR 0029) that configures .env from .env.example generating pairing and MCP auth tokens when missing or placeholder (mirroring legacy BROWSERBRIDGE_* keys to BRIJIO_* via compatibility aliases), spawns the WebSocket and MCP servers as tsx watch children with prefixed output, polls GET /health on ports 8787 and 8788 before printing a ready banner, restarts crashed children with 2s backoff up to 5 attempts, and on SIGINT/SIGTERM propagates SIGTERM to children with a 5s grace before SIGKILL.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0029-one-command-startup.md",
+          "version": "repo-file-v1:sha256:be39599318a132639af4e6041f8b045ead26a58d52fe658b7adf9d1fb0e07237"
+        },
+        {
+          "resource": "repo://scripts/dev.mjs",
+          "version": "repo-file-v1:sha256:35e3bfe984f47090e73aa84bb60436209c84e01671232af7688167fd9b466aab"
+        }
+      ]
+    },
+    {
+      "id": "claim_1a6541c6e0304c93bf689d49e20f64b5",
+      "statement": "When changing a protocol or browser capability, AGENTS.md requires checking the full cross-layer path shared protocol -> WebSocket relay -> MCP surface -> shared controller -> Chrome adapter -> Safari adapter -> integration tests, keeping protocol definitions in packages/shared, preserving explicit per-call browser/tabId targeting with the documented active-tab fallback, re-reading page context after navigation/mutation, and updating tests, MCP registration, skills, the capability matrix, and OpenWiki pages when tool behavior changes.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:57b5bb216125a97f07035282759332683f1c6e8d44fdd68c97e6783d2263fc12"
+        }
+      ]
+    },
+    {
+      "id": "claim_939f9d5d6c4e48089034382623431a6c",
+      "statement": "AGENTS.md routes documentation updates by what changed: capability/support status to docs/project/CAPABILITY_MATRIX.md, architectural decisions to docs/architecture/decisions, repo navigation/cross-layer workflows to openwiki, public setup/commands/config to root or package README.md, completed features/operational explanations to docs/artifacts, and security boundaries to docs/security, keeping documentation linked rather than copying mutable inventories.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:57b5bb216125a97f07035282759332683f1c6e8d44fdd68c97e6783d2263fc12"
+        }
+      ]
+    },
+    {
+      "id": "claim_0dbc1d7f113144e39b9c6dc84c1b3c3b",
+      "statement": "AGENTS.md mandates small atomic commits that each represent one coherent step (ADR, tests, implementation, documentation, or tooling), explicit file staging that avoids git add . / git add -A unless the whole tree is confirmed PR scope, no mixing of cleanup/formatting/dependencies/doc rewrites into unrelated behavior changes, and PR descriptions that report verification results and known limitations.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:57b5bb216125a97f07035282759332683f1c6e8d44fdd68c97e6783d2263fc12"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-12T01:10:22.612Z"
+  }
+}

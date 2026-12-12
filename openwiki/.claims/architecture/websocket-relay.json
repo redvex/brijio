@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:65522b3706a9193c8595ab5af3c3b59b47348cff03a5b44a726bdc5448ccbe18",
+  "claims": [
+    {
+      "id": "claim_7f239d810770406daa7298222fa16e30",
+      "statement": "The WebSocket relay (servers/websocket) is a state-light, runtime-only message broker between MCP clients and browser extensions: all presence and pending-request correlation lives in process memory and disappears when a socket closes or the process restarts, with no disk persistence or restart recovery.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L117-L133",
+          "version": "repo-lines-v1:sha256:feda4e63086b38b5c6e24ff55a0db473a1b31e3ebe25ac83bc92d6aa68990e5c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNjJmNjBkODU5MGE1NzljZjQ2ZjhkNjczNzhjNGM1NzJiOTYyY2VjY2RiOTBjN2E1ZjdiNDJiOTYwNzgyYTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllOGZiNjI2MmIxYTc1NDY1NTI0Y2Q0ZjRjMzgwODI2ZDMwZmE0M2M5NTJiNzc5NzhjZmY4ZDFkNzFiMGVhYzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBkMWU5OTY0Mzc1ZDZjYjFlMDgyYzU1ODBhM2ZjYjc4YTliM2ZiZGI0YWYxNjRjNjdhODZhOGFmZTE5NDg4YWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg3ODQ5N2ZjMDg2Nzk2ZmUwMzU2NGMxYzZmOGQyZDMzZDRjYTQ1NjYxODUzMjljOTQyZDIxYzIzMzE1Mjk2YTUifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L91-L96",
+          "version": "repo-lines-v1:sha256:8a1d0f2562b44f0cb8cb82d5c961c16325dfff4141468d966ad3aa33288f9c7f:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWM1ZjI0NWE5ZTAwMTRmNGExY2Y1MjFmNzVhMzMxM2U4MzdhNjIyNjkzMWM5MTgxNzMwMjU1MDg0ZmZkYzQ2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWU5MTg3MjAzYzFlMDZiZTA2MTU1ZjZkZjJlNmMyZGI0NGZjZjgxNGQ4YzZjZDdkOWI0NDEyOThkMTEyMjViZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmUyMWYzNTI1MDkxZWRmZDRmNDAyMTU1MmIxNTgyMjE4MWUwYmVlOGE5NGNhOTY0NTRiMTc5Y2E1ZDMyODBlZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_122f1f8d350d4438aa7cc7b799c1470d",
+      "statement": "src/index.ts boots the server from WEBSOCKET_HOST (default 0.0.0.0) and WEBSOCKET_PORT (default 8787, must parse as a number) and logs the resulting url.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/index.ts#L5-L15",
+          "version": "repo-lines-v1:sha256:c1b0fafc3375d1c1cbaab60f4611919d0d916b502a79c27b4bc46a9c10a0eafa:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwM2NmYWIzNjhmMDM1ZWFlZDY5ZGRmODMxMzhmY2VhYTI0OWUwYzRhY2MzZWFkYzdhZTE4MjcyNDcwZmI4MjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFlMDExM2UyZjg4YjdkNDU0YzM2MTg1MjBmOWZiYWE3M2U1ZTc3NmI3NDc0YWRiNDc3NmExOTRlMTc3Mzg3MTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_600d9dac3af044fabc5b560a44f4da22",
+      "statement": "getPairingTokens resolves the primary token with precedence options.pairingToken, then BRIJIO_PAIRING_TOKEN, then BRIJIO_TOKEN, throws 'BRIJIO_PAIRING_TOKEN must be configured.' if none is set or empty, and combines it with additionalPairingTokens into a Set of accepted tokens.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L136-L148",
+          "version": "repo-lines-v1:sha256:70ba4167665b802447b9b234366c91ea0e0a83863c9ba68ecd53fbd1fc27d469:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNjJmNjBkODU5MGE1NzljZjQ2ZjhkNjczNzhjNGM1NzJiOTYyY2VjY2RiOTBjN2E1ZjdiNDJiOTYwNzgyYTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE1NTMwMzE5NDA5OTc4NTg2MjZhNWM2MmZhYWViMjNmODliODU5YzU2MDIwODIxYTIxNDJiNWE2YWM4NjM1ZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlMjcxYThjMjJjNzcwNWRhMTE1ZGQ0ZDNlMjdhMjk2MDE0ZDViNThjNzYyZDc4M2E3MjFjOGQxMGU3NzEwNTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d837afd3ddb34f7396eddc394a92d23f",
+      "statement": "createScopeKey(token) is sha256(token) as a hex digest, used as the scopeKey that isolates clients by token; the raw token is not stored after the scopeKey is derived.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/protocol.ts#L3-L7",
+          "version": "repo-lines-v1:sha256:08c91bedcdcc998679d733f964759f35ed2e69d8a4343ff8176a9653523374c3:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTE3NDQyOTA5ODcwM2U2MzRjYzY2NGU0OTc1ZDE0YWM0OTEyNzQ5ZTUxNjI0YWIxYTM1M2JlMjQ3M2Y5YzEwYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDQzMmEwZWIyMmJhOGZiMDUwNzhjMWZhNjMzM2FjMTg0MzgzODM5NDYzNDg1ZjgxNDA5ODU1Nzg1NDk3MjM5ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGEwOGE4YmM1YTFmODlhMjlmNTdkMzNmZGMzZTdlYWIzMmIyZDE1YmQ5NDU4OWQ2NjdiZWU2NmQ5OTY2NzFhMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjA5OWFhZGNkNjgzNjI2YTIyNTE3MTI2YjAwNmE5MDEyZmUzNDRmNGFhN2IwNDgxMGQ1YTY3OTMwYjlhYjIxMiJ9"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L173-L174",
+          "version": "repo-lines-v1:sha256:7b546cbabd501bfe92d818ac6f50183c09e57b095c9ec866203cdba277f096d5:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDY1ZTM4YTkzZTk2OTYyM2ZmYzUxMjM0NDgwMzI1ZjFhODUwOTVlYTVmNjE1ZDVkYzI2NzdkN2IyODQ4YTU1ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDBlYjZlYWNmNTE4N2U1OTE1NTE1NDQ0YzczYmU2ZTk4MTYxZTMyYjkwYzBmNjQ0ZmVmYjc0ZGQ2OWUzMjU3MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGI5NDczMjE0YmFhNTA0OTYwNjU1MjgwODViMzZhMDY3NWE4ODg5Mjg2NmFkZmNmYzcxNzc5Nzc4OGI3NmIyYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWFmZWY3NDJjZDgxNDIxNTgzZGNjNjY3YzMyZWVlMTJlNjUwM2VjNmMyMjc3ZTlkMTdmZTNhMDZlNTQyYTkwZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3f6febc460654c16af6385db09d0410e",
+      "statement": "Each connection holds a ConnectionState of role ('extension'|'mcp'), scopeKey, and browserInstanceId, all undefined until authentication; while scopeKey is undefined the connection is unauthenticated and handleUnauthenticatedMessage is used, otherwise messages route by role to handleExtensionMessage or handleMcpMessage.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L46-L50",
+          "version": "repo-lines-v1:sha256:879c0217d132f788a3b415d5ddb59a1fd592d6af4bf5f3af28a08b7ffebcd686:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjc1M2NlNjRmNTU4MDNkNjM1N2I5ZTljMGMzYWIxNTQzMDM1NGE2Njk1YjE0M2IxZDc2OGM0NTljZjE0N2ZiNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWRkMWVlOGYzNDBlZDA4ZmU5NTVlM2ExYzVmODE2ZmQ0OTc2ZmU0NTNkY2U5MzYxYjgxYTVjNTIzZTQyMjA5YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzAyYzliMWM2MGMzZTViMTE4MDBjOTljYzMyNTg5M2ZhYTJmYmU1Zjk0MTAxMjFiNTRlNTI1MzE3ZDk3NGYzMyJ9"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L99-L121",
+          "version": "repo-lines-v1:sha256:8893957430440224c5c1eca51f78c82590abe75bc91a8b4bee72c79146c0442e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1NjE4ZGZmNTBjNjM2MTVkNjJmZTAyMGQ5NjU4MTQyYjc3M2E5MTU2ZGNkZjhhNGJkYjRmMjlhMTRiYWViODAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNkNzAwYTZlN2I5NGEzODE3MDdmYjAyMmYxNzBlM2Y2MTlmZWM5ZGE3NGQ1ZTA3ZTg5YWZjOTJmZjU1M2E4YTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRjN2I0NjJhYTU2NTBmOWVlMzg4MTA1MDgyMzNjOWNiYWZiYjM5MjcwZDhkZjBhYWUyM2RiMGE5OWQwNWM4NjYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4df88b8dec1a46d39f3150a445dd5c7d",
+      "statement": "The auth handshake rejects non-auth first messages with auth_required, rejects tokens not in the accepted set with auth_failed, and on success sets state.role and state.scopeKey=sha256(token), replies with auth_success echoing the request id, then for extensions only immediately sends a browser_presence_request (id 'presence-1').",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L150-L183",
+          "version": "repo-lines-v1:sha256:f2ff3f1e62f0a76ae9b7c071ae40bf9181eee782ec8378236a2cb34f9955129b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzNjk5Njg1ZmIyMjU5OWRhNjIyMTY3NjQ5ODY3M2FmZmI1NDEyMDVmNTgyNmYxZjZmZGFjNWZlNzIxZWMzMTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhhZWNhYmIwNWJhZWQ0NDliNmVmY2I2YjA2OWRlYjlkNzFiOTAyOTFjMzJmOTAxOGU2Zjk4NjMxNTBkNjM3OTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM1MTJhOWFlYTAwN2ZjMzUyZjlmMjM0NTA5YmY1MWNlMTJiYzE3ZTI2NWViM2IzYzczZjFkNmI0NTlmMWU2NmYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d2ace70d5184423892dded96ba3173f9",
+      "statement": "Extension message handling: browser_presence_announce (validated by isBrowserPresenceAnnouncePayload) sets browserInstanceId and upserts presence; extension_keepalive is silently accepted with only a debug log; messages whose id matches a pending MCP request are routed back to the MCP socket via routeExtensionResponse; anything else is rejected with invalid_message.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L207-L258",
+          "version": "repo-lines-v1:sha256:5a5cad9d12527c5f6bf4b0b1b66430b21d17ac84c89d35ccbfdc62f98f8366e9:eyJzZWxlY3RlZExpbmVDb3VudCI6NTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2NGViYzFiZDNjOGI0MDFiY2EzZTQxY2QwMzM3YmRiMjVkY2M0M2FjODUwYTk5NTg1MDBiOWEyYTI4NDc4NjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlhZmI3OGY2NTVlNmFlOTkwOGE0YWJmZjA3NmU4MTI1NjMzMWFlYTE4ZTg4NDQ2NTIzOGJlMzBhNmYxMDUzZTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ5ZWFkYzM2YzczZGExNjBhM2NiNjEwN2VkZTg5NmM2OGMyYTQwYmIwYzA2ZDMwMTA0OTVjMDE3NDE0NWNiMzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4YWE0ZDg5MGM2ZTA2Njk2MWQ1NjJkMTA4NGY4YmJmOWZmYmMxMzI4OGYwMzA4MTlmZGViMzM2NTE1OGRlY2YifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d873326a07294c9ab286fdc0eea88a9e",
+      "statement": "MCP message handling: list_browsers is answered directly from the in-memory presence table filtered by scopeKey and OPEN sockets; list_tabs and all other requests are forwarded to a browser selected by selectBrowser, with list_tabs additionally logged before forwarding.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L280-L325",
+          "version": "repo-lines-v1:sha256:d792fad90e287b059fd0333030557edc62d7fc888967b2b9ff454fa2412bf595:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjMGIxNDQwMTczNjhkN2QyZWVkYzdjNTc1M2FlNTY2NGNhZTk5MWEwMWE4ODVlMWM3OWJmZTg0ZTNjOTJmNTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1ZmQ4N2IyYTVlN2Q0MmQyMjMyMmIxNWQyZDEyNzNlMWFlYzVmODg0Njg5YjI2NTE4NGZkNTgxZTJjZTQ1OTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiYzY3NGI3YjZkZmRiOGVmYTY4NjUwY2NjY2VmYTFkNTlhZmFmODJhNTdiYmZiYmExOWE1ZjM2M2M0YTJlZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlYzBmNzQ0MTk1ZWM5YzQ4YmEyZjVlNzhjNzU1YTg1MTc5MGY5ZmI3ZDZhMDE5MjE1Y2I5ZGMzMDMwMWE4MWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_40e426fa010f4270b68b51314066f981",
+      "statement": "selectBrowser returns browser_unavailable when no browser is online or an explicit target is missing, ambiguous_browser_target (with the candidate browser list) when more than one browser is online and no target is specified, and otherwise forwards to the single or explicitly targeted browser.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L327-L363",
+          "version": "repo-lines-v1:sha256:a9fa2855da3168d4572ca3bfa1ae80a46584074dfbc8ba4a83fc9627265da6b7:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIwNjk2NWU1NDMyYWVjODJjZTk1NzVmYWM2ZDcwZWMzNzc1MDljNWQ3ZWYzNTIxMGE0MWE1YWI5MTg0YzY2MzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjMmI1NTJjZWI0YjhjYzFhY2ExOTY4YzY3ZDA2MGYzODdmMjZiODY4ZTBhMWMzZTM5ZjNiYzk1YWRmOTc2YjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgxM2Q4NWJlOTMzOGNhZGZjZDA5ZmRhMWRhNTg2MmQ1NDA5YWZhMjU4ZGRiZmM4NmZiNWMwN2MyOGNhMWQ1NzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA5ZTZkZWQ4NjU5NTY4YzI1ZjY2MjY1MGMzZWU0NjA2YWE0YmI1OTdhNmExZjViYTkxMDUzNjU0MzBhZTc2NWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_acf4587612f14723b0a790ccb2d5be02",
+      "statement": "The presence Map is keyed by presenceKey(scopeKey, browserInstanceId) = scopeKey:browserInstanceId and stores a PresenceRecord including the socket, full BrowserPresence fields, connectedAt (preserved across re-announces) and lastSeenAt (refreshed each announce); the pendingRequests Map is keyed by pendingRequestKey(scopeKey, requestId) = scopeKey:requestId mapping to the awaiting MCP socket, set before forwarding any request with an id.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L270-L278",
+          "version": "repo-lines-v1:sha256:9fbd6c2c4dca7d336e0988e422d9672e08afb32987e64f00ea49cb050ebe41ab:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzc3MzQ2NTJlMTYyZjhiNWUyZjZhNDYxZWZmOTc4NmM2MDMzYjRlYjNiZDZmZmE1ODU1ZDE5NTNjOGU0ODA0NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWFkMjQ5ZWE2ZmU0ZWYwOTgzZGY4NjZkM2ZhODczYzJhMjc5ODMyY2JkNDRkNjdmNzAyZmVmNGY1YmE2OTQ0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjM3OTVhOTIzMWRiY2U0MjY5MjlhY2VhYjBhYTdiZmRhZDZmOTVjZDZjNWNjNzFmZjU2ZGEyMGZmNjhkNTVmZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDllMWY0NDYwYWI3NmUzYmNjMTA3M2E0NTgyZTYxNzMxNjdiZjYxM2IyNzE1OGQ5ZTUxNmU5YmY2MGI0NjBhZiJ9"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L306-L316",
+          "version": "repo-lines-v1:sha256:40dddb94edf7123a72323f206d0a1660839af7c14e267461c61d6d97a3c6869b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmNWVlOGQ5MWJiY2JkNjk4OTMyODM5ZGRhOWMxZGRkMjY1ZTk1MWY3M2ZjMjY2NzQ3NzkxNWUzMmU0NWVjZGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlYjQzZTBjMWU2OWQ4MzI0NWRiNzg4ZWYxNTdkMDVkZTAyMzI5ZjlmNmE2MmYxMjA3N2VmN2JkNjQ4M2U3NzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVhYmM4NWRmYjYyNDcyNDI2MmJkZGU1ZmUyMzBkMjI3ZWI5YTJiMTA4YzBmYzgyMDBmMzRiYzBmMDg2ZGU0MjQifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L420-L439",
+          "version": "repo-lines-v1:sha256:093bc2e16efb96c096fbef54c2122d64c8bd03574814a5670ac0369e3e4f43ef:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2NWNlMDE4MGFiYWMxOWU0NmMyYTlhNDIyNmRjZmQ2N2ExNmFiYTU3NDhlOTI5MzY4ZTc4ZTcwOWMwMjA3YTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRiNjAyZTQ5ZjMwYzAxNDc4ZDU0YWM2YTkzZmU4ODhlMDU5MWZhNTVlMDdmNzVhYzNkZTM4M2VlNjZmNWRjMjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk5ZDhkZGNkNjAwMjQ4OGFiMTFkMGFjZGFiYmU5MjQzOTU2MTA0NTJjOTM1NzEyYmZjZTAyYzEzOTcxZDZiOGYifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L52-L57",
+          "version": "repo-lines-v1:sha256:d82e3b3e13307f2906bf6675e5bb28fc33c5a487368da93833ecf8d08e998b3d:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWM2ODA5ZjQwZmQyNDM1ZWJlMWIzNzdjMDMyMTgwNzM2MzA3OWIxNjE0OTllNWM3YjJlYTlkNWE2MWE5NTVjYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjRlYTgyZDRmMjRhNjEzNTE2MzYwMDdhMTg0NzVlNzNmNTE1Y2E4YWJjZTcwNzJjNzg0MmY3YzBlOGRhMmZmYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_17b4125227a54173930d0de463a0c3ba",
+      "statement": "On socket close the relay deletes the presence record for connections that had scopeKey and browserInstanceId, logs client_disconnected, and calls cleanupPendingRequestsForSocket to remove every pendingRequests entry whose stored socket is the closing one, leaving no dangling correlation.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L123-L133",
+          "version": "repo-lines-v1:sha256:6d15e0be9bad648134481adf419981733c8e646c2c401bfc52e9076e7070d5c4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExNDQxODY2ODI0OWNlY2RiMmNmZjIzMjdlMjdiNzA2ZTNlNGNlYmUzMjUxNzg1MWUyMjUyYWE4MDY4ZTA5YjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllOGZiNjI2MmIxYTc1NDY1NTI0Y2Q0ZjRjMzgwODI2ZDMwZmE0M2M5NTJiNzc5NzhjZmY4ZDFkNzFiMGVhYzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBmZjg1Mzc5YzkzZWZjNTYxZTdkOTJjNjYxYmFmYjk0NmI2ZjYzZWZhMDE3MTA1OWE2Nzg1Nzg2ZGIxM2RlMDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg3ODQ5N2ZjMDg2Nzk2ZmUwMzU2NGMxYzZmOGQyZDMzZDRjYTQ1NjYxODUzMjljOTQyZDIxYzIzMzE1Mjk2YTUifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L441-L451",
+          "version": "repo-lines-v1:sha256:cd80e9e6e975dde60c1e28232d03a2de20d1fa795c29a3dd137b58716fe08fe7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwMWFhYTM4ODM0NTEyMjZjZjRmZjZiZjFhM2U1YmQwNzVkNTYyYTQ2MTg3YTNhN2ZjNmZhOGM4ZjFlNTU2MGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlNzdlNzgxMzJmOWMzYzQ0Nzg2M2VmNGFkOGY0ZmVkYTRkZmE3MTUwODIwZWI1YWE3YWUzNzJkYTZkMTk3ZjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlZDIyZjA0MTYwODg5MzA5NzQ3NWNhMDg3ZGRiMDQ0ZjhkYzViMTkyYWJhYTA5MjM5MWM3MTYzMjM0N2I3ZWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3NjQyNWYwNjM1NGVmOGI0YzM0ZjhmMDdhNTdhOWYzMjQzMjkwYzUyNzc3Yzk3YmFjZGQxNWQ5YWE3ZTRhNjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d954b4df49b34ffea7ab3c3876990e6f",
+      "statement": "GET /health returns 200 with a WebSocketHealthStatus body of status 'ok', version (from package.json), uptimeSeconds, and extensions.count plus extensions.browsers (browserInstanceId and label) derived from getStatus filtering the presence map to OPEN sockets; any other path/method returns 404.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L31-L44",
+          "version": "repo-lines-v1:sha256:d5ec031b9593cb979414b47db5ceb5d6b65eef1e435196eb3b1b3fece1e1550c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5MGQ2ZGMyMmRmY2IyZDQyMGY2MmZkYWZhNjM5ZDYyNDZkOGFjYjUxOTNjMzJjZTk1OGQ2YmJkMTBmN2EzMTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhhZDUxMmUwOTVkYjA2MmU2MTk0NDIwNmQ3NGEyNWE0YWY1OTAzODJhODFjZDA4OGFmYWQ0NDA0YzE1NGEzYTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA4MjM3YzhkYjY0ZjA5ODc3M2QzY2E4NzQ3N2NkYjExOGViY2Q5OGZmNTAzOWUyNGVmNGYzMmQ3OGRiMWJhZDgifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L598-L609",
+          "version": "repo-lines-v1:sha256:a38defe1087c1a83c04f82fe0821097309b93962b5dbb823226e07fa2b816f99:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzYzBhZWFlZDY5ZjI4Zjg3YjhiZjllMDIzOGNjZmY3NjY1ZWM1NDVlMjhjZjUyNGQwOGFhNDRhNTQ3ZWJhMDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlZjdmZGIxZjI3MDIyNWRlODU4OWU5ZjdkZDZlNGIyODNhMzYwNmExNWQxNzg1ZTYxMTdhNzJjNWY2ZDA4ODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZlOGY0ODM4N2ZkYTM1NTBlM2I5NTk3NGNjMjE3ZTIzYTcyODM0MTdmYzllZGEzODQ1MDk0YmNkN2Q2ZTQxNjEifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L73-L90",
+          "version": "repo-lines-v1:sha256:b238fe264069d79465f258e667314fa426fd9e8b5b3a0ad8c1ff453996bf4410:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0NDI2ZjU2MDlkYmE4ODZkOGFhODQ5MTE2M2M4OWIyNzJiZTA2NWJjNWMxNTMyYmY5NmU4MmJjNDdlNGYwNDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4NzRlM2JkODZlNGRlNzMzNzliOTkxNjEyYzU4MDU4NTVhYzRlN2FlZDdmOWFiNDZlOWEwNjFkMWIyYWQ0MmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2YTQ0YjQ0YWMyNmFlZjU5NDVlYTliOTBhZTYxOTY3YTZhMGUwMTQ1MTY0ZjQwMjBmMjE4MmRhNzA5ZDcxZmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE1NTliNGRkMjE0OWZjMDg1MzMxMGIzZGIwYmI4NmFkZDRlNTFjMThkNGRmMWI1N2RhY2QwOWRkZmQ5ZDk5YTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5be6a48a3ebd443bbd1ccd269786d9a7",
+      "statement": "Both list_browsers/listRecordsForScope and getStatus filter presence records on socket.readyState === OPEN so half-closed sockets do not appear as live browsers, and presence listing and request routing always filter by scopeKey so one token never sees another token's browsers.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L399-L405",
+          "version": "repo-lines-v1:sha256:1e3d11548b31afa4a85452954a5cf0127d7d5bf9f63194ca7bfb05a206f7bf50:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFkMTJmODVjYjFiZDcyNzUxZTRkMTBhYjM0YmYzZmI0ODgyYTBlMGMxYzRhODZlYmExY2ZjNTgxMzA5NGNmOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzQwZWRiZDRkNzdlNjU3NWQ0NmJhNDNkYzUyNTI1YjBhMTFkNjQ0NjUwYTUxNjk3Yjc1YWMxMzZjNDU0Zjg5YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjgwMjVjNmNiZjYxNjBkNTA1NjEzZjhiZDA5NTBiYmY4MTlhNmYzY2FjMjBlNmI5YjdlZGVlNDQ5MjQ1ZmFkZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWVjYTAyNzJiYTQ3ZGUzMGVkNjUzZDExZmViNDYzMTI3YWM2MTIxZWU2MzUxYTcxZjk3YTFkMTA5Y2Y2ODU2MiJ9"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L73-L82",
+          "version": "repo-lines-v1:sha256:922c09c9147bd88a6855e04e42e6951244b537bbdaa7180d4f61e6859af984f9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0NDI2ZjU2MDlkYmE4ODZkOGFhODQ5MTE2M2M4OWIyNzJiZTA2NWJjNWMxNTMyYmY5NmU4MmJjNDdlNGYwNDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3NThmYzk1Njg1OTk5NjVlNzMxMzcwZjIwOGFkYWY0NGFkOTQ3MGRiZWIxNDZkYmNkZjk4NDNkOGQzZjVkOWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2YTQ0YjQ0YWMyNmFlZjU5NDVlYTliOTBhZTYxOTY3YTZhMGUwMTQ1MTY0ZjQwMjBmMjE4MmRhNzA5ZDcxZmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQwNzhjMTRjMzMwMTAxY2NjM2ZkOWRmMTA4YTYwMjA0MGRmZGZmNjU4Y2Q3NzBhNjA5YjdhNGEwMmI2NDgwZmYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_845162ac1be3408e96c155ee7c83fae9",
+      "statement": "parseBrijioEnvelope (from @brijio/shared) validates that an incoming frame is JSON with a message envelope of type 'message' and a payload, returning invalid_json or invalid_message error envelopes on failure before any auth or routing logic runs.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L1101-L1126",
+          "version": "repo-lines-v1:sha256:2f7ca2c21097fbfd32f0435f8d92c3c7baf4eaab6658ce4b6a6bee3deb776734:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwNTNmMjUwYTExYThjYTY4MDllM2JjNDk1MzZmNDgwZjZhZGEwNmQxYmM3Zjc1OWRhZDQ2ZTMwYzQ0YTg1NTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyZmQ0ZWVlNGNkZTkwOGY0OGZmOGU1NDRhM2Q0YjdlMzUyYzMwODEyYmIyNTIyNTQxZTFhMzgyZmQxMWU4NWUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-12T01:10:22.612Z"
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:56c26b00ebc76a749be0460b866553652de1303c5b52f54c4926449d352de1d6",
+  "claims": [
+    {
+      "id": "claim_5051b7a56082494993ca3e05979902b6",
+      "statement": "The MCP server process entrypoint (servers/mcp/src/index.ts) resolves options via getMcpHttpServerOptionsFromEnv and starts the HTTP server with startBrijioMcpHttpServer; the HTTP endpoint uses StreamableHTTPServerTransport with sessionIdGenerator undefined and enableJsonResponse true, building a fresh McpServer per request via createBrijioMcpServer and closing it in a finally block.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L160-L240",
+          "version": "repo-lines-v1:sha256:5f7b48b0153dceb5a165a587c5fd3187fc99e8c4f5ed26f5d6f7abdda6593526:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE5MGU1ODU0NjQ3NTM4NjkyYmNiZGM3YTE4YzgwNzgwMTk3MjRkZTkwNTcxNzZhZmY2ZDU5YWFjYzE1YmQwMWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIyMjhlMTlmYzZmOThiNWFjMTMwYTE2NGIwOTVlYTdjNWJjNzMwYzE0MTdlYTBiOTlmZjg4MTM4YzlmNDAwYzAifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/index.ts",
+          "version": "repo-file-v1:sha256:a9133e63f19753f758235c75063718c8e461209ee3cd0e2ce9d45855be38b632"
+        }
+      ]
+    },
+    {
+      "id": "claim_1d6ca72e07b04e3bbcd5516878eebf00",
+      "statement": "getMcpHttpServerOptionsFromEnv throws if MCP_HTTP_AUTH_TOKEN is unset or empty; the token is mandatory for the HTTP transport and is checked as a strict Authorization Bearer match. Origin validation (MCP_HTTP_ALLOWED_ORIGINS, with *.host wildcard suffix matching) and a GET /health probe are handled before the request reaches the transport; only GET, POST, DELETE methods are allowed.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L130-L230",
+          "version": "repo-lines-v1:sha256:99fa7eac1eda5144521b2cc06ae383550976de634797afa0a5225d3192e42f3b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJjODUwZDQ4YmIzMmMxNTIyMWRkNjZiODAxYTFjZjE2NjJmNjgyZTkwZjhiMDE5ZmI3YjcxZDVhMzljZDg0M2QzIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI5MThlZDQ4M2U5MTM1ODI3ZDgyMTExYmYxOTNlODcwMjNhYjk1YjE2OTVmZGQ2MTkxZDMxZGNjNjQ3ZDg5NWI0IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIxZTNhNTY0OTExMmJiMDNmMjE4Nzg3YWEzYzkzMjI5MzIzNzA0NzZiM2YzNGY4ZTQ5MjY2YWZkNzQyZGZiZmVlIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIxZDkwYzI1ZWY4MzAxOTA1NGQ4ZGY5Y2FlZWE5ODRmZDQ0Yjk2ZmMzNDZiYjkwMTM3NWU5ZTA3YWQyZDMxMGNlIn0"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L293-L335",
+          "version": "repo-lines-v1:sha256:c51d243be3771f47b52fa158c273d0a9ea8dede1631b34c4a7b7b5ba0144c504:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkZmU4ZGNjNDVjNTBjOTY5NmFkYjA2YmM5ZjlkMzNmYTJhMjU3YTIyZmMyMTMzYTRmNGU1NWE2YjgxOGYwNDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZjZTdlOGIzOGJiYzhhZGVhN2M4YmRhZTRkOGQ2NTFiNjI1MDNkNjdjNmMyYjkwNjUyZDY4NGM4NTUxZDZmZDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxNmIxODg0ZDFkZjhmMWQyNGYxZTg5NjYxYzUwMzZmOWYzNzhjYWYyNmE5YWI3YzEyOWM4ODI4ZmJiNWE3ZWMifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L56-L90",
+          "version": "repo-lines-v1:sha256:1e4a292a6bef02784deafb0aa1d86b48a4925c46b508eeaea915fc27a43893cb:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExMzE4NzA0MTAzYzIzZDJiZWI3MWJiMWI2ZWI4OWVhYjM1ZGRlNzM2MGU1OTIyYTYyZjgxYWMwMDRlMzc5NzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM1MTkyYjRiOTU4YTlkZTA0MjM4YzM5NzE5MDllM2Q5OTE2ZDdmNTFlMDhkMzVhYzE2OWIwNDlkY2FlZmQ4YTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_25e413676c1d4b5f91cd47e7b3393322",
+      "statement": "The HTTP server sets server.timeout and requestTimeout to httpTimeoutMs (env BRIJIO_MCP_HTTP_TIMEOUT_MS, default 60000); the approval timeout is derived as approvalTimeoutMs = max(1000, httpTimeoutMs - approvalTimeoutBufferMs) where approvalTimeoutBufferMs is env BRIJIO_APPROVAL_TIMEOUT_BUFFER_MS (default 5000), and the derived approvalTimeoutMs is threaded into the page-context config passed to createBrijioMcpServer.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/http-server.test.ts",
+          "version": "repo-file-v1:sha256:aeb666464d97e7a82c565465ef775f74afc67035bfe36ebd81fcfae057b19c51"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L226-L240",
+          "version": "repo-lines-v1:sha256:94f7b45dd9148b1146925f6c3fa48aad96606abe04973544d8ba7e1c53e83879:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiNmRlYmU0OThlYmY0MzIzMGVlOTZiODUwY2NiNTEwZTY5YzgwYzQ3NjE3NTMxMjIzZTU4YjM5Yzk3ZDdkZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk1NTY2YjliOWUwMDE2ZDFlNDk5ZTZmNzg4YzUzZDBjMGM1NjNmYWQ5ZWI4OGRjNDIwMDA5YzMwNzRjNWMxNDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIyMjhlMTlmYzZmOThiNWFjMTMwYTE2NGIwOTVlYTdjNWJjNzMwYzE0MTdlYTBiOTlmZjg4MTM4YzlmNDAwYzAifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L56-L90",
+          "version": "repo-lines-v1:sha256:1e4a292a6bef02784deafb0aa1d86b48a4925c46b508eeaea915fc27a43893cb:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExMzE4NzA0MTAzYzIzZDJiZWI3MWJiMWI2ZWI4OWVhYjM1ZGRlNzM2MGU1OTIyYTYyZjgxYWMwMDRlMzc5NzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM1MTkyYjRiOTU4YTlkZTA0MjM4YzM5NzE5MDllM2Q5OTE2ZDdmNTFlMDhkMzVhYzE2OWIwNDlkY2FlZmQ4YTUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L94-L105",
+          "version": "repo-lines-v1:sha256:a37cb8844c641424382ec5087e6bd991b034cf6e75ea56820baa6a846641de86:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiZTkxODQ1OWU4NDRlZTNkMTcxZTYwMzliYzNjMzllNTc2N2RiODEzN2VjZTNiZDkxODBiNTgwNzAxMDhhNTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3NmVmMGYyZTE1ZjVlMjE0ODAwNThjNzFjZThlNzJkNTAyMjNmM2EzZDFiZmMyNDYwNzEyNTAxNGZkYTYwMjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1MTkyYjRiOTU4YTlkZTA0MjM4YzM5NzE5MDllM2Q5OTE2ZDdmNTFlMDhkMzVhYzE2OWIwNDlkY2FlZmQ4YTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmNTEyNmFiNjA2NTVjMmU0MjlkZDhiMjQ0MTA4NjBlNThlZDFlZjMxYjhmN2MzZjI1YjMxMGVjZjdmOTk1NjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d6f8c7868e1e485984bec3fc737e942c",
+      "statement": "getPageContextConfigFromEnv resolves renamed env vars with a new-name-wins, legacy-alias fallback policy: BRIJIO_WS_URL (legacy BROWSERBRIDGE_WEBSOCKET_URL/BRIJIO_WEBSOCKET_URL/WEBSOCKET_URL, default ws://127.0.0.1:8787), BRIJIO_PAIRING_TOKEN (legacy BROWSERBRIDGE_PAIRING_TOKEN/BRIJIO_TOKEN, default empty), BRIJIO_REQUEST_TIMEOUT_MS (legacy BROWSERBRIDGE_REQUEST_TIMEOUT_MS, default 5000), and BRIJIO_BROWSER_INSTANCE_ID (legacy BROWSERBRIDGE_BROWSER_INSTANCE_ID, default unset). Both HTTP and page-context resolvers accept an env parameter defaulting to process.env for test injection.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/page-context.ts#L121-L181",
+          "version": "repo-lines-v1:sha256:1fd99272182eb789322491a4fe62f98d7c045cedecd432d053be586a70998fb5:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA1Njk3MTE4ODIxNDA5MzNhYzIxMWI3NzcxYThmMmE3ZmJlMjI0NTUzNWE3MDA1MDMyM2IxZGZmY2RmOTIxYjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlMTlmYjNlYjA0YThkMjk4OTg0YWFiYjMwZmJmYmViYTMzZTJhNWRhOWY3ZWQ4YzhlZjcwMWRjOTMwMDI0NDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY2YjA5NzhjNTg2YWQzZDljZjQyZjJmNTZjYzZmN2U0YjExMzMyY2E4MTMwMWFiOTQ1ZWE5OTZlZGU0NWI0ODUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-context.ts#L24-L66",
+          "version": "repo-lines-v1:sha256:c583cb2caf94433fd894a25137eecf74c1ce95d3513e1248c2436d91dd89653c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwNmI0MjU5OWEyMWE0Nzg2YzMxMmZmMDk2YjBiMjNkZDQxNzhmY2E4NDE1ZjczYmNjOWQ0NTRmODJkY2Q3OWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5NWZhMGYxMTE3YjVlYTQwNDM0MTQwZGRlMWEzNDBjNzIwZGRiZjMyNjIxMmUxOTE4MzhkNGIxNTZkMzE2YmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBiYmU3ZjMyYWFlNzc1ODNlNjFkZjQxMTI3OWIzNzkzN2Y4NWVlZmI4NWMxMjJiMzUwNzNhMGUyODJhNzFhZTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ4MzYxMzNiNGE2MjNmNTM0NGNhODEzMjJjZTA2MzA1YjhlNWQwNDlhZDZiZjlkYWYyMTUxMzNhMTcxOTQ4MGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_04f2a943f58d46cf92c48812fe7e599b",
+      "statement": "createBrijioMcpServer registers exactly the tools list_browsers, list_tabs, read_current_page, click_element, fill_input, fill_editable, set_checked, select_options, upload_file, submit_form, navigate_to_url, open_tab, perform_batch, download_status, download_file, fetch_resource, and capture_screenshot, each with a Zod input schema declaring optional shared browserInstanceId and tabId inputs; it also registers tools.listChanged capability, page-context/content resources, skill resources, and the brijio-context prompt.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L52-L70",
+          "version": "repo-lines-v1:sha256:27695530b582888bc0d3df08f026e419338aa8f4c5a41ec10aa20b5a60494a0b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzOWI1ZDZjMTg5NzdkMmNlZDFkZGU0OTRkNmY3YjE0NjVhOGUyOTU4OGNkODM5YzBhZDBlNjdiZmI4ZTZkZWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0NmE3YjY5ZDU5YWM3OTcwOGM4NTJiZjI0NDk5ODZlNzg1YmQ3ZGY2OTIxOGFhZDI1NDQ1OThiN2RhMjU2NGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4ZDAzMmM4Njc1MmRiZWFjOGM5MDU0YjFiNDQzYjc1N2JiMDMyN2M3MDUyNGY0M2EzMjYwZmQ1NzU3OWMyZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJhZDE3OGNjMzZiMmMyZDRiNmY5ZmY1OWY0Nzk0M2UzNDJhMzY3ZmU5YzVlMGY3Y2ExMzc1ZjA1NzM2MzZkZTIifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L82-L760",
+          "version": "repo-lines-v1:sha256:1996d74a7358f9aa70157ee12ca55114c13c586d2c1bf0c7245f7fe4d68a09c2:eyJzZWxlY3RlZExpbmVDb3VudCI6Njc5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIxYTBkYWM2NTUwMGY4YTYwNTlkNTA1YjhkOTBkN2YxZjRjNTNkYzhiZjkwZjMyMGUyZDg3MjRhMTNiNWU3NmUwIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI5MzdiOWFlZjBmMGQwZmI2OGMyZjZhZDMwYzY3MTk3MDJhMTBiMzdjY2EwMjAxMmM2OGI5YjVmZGNiMjhiYjA0IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI3OTY2MGQ5ZDYxNDUyOTY2NzRlYWI5ODQxZWI3N2U0ODQ3OGY3ZWQyMWRiMDlmZThhNDBiMmNiYzkwNTZhMWI4IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIwODgxNDcwOTQxODI2OWM5MGQwNGFiYTIwNGFkOTE3MDQ5YTdlZTY3MmRhMmUyYzlkZDIzOWFlMGNmZDZmNTJjIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_fa3db8bc26f64ee0a426c6114b5faf3a",
+      "statement": "Each tool wrapper normalizes input (validating and coercing optional browserInstanceId/tabId, building the typed target, returning invalid_tool_input before any network call), then calls a page-actions.ts/page-context.ts action which selects a request* function from websocket-client.ts. The request* functions are injectable via the config object (e.g. config.requestClickElement) so tests supply fakes and assert the exact options passed downstream; when no override is supplied the real imported request* is used.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/click-element-tool.test.ts#L56-L90",
+          "version": "repo-lines-v1:sha256:74fa8cc9ba685c6701bec8c141d6dd0e217a6d1d55141f67b5f9ce51754503aa:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjZDM0NGVjNTJlNGQ0NzljMzVhNmE5ZDExZjZlNTI4MTQyMmI1NWExYzlkMWU5NzIxOTMxN2YwY2UxMzRkYzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4YzE4Y2Y4YmMzZmJhMWUxMWEyMmQwMjk4MjUxOWUyZDYyYjhkYzAwODY2Y2U2ODVlMGJjZGUwNWQ3Y2E2MmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBkOTU5YmE4NTE2Y2UxZThmYjVlZWYwMmZhYzVlNzViODY4MDFhZmJmNzQ3YjNlNzM2NGI2MTcyN2YxMzRkNmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3MTI5YjIwMTkzMzQxYzUyMTlkZjcxMDFhMThiNGEwNGIyNDFhOTE0NzVmZGQ0N2Q1MWY3ODc5MmM0MjU2MWEifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/click-element-tool.ts#L30-L55",
+          "version": "repo-lines-v1:sha256:197cfab72f1b22f769184b43a417d140307e8432d1801f9ce1c8bf8ecc634221:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiOTdjNTFiOWJiZTgzMDRjMmU0Y2M3YzJiOGU5OTg4NzQ5N2MyMjQwMzg5NTIxNWM2NGU3ODA3OTM0ZTNkZDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5ZDk2NmNlYmNiYmEwMWFmYTEwYjA2MjdmZDA1ZTVhOGMyZTExZjI2MDg0MjlhZDBiZDNhZDViZDI0MjkzYzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYwNzRjM2FkMWU3MTA2ZWQxOGQ5Zjk4OTk1OThmOGUxMDIyZTE1ZTg4NTM1ZTRkYjUxNWM5MjQyNDQxNjg4ZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYxOGQ5MWNhZDMxNTBkYjgzYTcyNWViYjFkZmU0YWYyZWM0MjliYjIwZmJkZmRhNDJlMDY0MDk0NTc1ZWE2MjYifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-actions.ts#L82-L100",
+          "version": "repo-lines-v1:sha256:6becfc8b801beaf3199ad3affe6fd064900f9913a5ab56a46e08327c75fcaab9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4YjE2ODg1YmJjNmE1OTE5MjU3ZjU5MDExYWI5MWZiMTNiYzJiZmFjYTNkYTFjZmYzMGEwM2ZkZDI4NDkxYjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjNWY5MjJmOGE3Y2Y1Y2NmZDc0YTlhMmQwYzU5MWI0YjE3NzQ0ZTRkYjcxZmU2ZTFhNGM0ODYyOWI2MDhmM2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJkZjk2MWQ0YTNlMmM2N2UzODRiNGQ3NmU5MWRhNDczOTQ1Y2ZkZGQ2NjIwOGI1MTJkMDUyYTFhZjE0MjU4N2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI2MmZmOWFmODQ2OGI5MzEyYjQ4MjRhMTgwMGE4ZWI2ZWFjNDczZDQxYTliODI5OWQxMjJkNWY5MGNhNDM2MzgifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L100-L140",
+          "version": "repo-lines-v1:sha256:fd0f5189a9bfefb8c72530806fb83bd7fa65c9b2501f7d71ad42b89fcac2e60e:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ5YTEwZDc1Mzc5OTMwYmYxNWRhNTgwMzA2ODVhNzdjNjYzNGFjZjMzY2MxMTczZWQ3MjljNzI2ZmVlY2U0YjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI4N2E3MDExYjMzYzI4Y2RjNGM1YWM5Yjg2NDVkOGQ1N2QyMzg5NGE4NzAzY2VlM2E1Y2ZkNTI5ZDRlOGRmYTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e219bfb64a2d4edfa6fbcb0031243352",
+      "statement": "requestBrijio is the single WebSocket transport primitive: it returns authRequiredResponse without opening a socket when the pairing token is blank, opens a one-shot WebSocket, sends createAuthEnvelope(pairingToken), waits for an auth_success payload, then sends the target-bearing request envelope and resolves with the first parsed non-ignored response. targetEnvelope adds a target {browserInstanceId?, tabId?} field to the envelope only when browserInstanceId or tabId is present; otherwise the envelope carries no target and the active-tab fallback applies.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L696-L770",
+          "version": "repo-lines-v1:sha256:06cfb6b18f9f6e7014831d0ffc2f10f41dd3f4266a7b904ed3bcd6285a66290d:eyJzZWxlY3RlZExpbmVDb3VudCI6NzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1MDdkYmRlZDNhOWFkNmRjMmMwOWIxMmJlZTk5OWY1MTBkY2I2ZjE0Y2M5NjE4ZTA4ODEwYTk2OWU1NDZmMDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5ZDhiNDdkYjJiYTZiNTg1YmE1MzUxY2QyN2FiMTFmZDQ0ZmY1Yjk4YjgzN2UwZWYzMWRhN2Y3ZGQzNGQ5MzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFjZThjZGFjMTA0OTdhOGJiNDhmNjBiZjQ0ODJmMjk1ZGQ5ZjA2MmFiOGQ4OTI5N2JhYzA4NmExYzA3YmZkZDUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L772-L810",
+          "version": "repo-lines-v1:sha256:31158898b3b965733a43a57491bfa9580608f4e1d7c509099913743949db42ed:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmNjEwZTY5N2VlN2QwYTU3NGFiODAxMzMzM2NjMjFmNWVmZDlhNDg1N2ZjMTI1NTdiODJhZmNmMTE3YzE3YzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkYTkwNTIyODU2OWRlMmU3MjYxZmI0ZGU0ZGU4ZjI4NDM4NTAwOTE5YTdhZmYwNzFhOTZiNzQxYmIwMjc4ODYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEwYmY5ZjMwODhkMGU3NTc1MmM4YjdjYWI2MTI5ZGJkZGEzZWY1NGQ4MTdhMjJjMmNhN2NhMTFhMmQ1MTUzZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxY2MyNDMzMTE5NzI2YjQ5NGNiNDRkNDNlNjkxNDczNTZkNzUzYTk3ZmJiMzQ0OWU0NjNhMTM3YTc4ZjZlNWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3f0166ddf008433688a7bc5c2ae68005",
+      "statement": "Approval-gated requests (requestSubmitForm, requestDownloadFile, requestFetchResource, and requestPerformBatch when any action requires approval) attach ApprovalRequestOptions {actionUUID, approvalRequest: true} to the envelope and use approvalTimeoutMs (falling back to timeoutMs) for the socket timeout; requestPerformBatch flags submit_form batch actions with approvalRequest true and raises the timeout only when an approval-gated action is present.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L276-L300",
+          "version": "repo-lines-v1:sha256:efbf652a74cca6c02f01a090ca64e9e4a51300f9cec897d9c85191f5809c4cc4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhZTdjOTg3NzA3NWIxMmM1MWFmNTljNTdiNzRjMzUxMGEzMDc2ZGNhOTQ5ZWIxYzE0NDQ5MjU4NjhjNTBhZGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0NzdmN2NiNjZhMzUxOGQwMTA5MmVhZTUwNmE0Y2Q2NTg1ODMwZjQxMmUwMGNkN2IwMzRjY2ZhYmViYTAzMTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIwMDIyMzc4NWQ3NmZiYTcxMjM2MTA1YTVmM2IwM2Y4ZjcwODhiNTBlMTU5YzY4MjNkOTZmY2ZkOTdkNjRhMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2YzdmMGY1Y2Y5NzUxOGZkMzM0YWZmNDkyNTljMzkxYmU1ZDc2ZWMxOTJhMWI1OTc5MGEwY2QxODQwOGI0NmYifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L370-L400",
+          "version": "repo-lines-v1:sha256:103c299ffe20ec539969fc946bb1e828b27fd7bd4e359413657c1d03d432b080:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhZTdjOTg3NzA3NWIxMmM1MWFmNTljNTdiNzRjMzUxMGEzMDc2ZGNhOTQ5ZWIxYzE0NDQ5MjU4NjhjNTBhZGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIwMDIyMzc4NWQ3NmZiYTcxMjM2MTA1YTVmM2IwM2Y4ZjcwODhiNTBlMTU5YzY4MjNkOTZmY2ZkOTdkNjRhMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljMGVhNzQ3NmUyZWVlMTY1OTlmZGVmNzEwMzdiZDljNmY2OWFiMWQwNDJlNmI5NzM4YWYwODI4YTEyYjExYmEifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L418-L470",
+          "version": "repo-lines-v1:sha256:72f88bec9921f839d18157fbb07d963bd1994c40a46b4c4f2c2d0d5ef8a3f942:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwNGNiZTE0NzYwNGU2ODdhMTllZTYxMmZiMTgzNTA2ZDFlNGJkYWZkNjQyMWQ0ODg3MWU5MjczN2NjMDMzODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1ZjQ3NWU5MDZkYmYzYWZiZGFkNTU1NDE1YjAxMWZiOGViODRlMDk1MzcwMWU5NjNjYTQ4MzlhYjkwMzJhYTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ4NDU0NjFhODZmNjliZWNmYjk1MjRiYzY1ZjY5MjI3ODU1MDUxOTEwN2MxYmUwY2NlN2Y2NWUyMTMzZTA5M2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJjY2EzNDE4NjQzYjQ2YjA1NDZiMzkxNzUyYjIxZTdlNGQ1Yzk3ZDY2YWE0YWU5Zjc3YzEwNTlkOGRiYTU3YmMifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L850-L880",
+          "version": "repo-lines-v1:sha256:34c7249e596ea67fe6b973de5bc1f530015abc10689556b7d8b136c1e4bd086a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmNDE3NjEyMWExZTc3MDU4MzgxOWQ2MGI2YzE0YzVkYWMyNDFmNDY0YzBmZjUwMDQ2NzNjYmI5YzRkNTE2ZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2NzdmZTFmMWNkMWJhMmNmY2M3MGE2NjFlZWIxYWI4YTljMmY0ZTJkMTJhOWVmMjRkNTE5ODY2NDJjMDE3OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZlYWY1YWMwM2Y1MmUwYzY5YzNlNjBiNWVkNDZjOGIxNmY0NDQxMmE2ZjVhY2NlNjY4YzEzYWZiYWEwYzFhZmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiMGFhMTRiMzRjNDcwNGI5Y2U2OWU1OGZjMDlkZWMxOTQ4OWVhMmUxNDdmMzEwMjdmMWQ0ZTI0MjFiMzA3N2YifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2381801235d94a76934049738808b3a3",
+      "statement": "All tools return the BrijioToolResult discriminated union {ok:true,data} | {ok:false,error:{code,message,detail?}} (defined in page-reading-tool.ts, mirroring BrijioResourceResult in protocol.ts); MCP handlers JSON.stringify the result into a text content block, except capture_screenshot which on success returns an image content block (JPEG base64) plus a metadata text block and on failure sets isError true. The StaleContextDetail optional on errors carries the mismatched IDs/text describing what changed.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L760-L820",
+          "version": "repo-lines-v1:sha256:ba500cff946a0630d40ae143cb65645523a53bfeaa155124829d94494614333a:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzN2I5YWVmMGYwZDBmYjY4YzJmNmFkMzBjNjcxOTcwMmExMGIzN2NjYTAyMDEyYzY4YjliNWZkY2IyOGJiMDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2MGYwZWFkMzMxMDE5NDRiMjVlOGJhYTM2MGJhZGNhYjYxYjVhNWI4YTFhMDMxZTQ0Y2EzYTVkN2YwM2VhYzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIwY2Q0MWNjMjUwZGJmMzVkMTg2N2NiNTg0OGY0ZjFhNGYxMGJhN2FkN2RkNzRmZGMwNWRhZDcxNzJlMTA1YjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAxMzQxZDBjNTg4MmU5MWE2NmM2MGNiODYwMjBiMjQ3ZjBhZmMzMzZjZGY3NmMwYWUxOGJjZDIwYWM4ZmUxZDUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-reading-tool.ts#L13-L40",
+          "version": "repo-lines-v1:sha256:a6616d299b0241bbef6674e43685eaecd878d5f3cd5f7a9cc043163574c0269c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlOWYxNTY4YTU5YjU2YjU3MGU0YjRmNjYzMmQ5Y2YwZmJkYjY4ZWQzMzBmM2U4YzJjMThlNzAwODkxZDk5ODYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU0ZmZiOGRiYTM3ZGM1NWY3ODdjYjhmODE0NjFiNzFhZjkzNzdhNzY5NDljNTEwODZiNGY1YWE0YzAzNDk2N2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI3YWEyYzk1NmFmZTU3NjhiOTY1NjJjOTM5ZmI4MTA4YzMyOGMyODE1ODBiOTdmMDdjYjc5NDEyMzM0MzhlNGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg3MWYzMzE5YTZkYzdhNWRkZWU1YzQwZTY2YjY5NzBiNjVhZWQ3M2ZlZDEwYTM2YmE2MThkOThhOGZhZWM5ZjgifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/protocol.ts#L274-L312",
+          "version": "repo-lines-v1:sha256:81d3a4e0550a10eedb4b79d5b68bfc07cb14e2164da44d94f29ebcae8259ab3b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MzNlNDk1N2MyMTY3ZDU2NTk5NDI3MGQ5NzZmZjc1NTFjYjUzOThjMGFmZDllNzYyODQ0ZGMwMmVlZWI1NmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkN2NmODY1Mzg1YjczMDMxN2NjYTRlNDg1MDA2N2JlMWM0NWE5YjQ4YTM1ODlmNWQzOWYxOWNhYWVlYWRiNzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkxNTc1ZGFhOTFmOTkzZWQyNTliZTZjMDU3MWExMGE0NDYwMWU2YmEzOGZhN2M1YzZmMTllNWUyNWI4MWNlMDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEyOGNkOGFhY2U4Nzk3YmQ3YjJhNTI4OWUyZTU3ZGIwMjA4MzJkMDQwZDc3NDdhYjM0ZmM5NWE5ZWVjNDdhMmYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9e2b022e102849a9a800d2901067f85a",
+      "statement": "Tool-input validation produces the synchronous invalid_tool_input code before any network call; transport/relay/extension errors include auth_required (blank pairing token, returned before opening a socket), connection_failed, timeout, invalid_response, stale_context (with detail), page_navigated, unsupported_scheme, and invalid_resource_uri. For other extension/relay failures, parseErrorPayload and parseRouterErrorEnvelope forward the original string error code from the extension/relay (e.g. not_supported, cors_blocked, browser_unavailable, ambiguous_browser_target, navigation_failed, target_not_found) rather than collapsing it to a generic code.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/protocol.ts#L1602-L1670",
+          "version": "repo-lines-v1:sha256:fc463f095f5101ed97c45f93c550fb7ad56fbe8a578cf52300871a460279c2e6:eyJzZWxlY3RlZExpbmVDb3VudCI6NjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg5NzMxMjgwZDg3NGY0OWVlOTExZjAxY2QyZTU5NGJlMTIzNjU4MjIxY2VlYjZlOTg5MDc4MjI3ZmJmMDg2NzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3YzI2NDBiN2JlMjZlMGI0NTkwZDkxYzJjZTRjMmVlZTVmZTAzZmMwNDVkMDJjNmZjM2NiMjkyNmRiNWEzMWIifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/protocol.ts#L1697-L1770",
+          "version": "repo-lines-v1:sha256:74496ad69e8e341981f40004ab74c791f03bc1e2b33f09a699c8b490fad65d98:eyJzZWxlY3RlZExpbmVDb3VudCI6NzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0YWEyM2ViZjc3NjdlOGY2MDE4ODlkMTQ1M2RlYTNiMTc4NjY0MzlkNDZlMmNiMzdhNjU2NGE1OGI0Y2VjZWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmODgwYzBkOGM2YWIyMDAyYzVjZDExNWUwNWY2ZGRlMDZjNjhjM2IxYTU2NTcyN2Q3YTk2MzM0NmNkZTI0NDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMzYzQzYTQ4YTQ5MGQzYzcyYzRjOTAyMTIzOTY0OGQ1NzhlNWZjODgyZmM1Y2M2OTNlZDNhZWIzNmM0NjNiZWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI4NWVmYjNlMmU1ZmFmODRjNTM2NzMwNTI5NDBmMjBkMTNlNzU2NDEyYTUyZTYzYTI3OTE1ZDFmMTY2NjQ1OWYifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L710-L740",
+          "version": "repo-lines-v1:sha256:4f3973869f7b118fe1d84fe01f7627b7c3ff3bc095a88aca23533ddf5413693c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmNDg4ZTQ1NDQxYWE4ODM1MTc1MGFiYTQ1MTM1NDc2ODM2MzNlODhmNTUwMGY3MjdjY2ZiMGU0ODI4NGQ2YjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk4ZThmODFmOWQzZTVmZjkwNDg1OGM1OGQzZTYxZWE0Zjg5MDUxYjBjZTk2NTNlMGUzOTc4NzhkOGVkNzczM2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhjNjIyYjU0NzkyNDFkZTkzODUyM2E1YTdhYWJlNjI2YWU3M2U1ZDYwMzAyMzM0NTgzOGY1YzcyYTI0ZWY1YzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_48c07c2c41a84af3843d98c43602aaa0",
+      "statement": "The action tools click_element, fill_input, fill_editable, set_checked, select_options, upload_file, submit_form, and perform_batch accept optional pageContextId and visibleContextId short-lived version fingerprints; if the page navigated since the last read the action fails with page_navigated, and if the visible form state changed it fails with stale_context carrying a structured detail. read_current_page returns structured context first then up to maxContentChunks (default 1, max 10) chunked content starting at startContentIndex, with nextContentIndex to continue reading truncated content, implementing progressive disclosure.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L200-L560",
+          "version": "repo-lines-v1:sha256:a8f5bd12acebdfb422c2818811da298d03c7745ed9aa740e55d667b6dda2f1fb:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI5M2Y3YWNiZTYyODg4YzY1ZmI1NDViZDk2YzhkNTEyMjcyODBmNjRiODY3NjE2NjViNjYzMmJmNTJlNzViM2MzIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0ODkzZjQwZTM3ODFlYjg5NmM4MmQwNDZhMDgwNjdhMTFlMzVjZGYyZjFkZmFmMjZmZWE5MGI4ZGI2Njc2NDEzIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIxOWE5Y2FlYWJiOWQxYTI5M2EzY2I4MWM3YmIzN2JkNTNiNWZiOTZkNzM4MTc1Y2Q5MGNlMmJjMzgwY2M3MDg2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIzYTU4Y2MxYmY0N2NjZTAzNTA4YzNjNTQwMmRhZTJlY2FkMmRkNDY0YTZjY2QwYTU0MjdmMzZlNzdkYjBhZTk5In0"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-reading-tool.ts#L55-L130",
+          "version": "repo-lines-v1:sha256:7bf22eb2e8b6857f1a7c4a967e22f8c432ef52a6ed8ab74f488879384778903d:eyJzZWxlY3RlZExpbmVDb3VudCI6NzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1MjQ2NTkwMzczMTFkYzI5MmY1ZmJjM2JhODBmOGNlZDBmODFjMWVmNWQ2YmJjMzhiNjFmZjhlZDAwM2FiMWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiMTg3ZjdhN2Q5MDA0NmZhMzgwMjBkMmU5MTJjMjc0YTZlN2JjNDBlYmY2YmNhNTQ3YjQ3ZjFjNjBhMmNhZTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMyNzc3YzcwZDUwMDllOTEwZGJjNzhiNTRhMWFiYTI4ZWQxNDcxNzg3NTUzNjllYjZhMmNkYWE1OWZjNmRiOGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2MTUzNjg1ODQ2ZjU1OTk2NWMyN2E3YTFhYjhiN2EyNzMzMWFiZDRlOGI5NGY2YmY0ZThhMzFiNmVlODJmNTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f89991b4f6974188b70ef8f918e269da",
+      "statement": "perform_batch accepts 1-20 actions of type click, write_text, set_checked, select_options, submit_form, or upload_file; by default it stops on the first error, continueOnError true records per-action errors and continues, readAfterActions true reads a fresh page context after actions, and each action gets a generated actionUUID with submit_form actions additionally flagged approvalRequest true.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/batch-tool.ts#L10-L100",
+          "version": "repo-lines-v1:sha256:6b9940c0c8168167a88910534998297b2eedef00c8035effceba604412c20c73:eyJzZWxlY3RlZExpbmVDb3VudCI6OTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0YjM3MDRiY2JlZWRmYTRkYjE4NTQ1NjM0NWZjZmVhNGEyMGFmMDIyMTllN2Q3OTFkYjg2NzQwYmVmZDZjZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUzOGYzYWM0YzRmOWE2Y2I5ZGM4MjBjYjM1ZTRmMjEyODEzZWUyMTViNjMxMzRjZDEyNzliODIwNjFkNzRlZWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk4ZDAwYjQ4Y2NiYWJhYmI4ZjRkZjdiMzNjYzdhMDczODYwODAzNmFkZjlhN2Y2YTkyZTBjM2I5ZTRkNzZkOTYifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L560-L660",
+          "version": "repo-lines-v1:sha256:9371000d89526f63482d073167caf5868e3698bdb72db59abb50a7fff3992057:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0ODkzZjQwZTM3ODFlYjg5NmM4MmQwNDZhMDgwNjdhMTFlMzVjZGYyZjFkZmFmMjZmZWE5MGI4ZGI2Njc2NDEzIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxZjBjZGI5NzJhN2JmYjdlZDI0NmY5ZmY2NzIzODVlNTVmNDk2OGZjMTEwNDNkYzViNjg0ZDUxZGZhMzFkYmNiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJkZjJkYjU4MDljNGM4ZTEwMzcyZmViNTViY2YyZDVkMjE0MWZjM2I4ODRkNzk4ZTUyOGQ4ZTkxMzkzOGMwNjU1IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI5YjMxOGJiMWVkMGYxN2E3NTQ4MGUyZGNlYmRlYjJjZmMxYWYzYmNkYTMyY2Q2ODNiNGUyMjA5OGM1ZGIwYjZkIn0"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L395-L440",
+          "version": "repo-lines-v1:sha256:9901da27c554cb235f818cb7476a0d902325e586de3b99a6c8cab288cafe9ff6:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNjJmNjBkODU5MGE1NzljZjQ2ZjhkNjczNzhjNGM1NzJiOTYyY2VjY2RiOTBjN2E1ZjdiNDJiOTYwNzgyYTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3NWVhZjYxOTIyMmRlOThhNjQ2Zjg5ZmVlMWU3OTVhMGRjZmYzNjI5NDVjYWE5YjQ0MzcyMTg1NDViY2VkN2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQwMzhmNzE5NjUwMTI1NTA3ZDIxN2ViMDBmOTUwMzg4N2JhMDFlYWE4ZGEzYjkwY2E2MGYzMzdhNmNhODU2MDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzMjhlOTUxYTY1MGIzN2NkNGIzODg5YzQxMWQ3NmMyNGUxZjBhYjVlY2JmMTY4NGZkODIxY2I1MWM0MmU1Y2UifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L850-L880",
+          "version": "repo-lines-v1:sha256:34c7249e596ea67fe6b973de5bc1f530015abc10689556b7d8b136c1e4bd086a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmNDE3NjEyMWExZTc3MDU4MzgxOWQ2MGI2YzE0YzVkYWMyNDFmNDY0YzBmZjUwMDQ2NzNjYmI5YzRkNTE2ZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2NzdmZTFmMWNkMWJhMmNmY2M3MGE2NjFlZWIxYWI4YTljMmY0ZTJkMTJhOWVmMjRkNTE5ODY2NDJjMDE3OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZlYWY1YWMwM2Y1MmUwYzY5YzNlNjBiNWVkNDZjOGIxNmY0NDQxMmE2ZjVhY2NlNjY4YzEzYWZiYWEwYzFhZmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiMGFhMTRiMzRjNDcwNGI5Y2U2OWU1OGZjMDlkZWMxOTQ4OWVhMmUxNDdmMzEwMjdmMWQ0ZTI0MjFiMzA3N2YifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f8b0cd65852d4f6683c727748c4e1cd5",
+      "statement": "createBrijioMcpServer registers a current-page-context resource at browser://page/current, a current-page-content resource template at browser://page/current/content/{index} (1-based positive index validated by parsePageContentResourceIndex), exposes every Markdown skill under servers/mcp/skills as a text/markdown MCP resource via loadSkills/resolveSkillsDir/skillResourceUri, and registers a brijio-context prompt injecting a buildContextMessage summary of browsers, skills, and pitfalls.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L820-L975",
+          "version": "repo-lines-v1:sha256:cf42c62b4a02c41c610b31b9204835211b37aaca4acdd641c27bbc90cd30ff29:eyJzZWxlY3RlZExpbmVDb3VudCI6MTU2LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI1NjBmMGVhZDMzMTAxOTQ0YjI1ZThiYWEzNjBiYWRjYWI2MWI1YTViOGExYTAzMWU0NGNhM2E1ZDdmMDNlYWMwIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIwZGIwODU4OTViNWVhMzIwODRlNzliZWJhYWViMTdhMTA0NDdiYzczY2UyZTJhMDFhMDc5OWZlZTcwMTFiMGZmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-context.ts#L139-L166",
+          "version": "repo-lines-v1:sha256:33c724de29d5fa0de904f7bb22ae8a0e07287725f98764bf6dd664e9198103db:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MGU1NjY4NzdiMWIzYjU1ZWJhYmMxMWY3MTAzN2M0MGNiYmNmNzg2NzIzNjQ1NTA1YjVjYzMzYjQ5MzUwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyMjhlMTlmYzZmOThiNWFjMTMwYTE2NGIwOTVlYTdjNWJjNzMwYzE0MTdlYTBiOTlmZjg4MTM4YzlmNDAwYzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjliMGUxZTRmY2E3MGNjZjhjNjY3ODcxNzcxZjY0ZmZlNjZkODljNTg3Y2I0MTM0MDdjZDRmNzlmZTM5OWFlMzMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6a023125f7e04c34be25031d1fc295e0",
+      "statement": "AGENTS.md mandates that when tool behavior changes, the author must update its tests, MCP registration, relevant skills under servers/mcp/skills, the capability matrix, and relevant OpenWiki workflow pages; protocol/capability changes must additionally be checked across shared protocol, WebSocket relay, MCP surface, shared controller, Chrome adapter, Safari adapter, and integration tests. Package verification is pnpm --filter @brijio/mcp test and check.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L131-L150",
+          "version": "repo-lines-v1:sha256:ffd0b74ac416703ba4dc382e5609bd0a3c2a14ca2c3e75b9b73e49b56565d63c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzYjZiMzFlNjZlNzQ5OTY5NTVmYWU4NTYxMTQ2ZjNhN2I5NDNkN2Q0OTI2N2VlODFlZmRmMzFjNzg1ZDg2YjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1NzhlMTNhMThiOGJkNzAwMzcxNDc1NjFhNzhhMDI2OTE2MWNlODIxYTlkNmQ4ZWZmNWVlMzI1ZTg5NjhkODIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzNDZhMzdjZWFiMGJhM2FkY2UwZjAzYjVmOGE2YTI0NTE0NTU5Mzc3YmE1ZTZmMjIxZjdlYThiOGZjYTEyMmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4YTk0ZDE0YzEwZmNmYmYyZDQ2YTA1ZDZmZWIzYmE1ZTkzNjhhNTdmMTdkODgzNTg4MzRmMWVmMWYzMDE1MjIifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-12T01:10:22.612Z"
+  }
+}
