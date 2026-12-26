@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:4fd1c086267a5f8b96b561b481d0d8fa1e7b77e7fe9cfc60761425765cdecbf7",
+  "claims": [
+    {
+      "id": "claim_4171fd33ee5e43839ba82910c19ff913",
+      "statement": "Brijio is a user-controlled bridge between remote AI agents and the browser session the user already controls; it is intentionally reactive and agents must explicitly request browser information rather than receiving a streamed view.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L1-L3",
+          "version": "repo-lines-v1:sha256:4c0e673a744f5393913149e10a1961af25074bfff182ce36dc886399b5c31b34:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTc0NDFkMTIyMDU5YTk0MmJhZDNlZDJmOGUwNDM4MzU3MDA2NjVjNjVjOTBiN2RiZDYwY2JhOTQxZTc4YTY0OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTZjNGJlNGQ4ZjdlZDU5OTg0MzY5MDRlYzg0MjhjYjBhNjM1OWVjMzFjOTUzZmZiNzFlZWJiOTIyMWEwOTlkMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDYyMzFjN2E0YzUyOWIzNjA2ZDcyMzdlM2Y3YjNjZjM1MzA5MjdkMWFhZDcwN2E5MzIyN2ZjMGVkZmJmZDFiZiJ9"
+        },
+        {
+          "resource": "repo://README.md#L1-L12",
+          "version": "repo-lines-v1:sha256:8b5667aa9e969b726585e7376c3dfa206896f80291acd851086624384495b632:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxZGE3MTFlYTA5ZDY2Mjg3MTc0MDE3YjMyODVkNmVjM2VlNTRlNGFkMWU4ODI3MmVmNjk5OTljOWYxZjdhNWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ0YmU3MWIxMzViYjk5ZWVhMmE2NzUwOWYxNzI2ZTVmNDEzMjlhZDBkNTRmNTViYjA4MzUwNmU2ZjFlZWZiOTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3f37e7d85370467ba988d5ddbe473c97",
+      "statement": "The repository is a pnpm TypeScript monorepo whose workspace covers packages/shared, servers/mcp, servers/websocket, and clients/extensions/chrome and clients/extensions/safari.",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L1-L8",
+          "version": "repo-lines-v1:sha256:ca4f76cfe5a6f7c893f8b4cc1fb43f0fc19935309ce94d8d1d43635725057110:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ4MzNkNTk0OWMwM2E0MGNhOTUyNDkxNjEwYTY2NTk2NDRiM2FhNDY2MzYyZjc5OTAyMGRiZjE5ODE1NDdkYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjg2YmE0YmZkMDMwNjNkNTAzNGQwMTkwMTE5NWM4NDdmNDQ4YTZkODA3OWRkZWM3YjUyZGI3OGRiOTAzZjhiMiJ9"
+        },
+        {
+          "resource": "repo://pnpm-workspace.yaml#L1-L4",
+          "version": "repo-lines-v1:sha256:99661f5af286f08d5d66e437f506df6a7e6b191f73541f3a6ce794b9bc204830:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWRiMDc2ZWI4MGFkZTE5ZmVhM2UwYTQzMTk4NmI2NTVmNWZhNTllZDYyNjdlMTA3ZDY4OGI2MWMzZjQyMTc5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGM1MzRlZTJhZmViNGMzZjc1OGM1NGU1YjY1Y2JmOWVkYWE5ODdmY2FhODZhZmQ4ZDQwZDNiY2MxZWNkMzIxMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_18536d49ab674fb5b00e5064682eca2a",
+      "statement": "The runtime is a short explicit request/response chain: Agent to MCP Server to WebSocket Relay to Browser Extension to Browser Tab; the browser remains the source of truth.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L57-L74",
+          "version": "repo-lines-v1:sha256:edad10a8efebce51ae4bf60d3979bb202c1cd38543d42d9b8b30c061700904bd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2Yjk0YTE1ZGZmMjJjYWNmYzcyYjg4YWYyYmIwODY2MWY1ZDA0N2JkYjYxOTZlNGVkZWFlMGFlMjA0MmEzODYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5YTk0NjBkNGYxOWRmOTQ1ZGNjZDdmMDM5NDY2YTQzNTI2NzdjZmUwMGRlN2MxMTg5Y2U4YjkzNDQ1NDM5ZmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYTliOTdkMWI1ZDU3NmFmZWI2MDg0NDgwNjc2NjI4Yzk2NmY2OGRmMDFhNDQ3ZTAzYTI3OTQxODExMTI1MmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e9edf92319a34560b61d2fdd62fc557e",
+      "statement": "Non-negotiable invariants: the user explicitly starts and stops the bridge; every browser read or action is an explicit MCP request with no continuous streaming; targeting uses explicit per-call browserInstanceId and tabId with active-tab fallback and no hidden session state; client-side action approval must not be bypassed.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L23-L43",
+          "version": "repo-lines-v1:sha256:f837ef343f9dfc45e72bf25b251be37623993c1b412d981d9d9fb622724b7724:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwYzNhNTcyNmE4MGZjN2UwZmViODI3NmVhN2QwOTk2YjAxZDc3YWQzNjgwMGE2MjFmYWNlZDU2MjdkNDk5MjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0MDkxMzI2YWY3YWI4NjMzZmRkY2IyNWU2OGU4YzkzZTU0OTkxZjM1YWNmOGY5OTQyNzk5OTc0ZTc4NDNjOTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFhYjc0OWI5NGQ1Zjk1NWE5Y2Q5NTVkYmM5NGQ0YWU5ZTFjMjMwOWJiODNkY2EwOGRiN2IyNjM4NzlhMjljOTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU0NjdiODllZTM1YjRlNzA1M2VjNjcxNTIyZTY2YjdkNGQzYTUxY2JhOGQ3NmE4ZjgxMGEyYTRlYTJhOWQ1OWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a2c3c2a9d8724cf8971fda15433efd0a",
+      "statement": "The mutable tool, resource, and capability inventory is the product contract maintained in docs/project/CAPABILITY_MATRIX.md rather than in the wiki.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L16-L21",
+          "version": "repo-lines-v1:sha256:6c3643f7b2df46ba004737bc2a565eb4a037f225820f535bd925a530273fb1fd:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ5ZTRmMTU4MDY4NTA1NzM2MGI4NzE2ZWEwNmMwNjRiMGI4NDQyMGQzZDI1OTZjNmY0ZDE0NTE0MjYyMjdhYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzllMDkwM2FjZWJmOWIyMTdjYzFlNGYyYTIwM2ExODBjYmJmZDVmZDg3ZDNiY2NlYWE2Zjk5NmU4YzE3M2ViZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2JhMGNlYjc4MTYwMjYzNTQ5YjNhZTc2OTU3NTlmOTlhYjg0Mzg5N2IxMmFiNDZhM2JiZmE4ZjUxNjkxOWMzMCJ9"
+        },
+        {
+          "resource": "repo://docs/project/CAPABILITY_MATRIX.md#L1-L12",
+          "version": "repo-lines-v1:sha256:0309bb6c3d7b40a488f7bbe7a5c2f15dafd21e03e44bc90417132ea3415f409f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1ZmQ3ZmM4ZjgxMzBjMTYxMDMyOWMxOTdmNzY5NTlkOTNiNTg5MDBhZTAyZTg3YzdmYjRiY2VhYzE3NjgxNmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlOTMwNWNmZDlhOTQ4NjM4ZDY1N2Y4ODIzNmNmNzQ0MDM1NjAzNmRkZmY3MDRiZmVhOTYzYjE3YjAwZTUwM2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-26T14:40:59.176Z"
+  }
+}

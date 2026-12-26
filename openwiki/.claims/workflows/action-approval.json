@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:a2016b0d9240130db50f8183821d5f430110c1f1a0864c2d7b0922083049b006",
+  "claims": [
+    {
+      "id": "claim_49dc5842b8744b698a03779db2b3e512",
+      "statement": "The client-side approval-gated action set is a hardcoded local list of exactly submit_form, fetch_resource, and download_file, recognized by getApprovalActionType in the shared background controller; all other actions execute without approval.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L40-L50",
+          "version": "repo-lines-v1:sha256:f67d9313a357f343a4ad14e676a662e6d5563fba38f236098210b66bce13b353:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkM2EzNzdiZjBlNzk4YjY0NDU2OTQzNjQzYjZhMTk1YjAyM2NkMjQ0ZjdhZjgwMmVhNmU1NGY5ZGY4ODY1YTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNkNTI4YzFiMzYyM2QzNjhhOTdmYzc4MjA2M2I3Mjk2NmZiYzA4NGI2OWM3MTQ5YzM4NTUyZmQyMjEyOWJjZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAyMDE0YmMxNzliNWY4YjdjYjAxMDc4YmJhMzY2YmU0NGUwMTJjZTkyZTA1YmI5NjRlOWMyNDk0MWQ0MTFlMTYifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1696-L1705",
+          "version": "repo-lines-v1:sha256:5eaa8732ed09da03fa7abecd79a550f35efafbe6137fa58028976348b5da2e72:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4YzBhNTc3NDYwZTkxMzEyZmQ0MmU3YWM4Njk0OWQ3NWFmNzRhZGI1NTNkZWU0NDMzMDZjNzlhMzE2MzAxMTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2YWNjOTllMzkzYmY0ODljODgzNWEzOTcwMWZjY2MxZmI3ZjVmN2E3MTEyOGJkYjc2MTFhNDRmNTk0MmJmYjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM0MGM1ZDNkYzNhNzczMDc5M2M4OTI3OTQ4YjU1OTY2NDIwN2Y3OWJhODc3NzNjMjE1MDA0NDMxOTYyZmQ0ODgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNiNGNmNDM2MzBlN2ZhNzZjMDM1NDZhMjE3MWNiMmNkYTlhZmIxZTM0MTUzZGJjYWVhZTBhOWQ1MzRjYWI3NTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e0290759e41e46f090c1e97ce75d3ee2",
+      "statement": "The MCP server is stateless across per-invocation processes and only assigns a unique actionUUID and marks qualifying operations with approvalRequest true: createApprovalRequestOptions mints an actionUUID for single submit_form/download_file/fetch_resource tools, and addBatchActionApprovalMetadata assigns an actionUUID to every batch item while adding approvalRequest true only to submit_form items.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L22-L36",
+          "version": "repo-lines-v1:sha256:cecbcba5589fb3d8453d9b6be0eecdc364b9a0e5eedc557f6577493bbe51b6bb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5YmQyMWIxMTViMTg2NmY4ZDQzN2IyMDVmODZiZmNjMzZlOGUxYjJlZmQyMzRiYjY0ZGU1ZDZiNGM0ZDU0Y2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyZjZjNWI1ZmQzNGQ5NmZiMTQwMTRmYzk0OWMyMmI0YmFhYzdmMmFjNWZkMTQ0NDQ3YWQwOGY5YjQ0NzFkNTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAyZmQyYjUwNDE1ZjhiZTQ1NWY2YTEyODJhNjgyZGE0Y2RiMzg3M2MyMzBmZWM4ZGRmMmJmMWYwNDZhNGZlYTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNkNTI4YzFiMzYyM2QzNjhhOTdmYzc4MjA2M2I3Mjk2NmZiYzA4NGI2OWM3MTQ5YzM4NTUyZmQyMjEyOWJjZTUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L862-L884",
+          "version": "repo-lines-v1:sha256:e7451ccee3a01cf925d16d143a57998cbd0d2f37bf8e5bf1444128512562eda1:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA2MzcwMDE5ZjBkMTIwYjM1NTdjNDJkMDYyMWZkODdmNTRhYTc4ZDE2YWE3YjViYzBlNWY0MzAyNWM1NjM2ZmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI1ZGFhZDk0YWJlNGViOWM1NzU5MGZlOThkOGZmZjQ3NjQ3Yzk5MjQxOGM0ZDVlOTIyZTlhMDcyMjBkYTJmMTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_418282d0d79a4d55af0b0c71f2a78266",
+      "statement": "The approval timeout is computed by the MCP HTTP server as httpRequestTimeoutMs minus approvalTimeoutBufferMs (defaults 60000 and 5000, clamped to a 1000 minimum), yielding a computed approvalTimeoutMs of 55000 so the approval timer fires before the HTTP request timeout.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L181-L199",
+          "version": "repo-lines-v1:sha256:44cbcb99349564a4efdef5702b4203688289ab12fc71671271e49073dd9ee0cf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkNTYyZGFmNjVjYmRiN2RiODljOTEzNWUzZTI3NThmNWZkNTQ4NzNlYTM5ZDBmNWI3ZTBlNDU1ZjIxYjU4ZWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1YjBiM2IyODNhYjlkNDE2N2ZkODQxY2JiNTY5MjliNWI2NjcwMGRiMTRkY2E3OWQwYjAyNWE2ZjAyNzEwZWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRmNjIxNTBjZDgxZWI4NjJiNTZlNTBhNmEwMDI3NDk2NWM4N2Q0MmE2ODFjZjkyZDRkNjY2NWI5MTczMzgxNjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUwODBkZTNlY2IyZWQ5ZjRhNGExOWNmOWUxNjNjMzNiODVjMzJkYmEwZTdlMTgyNmE3ZWU0YzhkMzhhYTJhZTEifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L60-L78",
+          "version": "repo-lines-v1:sha256:2e61f1a2fd363740bf81969508f1a4d63153508cab494196a6d54ac8780ee3ab:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmMzcyODViMjhiNmRlNTk0ZmJhMTdjZTA5ZDk2ZTRiYTZmNWFiMzcxZDQ3NmYwNzQwNGY0MTk3NjhmNGM4MzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkM2U3NTk0MmFjNjM4NDAyYzNlZTcwOGQ0NjIxYTgwN2Q4ZWEwN2Y3NTQzODIzMTAwYmVjMmI2NWQ2MWFjMjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBjNTE5ZDE5N2Q4YzkzOTU0Y2JhY2ViODIzOGRmNTVhZGViM2RhN2Y5NTYyZGMxOTc0MzM0MjYwN2UyYjcyOTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3ca75ff604ff430bb27b41e80204b7d0",
+      "statement": "approvalTimeoutMs flows from BrijioPageActionsConfig through each page-action function into websocket-client request options, where gated tools and approval-gated batches use approvalTimeoutMs ?? timeoutMs as the request budget; the extension BrijioBackgroundController accepts an optional approvalTimeoutMs defaulting to 55000.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1380-L1381",
+          "version": "repo-lines-v1:sha256:8b7f0d8906f0ac494b7af771b15142f81a7b154e7c746d70c8b6c44de61df482:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWU2OTkzMjZjOWI4ZGExZDlkMzA1MWMxNGFmMTExMDBlZThkMjViM2RhZDQzOWI0ODdiNjNjMzJjZTI5OTg1YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzg1NTBlZWJkOGI4ODQ3OGMyZDVkNzkyNDliZTNkYTk3ODhmM2M0MzYzMWM2ZTcyZWM5MTRiYjVmMjBlMWRjNiJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L307-L313",
+          "version": "repo-lines-v1:sha256:8a10bf2d6b76f60ba3c43561d3dded7a761770e364dd6a9a725e43331df99de4:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTA1MGVkMjgzYzkxOGFhZTgxYmQwZjQzZjVjMDMxY2YyMmZhZDk2YTQ3Y2U5MWM0NTE2NzQ1ODBmYTNiYTM1ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTEwODIwMTI4MjExMDdmNGM2Mjk3NTBiNDA1YjFhNTlmN2Y5ZTlmYTRiYjdiM2FhZjNlYjIxYWU0MGUwNDE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmFiN2JhZTYxNDJhMWM0OWI4OTVlNWJhMTk5NDZhMjI4YjRlZTBlMzk4YzcyOTM0OGI3ZDZkZGM3NDY2ZmM4OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTZjNWJhOWZhYzRkMjM2ZDY1ZmVjYmM3ODFiZDg1OTkwZmI2ZWRiMDdjOWRiY2ExYTI2YTJlZjI1YmUyYWQ1MSJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-actions.ts#L54-L57",
+          "version": "repo-lines-v1:sha256:7c698d948e69b0ffe8763fc315255d28b123f1e26734571364cf07e5bdac9fe8:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTcyZDc4N2FiOGJlMjljMmFmNDE3NTI3NWUwNmI3MzQ4Yjc1NDgyMTFhYmUzMzUyN2M3OGNjNWFjNzNlZmQzMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjJjMzM0NGVkNTY1Yzk2MjhjMTlmNTRiNWIwMWMxODllYTAyNTIyNGQ4YTY5YjM4ZDYzZGNjNWIyNTM5NTQzNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTQxZWE0ZjY0ZjQ0OTJhZGNhNGVlODQ4YmQ1NjgyMjliNGRhZTNhNDc0M2M2M2M5OGM1MzZjN2IzOTI0MzU0ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTdhNDQ0OTVjM2FhNTgzYzhhMGJhYjdiOTQ1Y2IzYTk5YWRhNmIyZTE1ZGI1YTlmNmVkMGYwMjQ2OTA5ZjFlNyJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L296-L301",
+          "version": "repo-lines-v1:sha256:4476c4611564c145de17bd1bf8e56e23c377faddf069a4cd1ee7aeea497c09a5:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjNlMDVlMWE1M2FhMDdjYzdiNzM1OTZhOWU3NGZjZDVhNDYxMmJmYzlmMWNkMDEwYmY3Yjg1YmIzNmE4ZDY5YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODA1ZDBiYTM2YTgxMTBhNjY2MjE3NzQxOGVjYWQxNTc0YWY2NTkyM2E1NmZhNWM1NWQwZGYwYWZhN2Q5Mjg1YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2ViMjdiOTFhZDUwMmI3NDk3ZGY5NGMwYjk5NDgyMzIxY2U2MjdlM2IwYzg1ZTdiOGRhZWNmNzE4YmYwODcyMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDgxOWRiYjBmMDAzMTkyMDk1YTk4MzA1OTQ2MjU5NGNiY2Q0NzIyOGMwZjZkOTdiNzc3YmM3MmZhY2JkNGMzOCJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L429-L438",
+          "version": "repo-lines-v1:sha256:67525fae55e59b268596f62cd4c23338963105e62feaa879fd532ba65081c861:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmMTc1ZTM3ZGI0YzFjZDM5YTVjYzBmZTUwYjJkYzNmYjFhZDIwZjAxYjVhNDYyMzVlZTljZWU3YmM2NGZmNDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNiNmU0OTgxNmQyZWIyZjg5MzczMTQ0NTZhZGJjZTg0NmQ0YzEwNzgyNWJlYWZmZGE1MjMxYTVjYzRlMjQ5ZmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxZDI2NzA3ZTBkZjA1MWExZDBlOWM1MzYyYzRiMGE4MGVkOTgwZDMwMWEyYTg2YWM1N2ExNTY5NGYwZTI4ZDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhjMmU1OTYwY2EyMDQ3NWM2NGRkN2JlMWUzNzU3Y2Y1ZDJjZDVkZDk2YzU0MDJjMzI3MWMwODBhYjgxYTQ1NDYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_744790434f2145768c9bce7f9399c760",
+      "statement": "The shared BrijioBackgroundController depends on an injected ApprovalAdapter interface (getActiveOrigin, requestApproval, hideApproval) and uses ApprovalDecision ('approve' | 'approve_session' | 'deny') plus an ApprovalRequest carrying actionUUID, actionType, origin, and timeoutMs; the controller calls the adapter before executing qualifying actions and returns approval_unavailable when no adapter is wired.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1354-L1365",
+          "version": "repo-lines-v1:sha256:ded160ba983a76e0c1f1b1115b76b7aa992b2a4007a16ad37b9b9f00fcc130e8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlY2FmODFlM2NiMTY2NjM0YmQ4Y2FiMjZlZDM3OGY4NDI4ZmMwNjc3NjNmMjRmNTYxMjM4NTJmOTU0MmM3YWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFlZDY2YmY5Y2UyMjc5ZjE0YTk0ZGJmZjFjZGI2ODEyOTRhOTNlNWE3MWU1NGMwNzg5YTBiMGRmNjIxMzQ0NjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM0YmVjMWZjNzlhNzI4ZjFmODU4N2E0NmRlYTg0ZmVkMzcxYzBlZTcwYmU5OTlkN2FlMjE5NDYwOTlhMjMyNjgifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L233-L246",
+          "version": "repo-lines-v1:sha256:0a9adfaa549ea0434002a678a7c01e4f89b93ad6aa6054faa97a92fa6207e219:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2MjgxODQzOTg1MmY2NDIzNjBmMDI2OWI1MmY0Yzc3NTBkZGUzOTkxODg1ZjFkY2MwY2Y3NmZkOGQwYjNjN2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlMDkzMTY5ZTVlNmI1NDc4NmQ2YjJmNjQyNjQ4OTk0OWIzNjdjZGEwMDU3N2IyOWM3MTNkOTdiNmYzODQ0MGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjNWUyZDI3MTUwMGEwNjg3NTUxNGU5NzFkOTAwZmU4MjlmZDZjZGJmYjA5N2RkNmNkZDg3MGVmZWIxYzk3OWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNhZTg3NGM0YzBkNThjZGJlNzU2ZjM2ZjAyM2YzNmFjOGE2NTFmMjBmZTJmYzNhYjNmNzllNDhiM2UzODI4OGYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7c78c822332e4ce0914cc37a8eec1350",
+      "statement": "ensureApprovedAction gates execution by requiring both a recognized action type and approvalRequest true, validating actionUUID presence, checking an in-memory session grant keyed by origin+actionType, racing requestApproval against a setTimeout of timeoutMs (calling hideApproval on timeout), returning approval_timeout or approval_denied, re-checking the active origin before execution to return approval_origin_changed if it changed, and storing a session grant only on approve_session.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1338-L1417",
+          "version": "repo-lines-v1:sha256:72f0cbea8ba2455076576d355b05996c5dc67345d069a219555cb71755b9fc7d:eyJzZWxlY3RlZExpbmVDb3VudCI6ODAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4YjU5MWJlOTI0NWU0ZmYzNTI1NDM3ZjQwNGI4YmE5MDQ3NmM0ZDEwMzQ4OGQ5YzRmZjE1NjIwOGNhNDZmMDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVlZjYzMTdkMzI3MWJjN2I3ODBjNDVlYTMxYTg4YWQ2NjNiMDRmOTZjZmExZTNjYWYxMzhjOWUyNWNmZTNlZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE1ZjBmMzU2MjFlZDdhN2EyMWY0YmZiYTA5YTFiMjYwMmUzNGEwOWQ4ZmYyYjk3M2I1MTVmODVkODY2ZmJlOTYifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1444-L1455",
+          "version": "repo-lines-v1:sha256:82e6a64a518c41ccf859638762ed0892e8c3ac7c5214feba57fdddd6936f5ce7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA1YzQ5ZDlmMzhiZjI4ZTJjY2E1ODEwMjA3OWExNGVhM2ZmNDZkNWQ3Njc1ZDE1NmU0NzhhYzNmZWNlM2JmN2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2ZjY0NGM4YjQ4MGQ0ZGM0NTNhNjdlZmVhOTU5ZGQ5NGM5NGY2ZGU5ZmJmM2ZhZDM2MDJkYWVmYmQ2MWU3MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE3MDU0NzJmZGNlMGYwODc3YjVkNmRkNzkyYzg2YTU3ODEwNzE4MmViYTE4ODVjMDEzOTZlNzc1OWI0N2EyMzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2Y2QwOWEwNDM4YzljY2M3OWVmMDA4Mzg1ZTk0OWM3NGQxM2NjYzY2YmQzOTk1N2Y0MTc3NmI0YWU0ZmNmOTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_69d2db2bbc614a3c9034101d5e8fa92c",
+      "statement": "approve_session grants are scoped to the pair { origin, actionType } with origin computed from the active tab URL at approval time, stored in an in-memory Set in the extension background using a grant key of origin+null+actionType; grants are cleared on bridge disconnect, extension reload, or session end and never written to localStorage, extension storage, or IndexedDB.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L52-L58",
+          "version": "repo-lines-v1:sha256:3fe3b638fdebcd1ae26c0e7d27355b1f0f7894aa0b62d7017bddb9bfa31f5443:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2MxOTM1NTZkN2RiNGQ0OTlhMmIwNTIwMWZjMjdmNTZiMTM5YTZlMDIzMDU2ZmY3N2UwODViODE4MmIxNTNjZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWE0OGU1MjYyZmE4NzNlMjgxMmI5ZjVkOTQwNzMxMmU0ZTg2MGFiYTdmNmZiZjdmZWI4ZTJhNzM0MzA3NTgyYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGUyZjE4MDQyOTUwYTA3OGJjYjE2MjZhNjkyODg2Y2E3MTM0ODJkYTc4ZjdhYTliMTVmZDNmMjZmNTdkYWViZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDA5YTFhMTU3ZmZmOTdjNTg1NGE4NzYzNmI2YzYwODcxZDJhMmNmNmE3ODZkYTZjYzgxZGI1Y2UzNjU5OTgzNSJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1382-L1383",
+          "version": "repo-lines-v1:sha256:93401915899fe2c48cd8bf5b83a99277a344a3665e23d8dac15065a88416ff2f:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWE0NjgyMDEwN2M2ODI2MjFmOTk2ZTk5YzExZDI1ZmMzZjQyYzVkOWJjZjE5Y2Q2NGFjMjJhMjNkNjA5ZWE3ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWQyMWFhOTFjODFiZTlhMTQyOGNjMGY5MmVjMWZlZDUyMmNjZWExZTA0OGNjNWI3YjIyYjQwOTZmZGI3NDhiMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDRiOWEwYjE2Yjk5MTBiYWE1ZDBhNGRjYWZmOGE2MGM0Mjk2MzNiZjJhZTNjYmFjYzgyMDI5MDc1ODBkMTBjYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjk4OGJlZDFmMmFhZWM4Y2Q5ZDljMDAwZWRlY2M1OTJkZmYzMjQ1Y2FmOTIyMGFiODg2NmZkYTg0ZWU1M2EwNSJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1410-L1412",
+          "version": "repo-lines-v1:sha256:81ba42e5aac01c514f8fbce0549c144f23d7a4dee02021364778a9e118202e02:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjNkNzRmZGUwYTUyZGNiMGI1NzBmNjEwODY0MzZmMzNkODcxZWM1N2QwNDRjZmZmYmRiMjg0Y2JmN2UzNTZjNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTZiMDQ0OTE0Njk3MjJlODM2M2E5NGU0MDQ0NTM4ZTAxM2EyYTIxN2UzNmIxZTU2OGJhNjBhY2I3YjRjOGYyZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWEwNzFjYTY3YTEzMzUxZGMzNWE2NTBlYzQwZTYyNzAwZGZlM2Q1MWQ4YTJmYWU1MTJhYjY5NDY1MzI3MjUyNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDRiOWEwYjE2Yjk5MTBiYWE1ZDBhNGRjYWZmOGE2MGM0Mjk2MzNiZjJhZTNjYmFjYzgyMDI5MDc1ODBkMTBjYSJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1716-L1721",
+          "version": "repo-lines-v1:sha256:727522fe911c0ef1ba16bd7bb34cdcfee4f6ff95d8aa5d44cfa857ce4181cfed:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDkwZjExYWU0ZWJlMmIwNTk2OWY1OWFhZWU2N2U1NWI1M2M3MjRkZTE4OWU3ZmQyYzAxOGEwOTM0MDJjNzI5MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzQwYzVkM2RjM2E3NzMwNzkzYzg5Mjc5NDhiNTU5NjY0MjA3Zjc5YmE4Nzc3M2MyMTUwMDQ0MzE5NjJmZDQ4OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGM2NzcwMjUxMWViNTUwNDllMzA4MWU5MGY4MWUwOGRlMjQ5OGIzZWRmODFlOTQ0NDRkMmQzZGYzZDAzMDlhZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8852bb227ce946ec9df72e22d4f5a002",
+      "statement": "ensureApprovedAction is applied before execution at three entry points: handlePerformActionRequest for single submit_form actions (returning action_result errors with actionUUID), handleDownloadFileRequest and handleFetchResourceRequest for the download tools, and performApprovalAwareBatch which is only invoked when hasApprovalGatedAction detects a gated batch item; batches with no gated action skip the approval path.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1108-L1128",
+          "version": "repo-lines-v1:sha256:d3769c970278ca57218866475b4ba89bfd1dd70193b04e9f8922e62f6976b289:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2N2M5ZjBiNjE1YjBjM2U4NGQ1MWI3NzA5YTdiZDExYTIzNmZhODA5ZTc1MGJkYmY0MzA3OGE5ZTQ4OWRlMTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1MDUzYjAzOWQ1MTJmY2Q4MGM4MTFhNjdhZGRjYTQ4MDA1NzhhN2UwZGE4MzY1NDU5OGFkMDFiNWVkYzU2MWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzNDg5YjczMmQ3OGIwN2Q0ZWIzZjFkZTIwYjYyZGVmOTgyNWZiMmMzMWE2YmRlZGJlMWY3YjM0OTAwZGMxODciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUyMzk2MDY4ZTE2MWI3YWNhZWY5N2EzNjcxN2NjMDEzYjIxZTRmMThmNDIwNmRmNDU5YmIwYzU5YmJhY2U1NDMifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L817-L831",
+          "version": "repo-lines-v1:sha256:09b86136a937c3b32f50523a911b6921f793c1651e590878574784cf8ac283ff:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxYTFjY2I1YmUzNDI1MzVhOGQxMDUxM2Q3YTMyNWY0NmI0NmFhZGQ1NWJmZTY1YjNhYTVkMTc2NGZkNTZlZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5Y2FiYTA2ZmIwYTZmYWE5ZWJkZjdjYTJjMjk1MTczN2YzNmMzZGFiMmQxMGNhNWNmN2YxZTJmYzIyZTBiZWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE3ZWU0ZjJjNjA3MDBkMTNlZGJjMGZkMGIwOTYyZDlhNWRlN2VhMzViYWVlMmNiODhkOGYwODFhZjg5ODQ2NzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxMjJiNmE4MGU3N2JjNWU3ZTNjNDRkNjVmYWEyNTExN2UzZTllNThmYjNiYzY2YzZiOWUzMmUwYTkxNmZjNmQifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L880-L894",
+          "version": "repo-lines-v1:sha256:e469fb99449133c281c73f5b53b94319cf8ac90bf14fcff7e6aec7c3ae68a4b2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2ZTNiMTI3MGNhODAxMzhmYTdjMWJjNWE3ZTRlNTM5N2JiMGJmMjFmYjdlMGNmZWEwNDY4OWQ4ZWFkNzZlZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0YTAzNGM1MGM0MjQwZmEzNmFiMmRjMjY2ZWIwNTRjYzZkMWE0MmY2YTU4MzRiZGUyYzQzMGRiZmNkM2I3M2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5YjdhMGY1Y2YyNDkzMTcxNDk3ZjVhMTQ3MDgwZmY3MDZiMGVjYTk4OGI1YjIwMGVmNWJhMzQ4MzM1OTkyNzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM1NGM4NWZlZTVkZWU5NWUxMjc0YzUzZjZjNjEyYTI1YjAyNzdmMTRmM2NlNWRiMDI2MGUwZmEwOTEwNGUzMDIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_837ee192e74f41b0acfd043c4a533cd4",
+      "statement": "performApprovalAwareBatch sequences actions one at a time: a non-timeout approval failure (deny/unavailable/origin_changed) records a focused per-action error and continues to the next action, while approval_timeout records the timed-out action, hides the banner, marks the batch aborted, and emits skipped approval_timeout entries for all remaining unexecuted actions, returning a partial batch_result; execution failures continue to honor continueOnError and page navigation aborts remaining actions.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L244-L262",
+          "version": "repo-lines-v1:sha256:3bb51f7ec77b3b7c11d54fd4b7b2665e242b5f13b276b3edf6b62b37db2f358f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkYTI0ZjhhMjc2ZWNlYjlmMGU5ODJhMjk0YzZhMDljNGU2N2Y3ZTk1YjM4NTUzYzM2NzE0NDVhYzlhN2MxNmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2NjM2OWEzZjdhZWE3YWY0ZGZiNjlhMmU2ZmNhMmFiZDc4OWM4Nzg0MjFiZmI0MWM1OTAwOWI4ZjY1MzY2NjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkMjEyY2ZlN2Y0N2E1MTRkZDdkZDkyNmY0NDRhZjM4MTlkNzU3MDdmZDUwMTdhNjRlMzhlYmVmODlmODBiYTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY1NzM0MjVmZWE2OTY2M2U0MjJlOGE1ZmZjYzk0YjM3MzE4ZmM5YzAxYWM4ZDE0OTAzYzhkYzBlYWYwODRlZjkifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1191-L1268",
+          "version": "repo-lines-v1:sha256:608a377575b1b2f22a3b4840795708d9db7bfbfb0a981c8f2be1b7ea30dfbe33:eyJzZWxlY3RlZExpbmVDb3VudCI6NzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNjJmNjBkODU5MGE1NzljZjQ2ZjhkNjczNzhjNGM1NzJiOTYyY2VjY2RiOTBjN2E1ZjdiNDJiOTYwNzgyYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcxMjJiNmE4MGU3N2JjNWU3ZTNjNDRkNjVmYWEyNTExN2UzZTllNThmYjNiYzY2YzZiOWUzMmUwYTkxNmZjNmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI4MWI0MzRkZWRkODM2NGY4ZDBlNDdmM2QzMjg4ZTI2MjdjZTM0YTJkNmQxMzhjNTY3OGY0NmUyMGM5MjM4MmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a4bc0c5446d24caa98bcd8bcdf39cf24",
+      "statement": "The content script defines BrijioApprovalDecision ('approve' | 'approve_session' | 'deny') and ShowBrijioApprovalMessage/HideBrijioApprovalMessage; on show_brijio_approval it renders a fixed dialog banner labeled 'Brijio wants to <action> on <origin>' with Approve/Approve session/Deny buttons, returns true to keep the message channel open, and responds { ok: true, decision }; on hide_brijio_approval it removes the banner matching the actionUUID.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/content-script-entry.ts#L19-L33",
+          "version": "repo-lines-v1:sha256:1c674e02c470d131e0dc760ede550fb42f4e6a740b55bfdc0e1383efd4e971c3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3MjQwMjVhYjQyNzgyMDMyODNkYzY3MTA2Y2JmYWIyZmNhNGNiNGUwNjk4NWQ5OTYzMWU1NzQ5MmRiYTdiOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1ZjhlZmU4YjM1OGY5YzgwMDNlZWJiMTU1YmQ3ZDA1MTMzNWEzYWVhNGQxODE2NWY1NzI2NTNkOTIxYzYwNmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJkZDgxMjYyNTg5ZDQzZDE4YWZlZmNkMWI1ZmU0ZjYzZTExOTBkZjIzYzA0OWRmOTcwMTFjZGMxYTQzOTgzNDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwY2Q1NDkwZDJiZjBmMTdmNzNmZDk0ZTA2NTE5YjVmZTgxZWM3MTU5OGM4MGM1YjcxZGI2MWViMDM5MTNjNzgifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/chrome/src/content-script-entry.ts#L344-L356",
+          "version": "repo-lines-v1:sha256:28ed49bc8db82600c524b94549edc2a4d3250dd82a1b8bb817a7485a8465930d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5MmNiYzA1ZTY0ZjhmMzkzMTBmNzdkODc5NGI2NGY0MTRjMDEzYTE3ZjY5YzA4YzBmNTBlOGU2YzE5M2FiZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxZTlkMGMyMDlmYjZiNjdhYzRiZDhjYjcwNDIwZGRmOTZiYmRjY2I0YWZiOWVhYThhNTlhM2Y3YjMzY2QxNzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFhZGNlZmYxN2ZmMjFkZWI0YzViZWZkMjFmZmVkNGIxMGQyZTk5NGFmZTliZjMwMjQ2MmNjMmY2YWMyZmVmYzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3NjEyZWNiNGQ5MTIzNjYzYmNlNGY3ZWZlMmU1MTUzY2VjMDQzMWQxNzk3NTUwMmNkYjllOTEyZWE2NTE1YzMifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/chrome/src/content-script-entry.ts#L78-L130",
+          "version": "repo-lines-v1:sha256:c999278468d6dd275694f75de885e9c298c6b84cc139ef267c73531fe1f340b8:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyNjEwMmIwZTI0Yjg2ZDQ2Y2QwMTRmNDA0MWMwMzUyMzkwNzZjYzNjMTliMzIwNmE5ZGYzYTlmNDc2MDNjOTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzMTkwNjNiY2M0MzhmNTlhYjFkZWUwYmZmNmQxMjczMjc2ZGYyYzJhNjY2MzQxMzFmMzJhYTM3OWRiNTg0NTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyMjYxYzVlZmNmMzBkMGNlYjhhMjgxNWZiODczYTc4YTc4MGMzNmNlNmM0MGJhZDIyMWMyZDU1ZjYxM2QyNzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_41f86193d2fe41e3a0b5ba70a058a7d5",
+      "statement": "The Chrome ApprovalAdapter.requestApproval injects the content script into the active tab, sends show_brijio_approval with actionUUID/actionType/origin/timeoutMs, and parseApprovalDecision defaults to deny when the response is malformed or missing a recognized decision, so the extension fails closed rather than silently approving.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/background.ts#L150-L195",
+          "version": "repo-lines-v1:sha256:597c26d2898d2b5c1e6fc4662f30bd8e16ce893b8b26d773a52edeedf2e23b1c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkY2Q4ZTcxOWJhZjMyZmE3ZDY2NTIzNmQxNGZiNWFkOGJmNTg4Y2VhNjVjOTk0MDAyMjY3YzZhNWNkODY2NDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc4NmU1Nzg0YmQwNWI4NDFmZmFhNThjMGZjNWFiMGI0MGI1NjBiMjIxNWEzOThlYzEwZTJmNzQ4YmUwMWUyYmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlmNDk5ZTg1ZGVjN2I5OTIzY2Q1MjBjNDFlNTdjM2ExNTMwYzEwZTJjZTA5NzI5MzQ3ZTE0MmEwMWIyYjlkNWQifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/chrome/src/background.ts#L211-L225",
+          "version": "repo-lines-v1:sha256:5b4f13e7512c9c7405539066da92881a82b1bfa9886654af1e88991f61b6efdc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMDZjNGExMGVjOGY2Y2I4OWQyZjI5NmIzOGUyZTZjNThjYWUxN2E1YmFjZjM4ODc0ZDc4M2I3MjY1MTI4OTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmYjVjYjM4ZTgzYWNhNGY5NmQxM2I4ZDAzN2MyNDhjMjhkODJjYmY4MjkyZDg3ZGZiNmRlMjgxMGEwZjM4MWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUwZjc3MWEyNmZjMDc3YzYyYzY4YzQ0ZTI0MjJiOTMxODQwZDZmMjI2NmVlZjJmMDNlN2FjNTBjMTE2MjU3Y2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMxMDI3NWNkNTYwZjBiNGQwZDc1NGUzMDNhMzdiMGVkYjJhNTQwYmZhMjQ2NDdhOGQzNzM0ODgyZDJiOTgzMDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3c1dd9c4d16d4a4ab9f4289f61d7498c",
+      "statement": "The content script manages a separate 'Brijio is active on this tab' indicator via show_brijio_tab_indicator/hide_brijio_tab_indicator: show prepends a title prefix, installs a MutationObserver to re-apply it, injects a blue banner, and starts a 60-second inactivity timer, while a repeat show only resets the timer; hide clears the timer, disconnects the observer, restores the title, and removes the banner.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/content-script-entry.ts#L218-L260",
+          "version": "repo-lines-v1:sha256:f3794080bab144b198585ba96bcaed2af0ea36dbb956c282bf3c5c4206bb2d09:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4OGEwZWE0ZDE5YzZhYjQ2ZTE1NjE2NjliNWZmMmNmMjBiZDE3MmQwN2I2MzA4YmE4ZGE0MDIyOTZkMTVkN2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE1MzE1NjNkYjcyYzE2YTVmMTY3ZWQxZTc3Y2FmNzgyNmRhMjk2YjYyMzNhNjRmYjFmN2FjODgzNjU3NTNlY2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJhZDE3OGNjMzZiMmMyZDRiNmY5ZmY1OWY0Nzk0M2UzNDJhMzY3ZmU5YzVlMGY3Y2ExMzc1ZjA1NzM2MzZkZTIifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/chrome/src/content-script-entry.ts#L307-L328",
+          "version": "repo-lines-v1:sha256:861452313379ced62f14c798ef0a49d70a96991eebaebf49e8d1658f56a11987:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhNGM1NGY2YTRhNGY4NzNhOGJmNDExNTkxZDM5MDJiNTg2MzA1MTg0ZTBiNmNiNGVhNTJhZDBmYjRhZDBjMmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1YzVlMTA0MTQyOGQ0MDIxNjUzNGE1ZGUyNzI1YjllMDNkYzAwYjFmOTAwZWQ2ZGNjODRiMmFhYzZlZjAyZGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ4NjJmOTUxZGEyYTYxZTNlMDRiNzEwNDA2MjQzOWUwNjYxMDJkNTgwNTM3NDc2Njg0YzYxMTMwNGM1NGFhMjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY1YzcwNTY3MWFjZTAyODJmYWMyZDc1NzAwYTdhZjcyMjVjNzhkYjM4OThkYTdhNTA1ZTJiNjliODQ5OTAwYTgifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/chrome/src/content-script-entry.ts#L35-L39",
+          "version": "repo-lines-v1:sha256:47cd31bf20d90f21a38c6e181177ff652f58a8e8d20c3e59d9a9f34b3842651c:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDI0OGVmYzNhOTA2MGZjNzc2YTY4YjY1YzgyOGI3ZjUyN2VjOGMzZDFiYjBhZmIzOWU4ZmJlNDJmOTY4MGUyMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjdiNzQ2MDY5ZDk0OTcyZmMxYTgyNDg2MDQ2NzBmNjFiNDQ2YTA2ZWY4ZjI3YzNmNzY0MjQ1YmJjMTIxODhjMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_428a9c57c763479b9153cc5a5dea5974",
+      "statement": "Approval-specific action error codes are approval_denied (user denied), approval_timeout (no response before the computed timeout), approval_unavailable (extension could not render the approval UI), and approval_origin_changed (active tab origin changed before execution); errors include actionUUID when available and batch errors include aborted.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L283-L291",
+          "version": "repo-lines-v1:sha256:1966d853b55294e9e013708e8432eca8b273d3bd52cd27f2cfab10befb297231:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGFmYTVmZjdiM2FmMzg4ZjZhMzE1ZjJlOTM3MWIwNmVhODZkMzJjZDEzNTQ0NDEzYzBiN2FhODJkZGMyYWI0YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGU0MGUyOTYzZDUyYTRhZDkzMDY4M2VmM2U5M2I0MDk2MjQ5ZTMwY2IyYTA3ZTgyMzViNzA0OWM4MDQwMjZlYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTFkZjgxMGRjZDc1ZTUwYmUzNWE3MDZkNzA3Y2YyMWIwMmM1MzJjNzIxMDdmZGUwMjA5OGYzODJkYjVjNGU3YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzVlY2EyYjczMTRjYzYzYzYyYWM1NWUwMjA3NDcxNTIxMmVkOGM0MDZmOWM1ZjEwZmEyNWJhYzQ5NDBiNDk1ZiJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1370-L1411",
+          "version": "repo-lines-v1:sha256:d887463c916a19ae02889129fc64a9c1b273a1efd845c1bce49f964344a45b3c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4ODgxNTI5ZGUzY2IzMGMyMGMyNmM3NWM0NmEzODEzZjNkNmYwODlhY2Y1YTEyMTcyZDg5ZWVjOGM5N2FlNTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlY2FmODFlM2NiMTY2NjM0YmQ4Y2FiMjZlZDM3OGY4NDI4ZmMwNjc3NjNmMjRmNTYxMjM4NTJmOTU0MmM3YWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA0YjlhMGIxNmI5OTEwYmFhNWQwYTRkY2FmZjhhNjBjNDI5NjMzYmYyYWUzY2JhY2M4MjAyOTA3NTgwZDEwY2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM0YmVjMWZjNzlhNzI4ZjFmODU4N2E0NmRlYTg0ZmVkMzcxYzBlZTcwYmU5OTlkN2FlMjE5NDYwOTlhMjMyNjgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ad551ebe9fa24051bfe28f7dec74f82d",
+      "statement": "Approval policy is staged to evolve behind a small local evaluation point: a hardcoded local list now (submit_form, fetch_resource, download_file), with a future configurable local policy selecting which operations require approval, then an enterprise policy API returning the gated set, all without changing the action execution pipeline.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L60-L78",
+          "version": "repo-lines-v1:sha256:c4571c92b05d5ef7c410bef62f1c44fea4baf0d9c9f780cff7308843e65a0394:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmOTIyZmY5Y2JjMmViMjJhNzQ2NjQ3NjhiYmZiNTc1YzgxNTIwYzNiNThlZmZhYzhhY2I0MTY5YmRiZGNhZjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0OWQyYWM1ODkzY2Y0ZTQ3M2E1YzZiZGFkNjIyYzczZjFmNTIwY2YxMzRiYTc2NTk5OGM2NGNlYTk0OWY2ZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhNGI3MjdhMzRjODExNTI5YzFmNjFhMGJjNmNmMWE1ZDcwYzM2OGM4MGMzMDM1ZDc4NmY1NGFkNTJlMDlhZTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQwMTNlZDgwZTJkMGM5OGI3YjAyODAwNzVjZjQyZmFjYTQ5NTdhMWRiODk0ZmRmYTFmZmFlOTAwNTMwNTI5MWYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c6e4bddbb6fc4ab7b8bb37ed87a4f484",
+      "statement": "The MCP server is per-invocation and not the holder of approval state; the extension background and WebSocket relay represent the live session and own the pending-action queue, timeout timers, session grants, batch sequencing, and final result assembly in memory only.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L26-L36",
+          "version": "repo-lines-v1:sha256:56b57c9ccaf655f88e8f25f0ae9bac25d8db0254b313edf4827ef94d83909993:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZlYzdhMDVhY2YwMTYwOTkwNGQ2M2NiYWFlMzYxMDhjOTRiZGE1NzljNWJhZDk4N2FjMDY2OTdlOWYzN2YzM2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyZjZjNWI1ZmQzNGQ5NmZiMTQwMTRmYzk0OWMyMmI0YmFhYzdmMmFjNWZkMTQ0NDQ3YWQwOGY5YjQ0NzFkNTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhMTVlMzlmMzQ3NzlhMzZiZjRhYjZhNGE4YzAzY2ZkMTdmYTcxZWFjM2UxZDgyYmRhZGJiN2VmNGE2NWYzZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNkNTI4YzFiMzYyM2QzNjhhOTdmYzc4MjA2M2I3Mjk2NmZiYzA4NGI2OWM3MTQ5YzM4NTUyZmQyMjEyOWJjZTUifQ"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L264-L278",
+          "version": "repo-lines-v1:sha256:39c8639f1e2ae197a390d0513d3f55062eacbb8d6756d050d91b736e0ebec2f9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmMDZmOTljY2ZlYzc5MzY2ZDZkMjgzNDJhMDViMmUzY2JjMGYzOWM0ZWI3ODFiYWI2MDNjZjAxM2NlYmNjNTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMxZTY3MzViMGMwZGU0ODA3NWVlZjBiODFmOWQwNTIwOWRhYTNkZWFlNjJkNWVkNzYyY2M0YzJiZjIzMzVhNmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxZGJhODEyMjU2ZmRhM2JjNTlkNDRhMzBmZGY4MDU1Nzc3OGU1ZjIzZmRhYzAxNzk5ZDZlODFjODJhODhiZmYifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-26T14:40:59.176Z"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:2fd4d24c4df7a29bb89d6b0da86dd831ab411b8a534144c138592fcb22550b0d",
+  "claims": [
+    {
+      "id": "claim_eb6d6e19772144789df78a5957bed4ce",
+      "statement": "Every MCP tool that operates on a browser tab accepts an optional tabId input parameter; when tabId is provided the extension targets that specific tab, and when it is omitted the system falls back to the active foreground tab with no select_tab session state.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0060-explicit-tab-listing-and-selection.md#L68-L92",
+          "version": "repo-lines-v1:sha256:39b20863a54a361675fb5f0989a21db2ae85fdd221bd7d5386c0bd99b689c026:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwNTNiNGI0N2MxZDZmNjRmMjdjNmVkMjU3MmU0OTY1ZDhiYjg5NTQ0OWZiZjFkMGU4NzlmMGU3ZjAzMmM1ZjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFkNTRlYTkyYTdjZDBiYzNjNDczODczNTdlOTM2OGI4YTdhOTk3YjRjOTllMDUxZjgwNDY3ODgxMjZmOTgxZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk0OGQ0MjU4YjBhYjZkMzJkZDYwOTAyOTBjYTMwNmYxZWM1Zjk0YzE0ZTM4Nzc5NWRlZDdiY2NkN2UyMDZkZjUifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-reader.ts#L118-L145",
+          "version": "repo-lines-v1:sha256:0dfe78d1704ccfb3c1485190594fde8cab0af62529faa1771ad96e5c0a97f836:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2NGIzYzdjMzZhZDIwNmE3NjQyZDhkOTc0YjBkZjk4MWNmMTMxZDJmMjdiNjY2MzViNjhiMWNhYzNkODAzNGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwNzc5NzAwMTZkYmQ5OWU1ZTRjNmUwYTRiNGU0NGY1NjkxYjM4NzNjZjhkZTgwN2U4OWVlOTRhMTFjZWRiMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMTI5MGVmZTg3OTg4YzBjNGE1MmE0YzNmMjRmNjdkYTNlOGExZWIzNzdjMmYxOTM5YzQ3YWNmNGY2MjdkMDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3OTRhOTMzYWUzZGJkODMwMWQ0Zjg0YmQwMDdlNmY2ZDYwMWNhNGI2ZWZiZGY4OWFiMzFjZjk2NGI3YTg4MDQifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-reading-tool.ts#L27-L36",
+          "version": "repo-lines-v1:sha256:ab432628be56769810b481fff7e57d7b9c92e1b0d96f2fb1b7ce0aeb82930998:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiMTc4ODMzYTI0ZGFmNmJkYmZlNzI0MjNkNTc4ZGIwMmY1MDQxMDczNDFiYWFmNGJlOTY4MmU5MTk3MTI0YWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1NjE4ZGI1YmNlNjUxNzc0NGU4OTkxNmFjNWFiMTczMGU1ZTBkOThkNTIxYmI1ODhjNWQ5NzE3OWExOTZjNTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAzYmRlZDY1ODEyODBkZTA1NGUwYWEyMWFmNTQwNDI4YTQ1YWVhZjdhMTY3NDEyODcwNDA4NTMyYmEyYzY1ZGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4YmZlNDhhY2U2YmU0Y2RmMzlhNzljYjk4ZjNjNjgxMDIyNGU1NjBiZDg0MzA2MGIyMDNkOGZjMThhNTdlMzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e11b6a23df674c30a920f61894dd619b",
+      "statement": "tabId threads end-to-end: MCP tool input -> page-actions/page-context -> websocket-client envelope.target.tabId -> WS server forwards unchanged -> background-controller extractTabId reads message.target.tabId and parses it to a number -> page-reader readActiveTabPage/performActiveTabAction/performActiveTabBatch use the provided tabId directly or fall back to tabs.query({ active: true, currentWindow: true }).",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1793-L1800",
+          "version": "repo-lines-v1:sha256:e821db89f1235f8f15ac222a7f411904657bcdb7dd9b98aa8b4b04a3a4749b3b:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjkwNTcxNjYyZTUwNDNhZmFlNDA5YTY2ZDkyOTZkZDNlODA2YTY0NWU3MTZlMzExYTNkMGM4Y2YwZmFhYTI0NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWM1MjAxZTVmZDc2Y2Q2NDQxYjlhN2MwODFkNzMwOTNkY2FhNDhlY2Y1ZjVhYTM4YzljOGQzZjNhMGUwMzQ5OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L564-L564",
+          "version": "repo-lines-v1:sha256:d7885b7ea4de42d37b1bcab6c36ed25e4c263b9cc9035bb252d38566a932f0c9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDc4ODViN2VhNGRlNDJkMzdiMWJjYWI2YzM2ZWQyNWU0YzI2M2I5Y2M5MDM1YmIyNTJkMzg1NjZhOTMyZjBjOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDc4ODViN2VhNGRlNDJkMzdiMWJjYWI2YzM2ZWQyNWU0YzI2M2I5Y2M5MDM1YmIyNTJkMzg1NjZhOTMyZjBjOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmQ5N2ZmYTA3YjcwOTFjOTE4N2RlYjQxMDJjYmEyY2Q5MjNlYjUwYjY4MDQ5NDc3MTE3ZDk3MWM4YmNhMTlkZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjM1ODVlOTNjZWVkZTE4YzkyZjY5MGZiNTllMGZjNjgxNGQ1MDM5ODEyYjQzODAyZWQwMjgwYWRkM2RiMzI4MiJ9"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-reader.ts#L118-L145",
+          "version": "repo-lines-v1:sha256:0dfe78d1704ccfb3c1485190594fde8cab0af62529faa1771ad96e5c0a97f836:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2NGIzYzdjMzZhZDIwNmE3NjQyZDhkOTc0YjBkZjk4MWNmMTMxZDJmMjdiNjY2MzViNjhiMWNhYzNkODAzNGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwNzc5NzAwMTZkYmQ5OWU1ZTRjNmUwYTRiNGU0NGY1NjkxYjM4NzNjZjhkZTgwN2U4OWVlOTRhMTFjZWRiMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMTI5MGVmZTg3OTg4YzBjNGE1MmE0YzNmMjRmNjdkYTNlOGExZWIzNzdjMmYxOTM5YzQ3YWNmNGY2MjdkMDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3OTRhOTMzYWUzZGJkODMwMWQ0Zjg0YmQwMDdlNmY2ZDYwMWNhNGI2ZWZiZGY4OWFiMzFjZjk2NGI3YTg4MDQifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-actions.ts#L100-L120",
+          "version": "repo-lines-v1:sha256:f5727f3f1317e0e738107e34d7fc732e6983162c820c1ebb62333772a508c2fe:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjNWY5MjJmOGE3Y2Y1Y2NmZDc0YTlhMmQwYzU5MWI0YjE3NzQ0ZTRkYjcxZmU2ZTFhNGM0ODYyOWI2MDhmM2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwZTEzOTFmYTUxOWFmMWMyOWVmNzZkY2FlNWY3N2JmOWQwNWZjY2Q2YzIyNTlkMGY1YmY2MmNhZjU0ZTg1YzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkYWVmZTQ4N2I1Nzg4NzdmZmE2MTZlNTE3ODM5M2NmMzU3N2Q1MTQ3NjExMDFkYmQ1ZDM2OTYwN2E5M2QxYzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBhOWVmYzQzZjdjMDNhNmNhMmVjZmE3MDBlYzJmMDdkYzE1M2MxOTI1ZjI3Y2FkYjQzOWYxMWM1MGM3ZDZjNDEifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L196-L220",
+          "version": "repo-lines-v1:sha256:88cad378de49952012999dc951ebc48b740f336b84d1208a740e43f0a26b79f9:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmMDA4N2Q1NjQ5Y2Y1OWRhMWZmNjViNWY2MTc1M2MwZTk5MTRjYzUwM2JlMmI2NDJiNWEzYmVkYTg0Y2Q3YzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVkOWQ0ZTU1N2IyODc5MTU4NWI3OWI2ODRkMmZhMTUzNjM2MjczMjMwY2ExZTI3M2NhZWQzNWJmZjVmZWNhNGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2OWZmMDM0ZGEyOTIxYjlmNzVhN2YwOGUzZTg0M2M3NWE5MjdmM2NlYmM5ODgyZjUwOGQ2NDRiYTQ2MDlkNDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d3628c9785dd447da5abe383c404884c",
+      "statement": "list_tabs returns TabInfo entries (tabId, windowId, title, url, active, supported) for the connected browser instance; only regular HTTP/HTTPS tabs are listed via isRegularPageUrl filtering, incognito tabs are excluded, and the list is fetched on demand with no continuous streaming; it accepts an optional browserInstanceId for multi-browser targeting.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0060-explicit-tab-listing-and-selection.md#L36-L62",
+          "version": "repo-lines-v1:sha256:26314e5085eedad626ab95804b2a7790987c6f4eb23ba2c53226716b6757a98a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1Y2U4YTU1MjVmYTkxZTE5MDU2ZTM0ZDZmMjM4NWY0NjI0OTFiYTA1ZjEwNjU3YzQyMDVkNTk3ZWVkMDYyMmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxYjhlYjgxODI0ZTE4ZjM1YzE1ZWQzODQ4ZDE2ZWVhYzJjYTliZGI5ODc4YWFjZTgwODM5NmRhZWIwNWM2MjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUyZmVmYWM4MTk3NTNhYzViMjM5YWI0MWFiOTQ3NjMyZGE0Yjc3OWU2MzMxYjg3Y2FhYTNiZDgxZWFlOGViN2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY1YjdlYTMwNzk0OTk1NWZlMTQyYTY0MmE1YjY2ZTM0OTc2YmY2NmUzMDI5NTcyNDg3N2JmMGRkNWI2YThhNjAifQ"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0060-explicit-tab-listing-and-selection.md#L94-L120",
+          "version": "repo-lines-v1:sha256:644c830238a7122b394f2c6b3ce833e907a700f618757e5952c96d86f361fab5:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJjOWJkN2YzMjc4OTliMTcxNTRlNjNkNjhjYTEwNzEyMzA5Y2M2ODVjOWUzMDNmMWM2ZDgxZDFkYTc1ODExMWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRhOWYwYzA0NTFjOGM5MGZlYTM1Y2JlZmYyNDlmNjVjMmUwNDU3NzM5NDU1MTI5N2M4ZjMzODhiYmFiOWMxMzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYwNTA2ODE2ZTBjYWIyMjE3MGJhZmNkOTI3YTNiYjg2MjM3ZDE3YmJmOWNhNmU1MTNlNzJhZjZjNmJjYzQ4NWUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/list-tabs-tool.ts#L1-L15",
+          "version": "repo-lines-v1:sha256:ba7babfd0da29913d4c33908ae0dad20c3468f69673e93c990683dad65007fa8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE3YTBlYjcxMjhkZGRkMTI2ZTIwNGRhNGNmNmI5MDE2NjEwMjdlZDllMDE1MDRiYWEwMTI1ZmI2NDVkZjc4NGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L402-L422",
+          "version": "repo-lines-v1:sha256:1978e037e79a2b6603ddc6ca5eddfe0a1be5dbe64bb2c66aa59aaee608cbe678:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhNGQwZjkzMjRkYTBkNTE2YjRjMzkyMjE3MTcwOGI5Mzc5ZGZiY2JmZGQzYjdiNjNkYjZiODE1YzI3MDRjZjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRjZjk1ZjJhMmZmNDU0NDJlMTM1ZDA0ZjY2ZmIyNTRiYTcwMTBlZTMyYmU4YjNhY2EwMDI3M2UxNzdkMDlmMjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3YzM4NWFiZGFiMjc0OTcyYjU0YmZhYzQzZWIwZTgyNmU0NTc5MjNjNWFjNzFkMWJlMTlmY2U0ODFiMGE0MjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1c9df73507fd4e45bec233e413a0024d",
+      "statement": "open_tab opens a new browser tab at an HTTP/HTTPS URL via tabs.create, validates the URL scheme (other schemes return unsupported_scheme), returns the new tabId/url/title, returns immediately without waiting for page load, and the agent should pass the returned tabId to subsequent calls since the new tab may not be the active foreground tab.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0063-open-tab-action.md#L1-L50",
+          "version": "repo-lines-v1:sha256:789e7d9208322a3ebe8520b0f281c7c63394543aa84a38c0799ad46c47a9bfde:eyJzZWxlY3RlZExpbmVDb3VudCI6NTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwYmZlY2UwYTVlYzE3NmIwMjNlYTQxNDc5ODc0NDNkMTI4MzM1M2Q5NjY0ZGZhMTVlZjZjZjFjOWI4NzUwZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkM2RiYzRlN2U3Y2JlNWRkYzg5MWIwODA3MTJmNjM1MWM5NGI3MjhlYzhiZDg1NTZmNDYxMmIwNzBkMjdiNDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQxZjNjYzhiYjk4OTQxNjViNjRhZWJjN2VhZmNiODdmZTM0ZmE2NzgxNTgwYjYxMzljNGQ4MTc0MTcxYTg4NTYifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/skills/navigation/SKILL.md#L175-L205",
+          "version": "repo-lines-v1:sha256:53b13e761759c450411cd1208a18eb8bb86b861351dc62bd57cef8b63de30d7b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxYmUwMTJjMmE2YjFkYjhiY2NmN2FjM2M3ZDRlNTY2ODJhNjQ4NTgzMTY4M2I5Nzk4Y2YyMGIzNGYxMWJkMmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBjZDZlMTIxNzQzNDdkYTAxMDVjZWU4NWFjZTllMDAzMzhjN2I4MmM3ZjJmZmU0MzJiMTAyZmNhYTgyOGUwMTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIyYTk3MTNjYzU2NTJhOWIwYjhhN2Q0YjIyOTE4MGI0NGU5NTI1YjkwNjYyZGM2NTU0NmNjMGIzNWZiN2Q3ZTkifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/open-tab-tool.ts#L28-L52",
+          "version": "repo-lines-v1:sha256:591c166cb127f586465a5126b7b14ab70dc3a4c44c50c5d43e3982f4ff265d20:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3YjFlNTBkMjE2Njc3NjRmMDZmM2I3YWY4ZGM2NmU4Y2ZjNDIxYTFlN2Y4Mjg3NzBkZmIxMjlhZDViNmZlOWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRkYzUyMDM3MDFlNDQ2N2IyN2JkYzk3ZWQ2Nzc3Y2QzZmQxOWJkZWY2OTIzNTk2NzgyNjRhNDc0NGViZmNlZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImViZjg4ZjcyODM4NmNlZGQzNjlhMzM3ZGNlMjBlNzZlNTA5MmY0NDllOWM1MzRhM2JlYTRkYzBiZTcxMmIzZDcifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-actions.ts#L301-L320",
+          "version": "repo-lines-v1:sha256:337abd9ed82978c5db53d30d57b3cee7e83c3611dcca52e39b4c7c554e55990e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4ODFjNGQ4NjJhMDU4OTZjZTgyMWJjYzNiODJmNDIyZTdhNWU0MGI0YWQ5OTdjZjc0NDAwYzEyOGQ0MTM0NmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2YTVkM2NlYzg1NGUxOTZkOWVhODBhMzA1YjhmNjc0MmMxN2M5Y2ZmYTIyZmM1ZTY0NjFjMDc4YmE1MzFmNTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRjZjk1ZjJhMmZmNDU0NDJlMTM1ZDA0ZjY2ZmIyNTRiYTcwMTBlZTMyYmU4YjNhY2EwMDI3M2UxNzdkMDlmMjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhhNDMxMWEyOTdmZjE5ODUyOTA5NTM5ZGJiOWJiNDJjZGViOTEyZThiNGI3YjEyM2I4NTFkOTZhMmUxNzdhZWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_232072f34fd24d699292e48e26698a97",
+      "statement": "Chrome and Safari extensions implement the same tabId targeting, list_tabs, and open_tab behavior using the same shared BrijioBackgroundController and TabsApi; the browser.tabs.query/get/create APIs are standard WebExtensions available on both; Safari may return an empty tab list in private mode, but the agent can still target the active tab by omitting tabId.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0060-explicit-tab-listing-and-selection.md#L256-L278",
+          "version": "repo-lines-v1:sha256:2ac9d0d0a577ed7fe26b34fba315e8dd0aca2e7d726563c61ba546c95bd4fa14:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxMzljMGJkZGFiZjg2ZDg0MDBhNTY5OGFiMTQ5NzNiOTJlNTRmNDQ1NjFmMGI5MjNkZWI3NjQ1MjQ2NjdhOGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImViMjUwNTVmMDcyMjUwOTE3MzI2MTY1ZTQwMjFmMzU4Mzg0NmMyZDEzNjU1ODNkNmY4ZTQ0ZWQ4NzJkZjUzYzAifQ"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0063-open-tab-action.md#L203-L220",
+          "version": "repo-lines-v1:sha256:6b63d07ff19ce7ea2b44efbafa7b8657d70901931e723cc8edccfba57eebdae5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiOGZkZjc5NmEzYmRlMTg4NjliYzJkMjAwODUzZjkwOWY4NTY0NThhYTU3NjMzNzI5ZmMyZjgyNmVkNjAzYjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiMGI4NjRhYjU4YmRlNjUzZjA3NDhmYmNhMTNjZjBiMjgxNDljZWFiMmRhNTBkYTdkNDhkNTJmZWVjNzc3YmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE5YjQ1NzI0NjE4NWRlMTZhMDM4MGFjMjZlMzQ2NDgwMWJlOTFiOGRkNjcwODg5NGVhNjcxMWZjYjZjMTc1MjAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ba45a2fc6c924537a95ca4fb875edb55",
+      "statement": "Element IDs are short-lived and expire when the page changes; after any click that triggers navigation, after navigate_to_url, after open_tab, or after DOM mutation that invalidates the page snapshot, the agent must call read_current_page on the same tabId to obtain fresh element IDs before interacting with elements.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/skills/navigation/SKILL.md#L218-L235",
+          "version": "repo-lines-v1:sha256:52b6e5db83a99a1041bb697a8aa43c8a0bb2dbcda5beea492564e5d9a615fd70:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyZjAyMWQ1MGU1M2ZhZDY2MjUwNWFkMDBiMTY4NmQyMzkwOTcyMWZjZTQ0Njc5ZWNmNDBlODUwNmNmNjEzZjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyMTI3MjM1YmViZmM1ZmEyODE4Njg0N2ExY2QyYjM0YTk0OGQyZjRhMGEwY2FmNDM4Y2QxOTFhMTM4YWZmMWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQxMmE3MDQzNGZiMDFhYTQ2MGI5YWMwM2U5ZmE3NmM2MzYxN2IzOTJlMzJmMmUyMjA0NDBkMWJiMmQyNmI0NWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/skills/navigation/SKILL.md#L48-L62",
+          "version": "repo-lines-v1:sha256:cd9532597b6aaeed72c1cd087e8abb20ca09bc1423bc4bd961bcec1e6d59e366:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2ZmZlYWE5OGQ1NmYyODIyODY0YzQ5ZTEyMmIwM2UzNWM2MWM1OTdlNDU2YjVmZTk0Y2NkYzI4ODRjNWYyZDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzMmYwMGVjNzRiOWYyNjNjMjU5MmExNmMxZjJlM2Y0ZDQzODRjMWU2NTdmZGE1NzQ0NWYwNDNkODZjNTZmMTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlNjIyNzMxYjM4NmJkNTZhZDFkN2Q4YWY2MGM2ODUyYjU1NjIzYzY0M2NmNmI1NzY2YWMxYTJmMzZmY2QxYWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlhZWU5YmU0MDk2ZTI4ZmEyNGZkODBhMWYwOWUxOTRlZDIxY2YxMTIyNjdhYTY2NjE1ZmFmMzU3OTE3NWZkNDEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-26T14:40:59.176Z"
+  }
+}
