@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1c3c6caf01702164277dfeb1fb801ec55c2be70c6ecd1986f5aadd448e00ce4a",
+  "claims": [
+    {
+      "id": "claim_4968d0cb739c4d629293f2d26674fdb3",
+      "statement": "The trust model assumes the user explicitly starts and controls the browser connection, authentication tokens are held only by authorized parties, the browser session belongs to the user, and the relay transports messages without needing to inspect content; routing and presence are keyed by a token-derived scopeKey so sessions authenticated under different tokens cannot reach each other.",
+      "evidence": [
+        {
+          "resource": "repo://docs/security/THREAT_MODEL.md#L52-L57",
+          "version": "repo-lines-v1:sha256:f31cc4efe2392dfa55e57dccb637c80dfe1429055e32ca76992947de13d1188f:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWMwMThkMGI2Y2I0ODU5NTlmZThmYzhhZDliODdlMjU2OGMwZTkxNzhlNzhlM2FiMmNhZDllZmM1ZGJmNmFhNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTMzMDMwOTYxZWMxY2RmYjgyN2ZlZjkwMDYwOTkzYzc2MGQxOTVkODViZDNhYzI1NTc3NGU4MDE2NTE1NTgxYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWQxYmM2OTc4NjkxMmIzZGUyMTk2MDJkMDU1MmQ3NDZlMGFiMWQ1ZTk2YTBiOWI3MTBmNDJmMmVmYWZmZDdmYyJ9"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L19-L27",
+          "version": "repo-lines-v1:sha256:2ec8b605af19d110f02b494b36ff3f5f1ac6f399c82bdbc4f854eb124be86734:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmMyY2MyMGJiZWIzMzExYjk0YjlkOGUwZDVjYTNlYjVlOGZlYzU5MDFhYzM3ZGNhOTQxYWRmZDRhZDY4YmRjNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWUxN2FhY2ZjYWIyYjY2NzQyMDI0OTU4MTI1ZGNjNmZmOTJjMTI1NmE4MmRiMjk5NWZhMjQxMDVmNjI5N2Y2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWNjMjg2ZThlMTc2Yjk2NWMxZWUyMmM4N2I1NTkwN2ExNjZjNjg1MmMyNGZhZjk3NDdjMTcyYjgyYjNiMWNiNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWI5MWIwNzRjOGM2NTU4NzA5YzRlY2FlN2RmY2RlYTIwOWJiNmJjN2U4NzUxOTAwNDI4ZmVlM2VjYTM1Y2UwYyJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L724-L724",
+          "version": "repo-lines-v1:sha256:ac501064178413fff4472b5b16387c5f12445858c8d22f257ecdee2a70c911ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWM1MDEwNjQxNzg0MTNmZmY0NDcyYjViMTYzODdjNWYxMjQ0NTg1OGM4ZDIyZjI1N2VjZGVlMmE3MGM5MTFlZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWM1MDEwNjQxNzg0MTNmZmY0NDcyYjViMTYzODdjNWYxMjQ0NTg1OGM4ZDIyZjI1N2VjZGVlMmE3MGM5MTFlZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWQ0OTdmODkxMTM2OWE5OTVjOGEyNDQyYjg0MmViYzg3MmQyNTIzYzg1MWJjYzQyZjI2ZjkwNDdhMDc3MDNiZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTU3M2Y3N2VhYmY2OTFjYTIyZmI5MzljYzA0MmU2MDFiMGIzNzQzZTk0OGQzODgyNGJkYTlmNjQwODZkYmQ0MyJ9"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L194-L227",
+          "version": "repo-lines-v1:sha256:025091c8c8097bf2740604b32c95c637f6d4e17972a3008cdd1ee594c13f7e04:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhNzUyNDMxNjdmMGY5YTE1MWE5YjEyZThlNjM0NGMyNGY4NDY0YWM0YjBlMGM4ZGNhN2JjYjY2NjkwNmUzMTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU0NDRjYTU5ZGFmMDQ2MjQ1Y2NjMWRhMjg0NTc4YThmNjRhNWZlY2E1YzM3ZWQ3ODBmZmJhMGFiZDdiODJjNTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0MGEzYTY2YzE2M2IzOWY1YmI0MjUxM2U5Yjk1YjUxODE4MTc4ODliZTU5MTk0MTdkZGNkZWNlMjdiN2E3ZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRlNGI4M2ExOWY3NjMyOTc5MzE4ODFkZDY1NWRlZjgwODQ4NWEwZDE1NGZkNzdlZGMwMDUzODE1MWExY2EyYTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_84a9807901c94fa498dd8b2066da5001",
+      "statement": "The extension authenticates to the relay with a pairing token (BRIJIO_PAIRING_TOKEN; BRIJIO_TOKEN is a backward-compatible alias); the accepted token set is the configured token plus any additionalPairingTokens; unauthenticated messages return auth_required and unrecognized tokens return auth_failed.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L320-L338",
+          "version": "repo-lines-v1:sha256:943627e5493200f7fd0482841be643cf935f8287dc365756ae52dbbfb422f8e0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNjJmNjBkODU5MGE1NzljZjQ2ZjhkNjczNzhjNGM1NzJiOTYyY2VjY2RiOTBjN2E1ZjdiNDJiOTYwNzgyYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc4OWNmYjgxMmExZDU3MjNmMGIyYjdmMGY2YzMzYjQzNDBjODBkOTJlMjA0YmMwN2EyYmYxZTdmZjhiN2FhYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBlMGY3MjkzZDE1NmE2ZDEyNTI4ZGIxMjkzMzc5ZTUyYTVmODM2NzA0NDI5N2IyMjgyYjk3ZmYyYzg2MDQzOGQifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L148-L189",
+          "version": "repo-lines-v1:sha256:972126b880b17e9e98c5ddcc5f185e7940ed6173551ee469c63681ad1013316c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwYzFmMTg4ZjE0MmVkN2E4MjQ2ODBiMjA3MTcyYzU1MTliYzYxNGE0OGZkYTdjZjE2N2VkYjhkZGY3OTk1NmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBhYjA5MWExMmI4ZWEwMGYyMjliZDEwMDM3NzEyOGQ5Nzc5OTg2ZTQzZjQzY2YzOTAzMzlhNWYxYzFjYTMxYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJkMTkwZjg1MzBjZjNlNzEwYzA5Y2UyMDg5MDA0NDIwMzQzMjhjMGM4Mzc3ZjE3ZjdhMTYzNzI3ODRmZDgzMzkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5dcac6986ca5435f8c838f8b22c68de8",
+      "statement": "The MCP HTTP server authenticates agent clients with a separate MCP_HTTP_AUTH_TOKEN bearer token, distinct from the extension pairing token; like the pairing token it is auto-generated if unset and regenerated on restart unless persisted.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L380-L390",
+          "version": "repo-lines-v1:sha256:be65608fe53da1bcbffa5d340f7ab229970b92a86b9c27d31be64929781030eb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4NDhjNjA5ZGI5OGRiMjZhY2E1YjQ0OGUzYzUyMjUwMDk0NjI0YmU4NzBlOGNiY2NjNjRiZGYxZjYwZWJhNDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQzZTkxNDk2MjdkMmU4MDgwYzFlNDQ3MGI1OGYyMjlkYmRkMjFkNjRkNGFhYmEwYWVkMzk4Y2Q4ZTJiNzk5ZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ4NzI1MDgwNWJkZDZjYmQ4NTljNWQxY2VmNmE5ZTM2MzkwN2M4ZjhkZTc0NTBhM2M4YjkwMWJkN2NhZDVkNGQifQ"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L19-L22",
+          "version": "repo-lines-v1:sha256:ccd420ab635b6aa924e4e67f8e2925c8276de99c2f0bc5b4648ac4b9b2f48a73:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmMyY2MyMGJiZWIzMzExYjk0YjlkOGUwZDVjYTNlYjVlOGZlYzU5MDFhYzM3ZGNhOTQxYWRmZDRhZDY4YmRjNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWNjMjg2ZThlMTc2Yjk2NWMxZWUyMmM4N2I1NTkwN2ExNjZjNjg1MmMyNGZhZjk3NDdjMTcyYjgyYjNiMWNiNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzkyNmM5NzNhNmNlZDY0N2QwNGVhNzEyMTc3NjUzYWMzODBjOWJmMDM1NmQ3OTdmMGFhMDNkZGQ1MDQ2NzNkNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_30cc3f88a6ca404c9403e80f00d4f35b",
+      "statement": "The threat model calls out four actor classes (malicious agent, compromised relay, network attacker, malicious website) with architectural mitigations: explicit request/response protocol, no continuous streaming, user-controlled connection, progressive disclosure, least-privilege extension permissions, structured protocol preventing code execution, TLS, authentication tokens, and planned end-to-end encryption.",
+      "evidence": [
+        {
+          "resource": "repo://docs/security/THREAT_MODEL.md#L14-L48",
+          "version": "repo-lines-v1:sha256:8edd2ae800e4bd2b4ce3bf89853ea9d27bdba47320e60f2cfa75e8475a52ccea:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3ZDUxODY0MjMzNTBjMTE5ODM2NjNhM2Y4NzFmMmJhYTE1NzUzMDU5YjQzMWViYTI2NDQyYWJiZjViNTc2ODQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmNWI5NWVmZjhkZmQ4YTYzY2EzNjQyOTExYWNiZjhiN2M5ODAxYjliMTg5MzM0MmU3ODM1OTQ2OTY0NTczMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkzMzAzMDk2MWVjMWNkZmI4MjdmZWY5MDA2MDk5M2M3NjBkMTk1ZDg1YmQzYWMyNTU3NzRlODAxNjUxNTU4MWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_df653600c7f449d29b88ad53b7b70d71",
+      "statement": "Client-side action approval (ADR 0048) is a security control: submit_form, fetch_resource, and download_file require browser-side user approval (approve / approve_session / deny) before executing; each gated action carries a unique actionUUID and approvalRequest:true; grants are in-memory only and cleared on bridge disconnect; approvals time out before the MCP HTTP timeout; approval checks must not be bypassed.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L44-L49",
+          "version": "repo-lines-v1:sha256:6523d304e9025787d3fb4d74abdf8571c0293aebce27cca474d436a1a48c82d7:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzhmNzYxYTM1YjkwYjliYjQ0NWZhYjM0MGE4MDY3N2VmNzhiYmY0YTQwMDk5OTBkMDRhMTAwZTc0MzJmYTBjMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjE5MDk2YzI2ZmI3N2NkMjY1MWMzNjZiNDVkYzc0ZTY3NzM0N2EzMzlmMTc0NDc2YWJlYTk2MzA4MDU4ZGU0MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzhhNWU2MGM4M2QzMWU5ZmE2OTRlYzdlNDQ4NWJhZWE1MjFlMGQzNDhkZTZiZWYxNzBiOGI3YTQwMzIwY2JmMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmRiMTJlYmRlMTQ4Mzc2NTc0MjJkMjQ2MzFiMzc0NmIxNTUwNmU1NGQ4OGMxNDM3ZjMyODJmNzhmMjk2MjY2ZCJ9"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L149-L183",
+          "version": "repo-lines-v1:sha256:a0ff64a4230f61ff49969b766eb0e6b37e417062ac719f5b9bb65469aa7ff54f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI0Mjk4MzA2NDkzZWVmYmMzYmE3ZTYyNzA1NTM4MTdmYjRhZjM2ZDg3ZGQxYjIxY2U4MTQ1MTM0NjdiYWNmMDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2Njg1NTkwOTIzMGFlMWEwNTM4ZGY4MWZmMzc3NGUwYTI1NjY5Yzk4OTk1ZTVjZGI2NzcyNzM2YmU2NmRmODkifQ"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L17-L44",
+          "version": "repo-lines-v1:sha256:1deebf0cfc43b15a6244eafae220717d51011e72880a428978b59a461add7fb8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmZmEyODM5ZmM1OGE3NTY3MTg2YmM1MzJjZjZlZTliNjI2ZGEzZmJkN2U5ZjgyY2Y4YWVjNzJhMTBhNzNmYzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3ZTg5OWU2OWU0MzUwZmY3ZGFlMDM3NTIyZDQ0ZGRmY2FjMGJmM2ZjZDIxM2M2NmYwZjBiZjZiNjdiNmRjNzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZmZTAyNmUzNTI4NWQyZWFiYzRjMTRlOTYwYmQwOGU4MmFkZmYxOTYyYmNlNTA3NjA3MmQ3ZDc0MmI3MzkyYTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ5Zjg5YjU3MjE3MTA1OTIzMmU3ZDE0YzVmZTZjOTUxNjVlZjcwYjQ1ZjY2OTU2Zjc0YmFiMzlhYmJjMGE3YWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6d9b30850d3e4c2e947fb30c41764f35",
+      "statement": "fetch_resource is an explicit exfiltration risk: it fetches a URL using the browser session cookies/credentials and streams the authenticated response back to the agent; the MCP server marks it high-risk, the protocol marks requests with approvalRequest:true, and streaming responses complete with fetch_resource_complete/fetch_resource_error (or cors_blocked when the browser cannot fetch).",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L775-L782",
+          "version": "repo-lines-v1:sha256:d2e1b3cd444fda6aabc612f72e487cc82b6969703258cb8d1cc3c168637ed64d:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDU0YTk2NjIzNGE0N2I4ZmYzMDUyYjgwOGRiZGRmOTFkZTYyZjBjODUzZGRkOTU4OWQyMzBkMDAwZjRjMmY1YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzQwZWRiZDRkNzdlNjU3NWQ0NmJhNDNkYzUyNTI1YjBhMTFkNjQ0NjUwYTUxNjk3Yjc1YWMxMzZjNDU0Zjg5YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjdmZmViMDdkNzU0YWFmOTMzOTUxYzdhMDU4NDcwYmIzMThiMWM0NTlkZTM2NTU2Njc2ZjNkZTkyNmM0NGZhNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2FiMDQ2YmE1ZTdiMjUzOTdiZjEwMmJlYmUwMzY4ODE1ZTNmM2JkM2IzODJhYWFlNGMxM2ViYTdiYTNjMGNjNiJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/src/protocol.ts#L1432-L1490",
+          "version": "repo-lines-v1:sha256:40b9e6178c56de0610774e4fb2bc764eee89346dd7c1e2519bf0ea2f3fbefee1:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkY2FjY2ZhZDk0ZTM2NjUyNDcwZjhhNTJmZTA5YjkzMjc1N2I0ZDBlOGE4YWVhZmUwMGMyMmZlNWI0MzJkYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4NzE2OGUzM2FlZjEyZjFmMzI5YmNkMTFhMDRkZmIzZjk4N2Q1Y2I4ZjQzNGU1ZDExNjYzNjYwZjYyYjQ5YTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFjNTQyOTUwZmExMzU2MDc2ODgxYjc1Mzk2NmMxOTgxY2E1YThlODBkMmQyN2U1ZjI4NTAxYmIyNzQ0ZWMwZDEifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/protocol.ts#L832-L852",
+          "version": "repo-lines-v1:sha256:dac58779ad7eb1e3164e73e5ae998fdd921e528de1f50e1e8e55ab676b76ead8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmOTcwMGZkZjBjNDdmZjY2YzI2Zjk5YzQzYWI3ZDRjZTBiODA5ZTE0ZGJiMzhiYjUwZjgxYTBkMGVlMWRkZjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAxNGNkMjI5NDFlOWE5ZDhlNjZiMjljZjliMTNlMTg5ZDU4Mzk3M2Y5ZWQyY2Q5NTY2YmE3YTA5Y2UwYTA3MTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_397b56d4e3514c4490e6955c7582b53f",
+      "statement": "download_file initiates a browser download and is approval-gated; its privacy boundary is metadata-only: the call may carry a suggested filename and conflictAction but only the basename is reported back to the agent, never a local filesystem path.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0048-client-side-action-approval.md#L74-L81",
+          "version": "repo-lines-v1:sha256:113c3e73b92da9433a6acdd6ba21574b387d7b47835c76ff4abbfe508530a85f:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYThhMmRkMzM2MjE0YzI4ODYwODQ1NWM4MGZiYmJmOGFhMDJlM2QxOGZiZTYwMDAzOWQ5YzVkZjI1MTU4Y2MyZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDk3Y2EwODI0MTcyYjVjMzQzNTRiYWI5MDE1NjliNjYyMWU0NDQ3OTQyZTA4MjZmYjE5NmEyYTM3ZTIyN2UyMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTliY2RjNTk3MzU0ODVkNzY1Mzk4N2M5ZGRkYTM3YjI3Mzg5OWFkOWNkMjNlYjQxZWJjMmQwYTIxYWEwN2QwOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2ZlOGI3MGZmOGU3YzU4ZjBmNzQwYzVkZjVhYmYyZjI0ZDNjZTU2OTc5ZmZhNThmMmJhNjA1ODM5NzQ2ZmQyYSJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L716-L748",
+          "version": "repo-lines-v1:sha256:a09788de18878a5bf4d4c711e5ebe41e5ce186f815a33966fcbaa48bd37199ca:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhZWZjNWQ2N2Y1NGFjMmYwOWUyNTJkMGM1Y2QyZTI3YTBmNzUxZmUxY2Q3MWYyNjIzYzdiMjdhMzkxY2Q3NDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhYWU4YTBjYTc2Zjk4ZjdiN2RjNzk4NDk1MWQ2M2U1N2RiM2M2NDU1NzljYTUxYmFkNmE1MzlkNjE0ZWRiYmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhNThjYzFiZjQ3Y2NlMDM1MDhjM2M1NDAyZGFlMmVjYWQyZGQ0NjRhNmNjZDBhNTQyN2YzNmU3N2RiMGFlOTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjNDMyYmRjMzAzNDNiM2RmNWFiY2QwNmJlYWYwYzU3MGE1ZjQ3MDJmZDQzYTY3NWJiZGEwZDY2MWVjNmNlNDcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b3177c87a6774eb69997fc74cc1ea3cd",
+      "statement": "Brijio's explicit product boundaries (not missing features) are: no cookie export, no session cloning, no browser mirroring, no continuous screenshots, no continuous DOM streaming, no background surveillance, no browser history collection, no credential extraction (password fields return browser_error), and no MFA interception; these are non-negotiable invariants in AGENTS.md.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L28-L49",
+          "version": "repo-lines-v1:sha256:b80b6bff4ce77398a306fb9236c52b1d09f971b12f5f9206d3ebcfb5df627418:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjMDZlODExMmVhYTU2ODhlZDM1YTQ5ZDU2NWQxYmE0MzU3MzkzODUwNDNkZDZlZTQ4MTYxNjEwMDMxOGQ2ODAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxOTA5NmMyNmZiNzdjZDI2NTFjMzY2YjQ1ZGM3NGU2NzczNDdhMzM5ZjE3NDQ3NmFiZWE5NjMwODA1OGRlNDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFhN2U2Y2MxZGNmYzA4ZTk1ODFiM2M0YzY0YTYwNmFjNDQ0ZThiNzVhMDY3YTFlNDRjMTE1MjU0YmI3MjllZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJkYjEyZWJkZTE0ODM3NjU3NDIyZDI0NjMxYjM3NDZiMTU1MDZlNTRkODhjMTQzN2YzMjgyZjc4ZjI5NjI2NmQifQ"
+        },
+        {
+          "resource": "repo://docs/project/CAPABILITY_MATRIX.md#L186-L203",
+          "version": "repo-lines-v1:sha256:2b8f7ec8774c9cf9afdd74ef7a2d467455d85ba983dd833a854edeeab92f57bb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI3ZWM2M2MzM2I3ZjNmMGExNTQ1NWMwM2Q1YjU4ZWE1NGQ1NTExOThkNWVjOTlkZGJiZjBmZTRkMDEzM2U0M2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJmYWYyZjNjZjZhNDU5OGQ3M2FhYzg0NzMzOWM2NTcwMTIzNmMxYmVjYzAxNTExY2E0ODBjNmI1MTI5ZDI3YjEifQ"
+        },
+        {
+          "resource": "repo://docs/security/SECURITY_GUARANTEES.md#L1-L73",
+          "version": "repo-lines-v1:sha256:3626a37f667d817cce96ac5aba03bb25c6183302efe00e7bd3aadc3e93b32472:eyJzZWxlY3RlZExpbmVDb3VudCI6NzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViYjI4MmY2NTBlNjM4MTNjMjY2NjdmODYyNWJhOTVmYjM1M2FjMDQ0Yzc5NzIxZDU2NzA1Y2I2ZTU4OGY5NzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkNjBhOGZlN2Y1MjE4ZGMyMjQxNTY3OWRiZmU4YTczNzQ3YTE2MThlODA0N2Y0ZDViNzM4YjJkN2UzMzNiMDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_20ccc226d87c41c8b36b6646833e996d",
+      "statement": "An ADR is required before implementing changes that touch authentication, authorization, privacy, storage, a trust boundary, browser routing/targeting/lifecycle, or an architecturally material dependency; before changing authentication, routing, browser-state exposure, or page-reading behavior re-check the security docs, and the guiding rule is that any feature expanding trust in a party that should not be trusted needs additional safeguards.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L51-L68",
+          "version": "repo-lines-v1:sha256:77a92498fe7905c8a44bd028d758278c1d5f17070a67691143d26449c43c9983:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwMGIwNDM0ZWE2ZmNjZDRiZmM5ZGMwYTg1MWVhN2FjMzY5Y2QzZjAxMDc0MjNkMmExZGUwM2ZhZGI5YWY3NGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMyMTQzMzE5NjFkZDFhZWVkMzY3N2M5NmQ0ODA5NjM3MGVkMTc0MDJiMGRmNmJiNzgwNmYzY2JiMTg3MzNhMDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRlOTdmZjJiZGMxMGMyZGU2OWQxZjg1ZDEzNTM4ZTNiMDc0OTc1OTFjYjgxOTI2OGNiZTcyNDJiNmQyYzQ0N2UifQ"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L66-L73",
+          "version": "repo-lines-v1:sha256:7bd820402e7f5965bc866ead6e57ed683096183dcab42f3623b4938fbb9448e0:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzYwZmQ1ZTBjYTljNzFkYjg1ZTA5NTMzMzhmZmRlMGUyOWVlZDUyMzg3MzU4NmZmMmQzMTJjNWI1N2NmNTM2MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGIxNjNiZGNmMTYxNjc3YzcxNDA0ZTNiMTFiODlkZWJjZTFmYjZjODM4OThhMmI4ZGEwZDBmODU4ZTM1ZTY2ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-26T14:40:59.176Z"
+  }
+}

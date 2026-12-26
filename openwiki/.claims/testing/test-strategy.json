@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:6abc4bdc89d00c35a360c8e0e70439237cd286186da1899ee0a312ec0b721f6f",
+  "claims": [
+    {
+      "id": "claim_4d3faea2a94541329681343ff385cda7",
+      "statement": "Each Brijio workspace package runs co-located *.test.ts files via `node --import tsx --test` through its package.json test script (shared, websocket, mcp use `src/**/*.test.ts`; chrome/safari use their own glob); the root `pnpm test` runs `pnpm -r test && node --test scripts/*.test.mjs`.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/package.json#L13-L13",
+          "version": "repo-lines-v1:sha256:0d64303a0f9e820001f12773555ef1f79012ae13c365d85877967908bab32f02:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ2NDMwM2EwZjllODIwMDAxZjEyNzczNTU1ZWYxZjc5MDEyYWUxM2MzNjVkODU4Nzc5Njc5MDhiYWIzMmYwMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ2NDMwM2EwZjllODIwMDAxZjEyNzczNTU1ZWYxZjc5MDEyYWUxM2MzNjVkODU4Nzc5Njc5MDhiYWIzMmYwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTcxZTRiYjRiMDBkOWY2ZTlmMzI5ZjE3NzNlYjkyZjJlYzg4NWI0NjFiYTZmYWIzODVlNjMwN2YyYTg3ZTc4NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjVkOTY4NzY0YzRhZmNmZGQ5ZTkyNmQ3N2E5MzgyNTZhNmQ2OTRmOWYyZTE5ZWNkYzFjYTYyZTAxNGM3YzU1OCJ9"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/package.json#L12-L12",
+          "version": "repo-lines-v1:sha256:489fd386812c3e958051719b3cc523d891bced3d4034df3bdb3d44dc507c3cde:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5ZmQzODY4MTJjM2U5NTgwNTE3MTliM2NjNTIzZDg5MWJjZWQzZDQwMzRkZjNiZGIzZDQ0ZGM1MDdjM2NkZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5ZmQzODY4MTJjM2U5NTgwNTE3MTliM2NjNTIzZDg5MWJjZWQzZDQwMzRkZjNiZGIzZDQ0ZGM1MDdjM2NkZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjI3YWI1OTNjYjQzZjQwMTM5NWJhYjZjZmUzYWZhNmMyZDJmZGFjYzZlYzBmY2M0OTk0MWEzMjM5YmMwMzJhYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjVkOTY4NzY0YzRhZmNmZGQ5ZTkyNmQ3N2E5MzgyNTZhNmQ2OTRmOWYyZTE5ZWNkYzFjYTYyZTAxNGM3YzU1OCJ9"
+        },
+        {
+          "resource": "repo://package.json#L21-L21",
+          "version": "repo-lines-v1:sha256:b9542bf4e9f594bccac6d9320e082fd045867e1335241227ba83cc3b6d91386c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk1NDJiZjRlOWY1OTRiY2NhYzZkOTMyMGUwODJmZDA0NTg2N2UxMzM1MjQxMjI3YmE4M2NjM2I2ZDkxMzg2YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk1NDJiZjRlOWY1OTRiY2NhYzZkOTMyMGUwODJmZDA0NTg2N2UxMzM1MjQxMjI3YmE4M2NjM2I2ZDkxMzg2YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTlmNzY0YzZhOTkxZDM5Y2E4YTFkMWY1ODRhZWZkYTZlNGQxN2FlOWI0ODM1NzIyMmY5NmQyNjNmZGZiZmEzOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjBlOGM1ZGU4N2I3MWY4YjQ1MWI0NmFhYjJlNjk1ZTZmNzkxODljMjUyMTA5MmU2YjE3YTgyMmU3MzkzYmUyNSJ9"
+        },
+        {
+          "resource": "repo://packages/shared/package.json#L15-L15",
+          "version": "repo-lines-v1:sha256:0d64303a0f9e820001f12773555ef1f79012ae13c365d85877967908bab32f02:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ2NDMwM2EwZjllODIwMDAxZjEyNzczNTU1ZWYxZjc5MDEyYWUxM2MzNjVkODU4Nzc5Njc5MDhiYWIzMmYwMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ2NDMwM2EwZjllODIwMDAxZjEyNzczNTU1ZWYxZjc5MDEyYWUxM2MzNjVkODU4Nzc5Njc5MDhiYWIzMmYwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTQxNWVkNzc0Nzg3MGZjZWU1ZDM4ZWZlMWNmNTQxMTBhNjZjMzFmYjRlYzVhYmM2ODc2MjBiZWIxN2U5YTdjMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTI3MDllYzY4NWRlMmM2ZmQyYmVhYWNhNzA2YWFmMjhiMjk0YTVmOWU3MjFlZjJmZGYyMDMzMGVhYTc1YmE5YyJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/package.json#L25-L25",
+          "version": "repo-lines-v1:sha256:d70cd7c3f166117fbeac8e7db1e308420a1a1a0294835f175e163c0307cc0b22:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDcwY2Q3YzNmMTY2MTE3ZmJlYWM4ZTdkYjFlMzA4NDIwYTFhMWEwMjk0ODM1ZjE3NWUxNjNjMDMwN2NjMGIyMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDcwY2Q3YzNmMTY2MTE3ZmJlYWM4ZTdkYjFlMzA4NDIwYTFhMWEwMjk0ODM1ZjE3NWUxNjNjMDMwN2NjMGIyMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjIyYWY4MjIyMzM4ZmI0ODQ0YmYxZmMwZGZlNjUxZjIzYTJiYjUzOGU1OTViNTIxZmY1OGRkZmRiZGY0NzIyOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDA4MDg4OWZkYmY3YzRjMWQ3ZGVhNjI5YmFiNmUyYjVlOTUzMzEzN2I4ZmQ0ZDU5MmMzZTY5MzgyYjc2NTg1MCJ9"
+        },
+        {
+          "resource": "repo://servers/websocket/package.json#L16-L16",
+          "version": "repo-lines-v1:sha256:0d64303a0f9e820001f12773555ef1f79012ae13c365d85877967908bab32f02:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ2NDMwM2EwZjllODIwMDAxZjEyNzczNTU1ZWYxZjc5MDEyYWUxM2MzNjVkODU4Nzc5Njc5MDhiYWIzMmYwMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ2NDMwM2EwZjllODIwMDAxZjEyNzczNTU1ZWYxZjc5MDEyYWUxM2MzNjVkODU4Nzc5Njc5MDhiYWIzMmYwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGU5ZWRlZWViNWFmYjNkMzk2YzVmN2M1MjM4NDgwODM5MzAzNTY3NGUyYjVkYWQ3NjlmZDY5ZTdjNjc0NmQ0MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODUxNGU5ZWQwMzM4YzRkMGZlZjJmMjVlNDExYmRkYzdmY2M0MzlmNWIxZGUzNjJmMGZmMTQ3NDdmNzY2M2Y5NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8eeaa64724dc4d999b225dfa7e6d82e5",
+      "statement": "Tool and relay results are JSON envelopes with an explicit `ok` boolean and either `data` or `error.code`; tests parse the tool result text and assert on this structure (success asserts parsed.ok and parsed.data.*; failure asserts parsed.ok === false and parsed.error.code such as browser_unavailable/unsupported_scheme/unauthorized).",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/index.test.ts#L50-L62",
+          "version": "repo-lines-v1:sha256:4eed46b4eb325d8347e72f21f73aa89687f549c4ad7dba753e29912b54f722ad:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0MWQ3YmYzODc0ODdlZjQyMDY1NWJkMTRiOTA3ZTIwZWZmYTQ3Zjk1M2U5ZDg4ODAyMmE0NWQ1ZDkyYzI4MzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2MTU1MjViMDRhZTEyZDIzYzgwODIwNGFlZGVhYjhhY2Q1Yzk4NmE2MTI4ZDBjMzU5ZjcwODAwM2E0MWI1ZDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJhZDE3OGNjMzZiMmMyZDRiNmY5ZmY1OWY0Nzk0M2UzNDJhMzY3ZmU5YzVlMGY3Y2ExMzc1ZjA1NzM2MzZkZTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY2MGFhZTU3NTU2MTEzMzQ0YzE2MzZjZDcxOGFhNDczMmRmZTdjYTFmYTMzZGM0MTAyZGYyZTQwODM1ZTVhMTMifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/integration.test.ts#L351-L357",
+          "version": "repo-lines-v1:sha256:8eaaf1c80f98c3ee837b68773afccbd3fbcec5be54909517ca933999f943b65a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjE0YTZlN2JhOWIwZGE4NmFlZjg5YTM5N2U0MjJlNThlZWViZDM2OTEwMjFiOTRkNDRjNWNlY2I3MjIzZjUxOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdlOTdhYTJmNDQwZjc5ZWU5ZWY4ZDgwMzJkNzM5Nzk3MjBkNjI4NjVjZTRjMjgyY2Q0ZGZkMWNjZjhmYmM5YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDA5NWMzN2I5Y2Q3NGZkMjdiNzE5NTUzZDVhYzRiODA4ZTJhMGI1OTk0ZTUzZjVmODVmODg3OGIyMWRjM2ViZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2FjNDJmYzNiZWE1YTcxOGMzNzEzMDA2YjI5NDBjMDVlOGE0NjQ4MDE0MjhhZDNhY2Q5ODBhNmJhNjBhYWQwNiJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/src/integration.test.ts#L88-L94",
+          "version": "repo-lines-v1:sha256:cb712fd6388729f065d7b9dac4eadea05c63175d72844ec08ee30dab7d718cbf:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjk5YWY4YTI2MGQ5ZWU2NTJjYWIwNzkxMmI3Mjk2NWVjN2MzNTJjZWJiODEwMjVkNDhjNzM5OGZjN2JhMmMxYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDYyMjBkMWM5ODI2YWJhM2JjNzYxNGM5ZDgwMzJkNjcwNTUzZmFmYjVmYTllZDJmZTQzNmEwZGVkNDdiODNiOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjlhNjgwYjNiMmE1ZmNiYjQ5NTliOWM0MWRkMTdiZjgyNzU0YTQ0NDE3YzFhYzBmYWE0OWY1MDc0ZGVjNDNlYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTUyODExMzFjMGM5OWZlZTAxYTllZWI5YTAwY2FiYTE0MTAxNjZhMDA1MGJiMDA3OGRjNzUxYmM3ZmQ4YzQxMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3014b6d3b9c349509759dc49ec28e768",
+      "statement": "background-controller.test.ts builds a deterministic in-memory harness from fakes implementing the shared adapter interfaces (FakeStorageAdapter, FakeSetupAdapter, FakeActionAdapter, FakePageReaderAdapter, FakePageActionAdapter, FakePageBatchAdapter, FakePageNavigationAdapter, FakeDownloadAdapter, FakeTabListerAdapter, FakeApprovalAdapter, FakeSocketFactory, FakeTimersAdapter) wired into BrijioBackgroundController, so the controller is exercised without a real browser/WebSocket/storage.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.test.ts#L2074-L2121",
+          "version": "repo-lines-v1:sha256:f52f311a9b3d6f2924f37277bdd30a24dd2189c3f2859ef7e5b8cda7a1df4e2c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyNTdmZWEzYWJhY2Y5MmExOWU5OWZmY2EzNTJhZTBlNTAxNWE4MWU1YzBiMWQzYzFkYmE0OGZjYzM1OTkzNDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwY2JjNDVkMmUyNDNhYTY0N2Y3YjYyZGFlYmE4Y2M4MzBmODM1ODZiNWRkNzk5ZmVkNmY0ZTU1NzE3ZThlYjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdlZTVmYjc5YjU4NWExMTVhMGQ3ZDM3ODI5M2EzYjc5NmUxYTgzYzEwM2QxOWEzMmZmNDM3NTY1NzczYmYzZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVkYTRlYjhiMDg2MGFiMTIxNzU3OTBiNGNkMjcwM2VjY2E5M2I2ZGY2OTYyODZiYTQwY2QzMDkwMGExNWFmNTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_292e7c7c3a4843479051ff88e609e71e",
+      "statement": "page-reader.test.ts uses an ActiveTabDeps fake built via makeDeps() to test readActiveTabPage, performActiveTabAction, and performActiveTabBatch in isolation.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/page-reader.test.ts#L4-L16",
+          "version": "repo-lines-v1:sha256:357e5328526ad576af9b58fb9e0d1486c1d8d8dca6c98f1e1291f2eaf69420c6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk2MTVjNTIyM2ZjNzVlMzRlYjVkZTVkNTEwNGNjYjMzNjZmYmNlM2M5OTFjYWI1YmExOWZiYTFlOTc2ZGM5ODEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzYTQyYTgzMGNjZDU5YjRjOGQzMGFkMzk5ZWQ4ZWUzODE0NTBkNjc2MTMzYmI0YzkwMzMwMWNiMzMwNTRkZDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzN2QyN2UzNzMyYzJkYmVkNGY0YjFhZjM5ZDg0OGJhZjM0MWYyMWZiNjEwZGNkMmY1OWEwMDZmYzg2M2RjZjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI5ZTQ2ODI4ODNkZjUzZGQxY2ViZjMwMGEyYmFlZTU2YzQ4ZGRmM2QyYjQ2N2M0YWE4OTllYTI2MjgzOWUyNDYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d955b971a3d44b5f92d90ba9291a9419",
+      "statement": "Protocol tests verify create*Envelope helpers round-trip through parseBrijioEnvelope (shared) / parse*Envelope (MCP) back to an equal structure via assert.deepEqual, covering auth, presence, tab-list, page-context, page-content, action-result, navigate, open-tab, screenshot, batch envelopes and unsupportedSchemeResponse/router-error parsing.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.test.ts#L1-L60",
+          "version": "repo-lines-v1:sha256:454ecfcf0251f64b900dcf82393582420f047e5456ba532592986eb62bda4736:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiYmU2YWFhZjIxN2ZmMmIwNmViMjdjMTkwYjY5NzQ2ZTY5M2U1ZjhkNTVmODY1MzA4NTUxOTUyMzg2ZTEwNWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjOWExNGExMTZhODBkNzYzMjY2MGFmMDE2Yzg0MzNhMDk2OTdkZWE5MDNmMmE3MjFiZjdlMTkwZmVmNjc1MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdkNjkxMjFhMDViZmQzNDlmZDlhYzlhNTY1MTVkMzkzYzY1NDI3MWQ3YzI0MmQwOTM0NzUwOThhZTRiZmEzODIifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/protocol.test.ts#L1-L40",
+          "version": "repo-lines-v1:sha256:b361621cbf9844a67ce3a1f65d59854c09fb297a06be6eb658699a73010cbdce:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiYmU2YWFhZjIxN2ZmMmIwNmViMjdjMTkwYjY5NzQ2ZTY5M2U1ZjhkNTVmODY1MzA4NTUxOTUyMzg2ZTEwNWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNiM2U5YTIyZGU4MmZhYmIxYWE5YzU1NWJkNWUxMWMyZmMxOTMyZjkzYzZhZjY0Nzc2MmVjZWEzNGQ4OGMxMGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZjYTdhZWYyMWNkY2ZmZWM1ODkwM2Y3ZjU1Yjk5Y2ViZjFhNDg3Y2E0NjQ4YzY4ZjgzZTc0ZTNkMDBhOWUwNTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e3c4993e4c484d948a48314d21ca1d4c",
+      "statement": "ADR 0034 records the decision to add a full-stack integration test that starts a real createWebSocketServer() and real startBrijioMcpHttpServer() (instead of stubbing the WS layer as index.test.ts does), connecting a mock extension and driving real MCP SDK tool calls end to end to catch auth/routing/presence regressions; it also specified a Docker test profile and notes the trade-off that integration tests are slower and mock responses must stay in sync.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0034-integration-test-harness.md#L1-L40",
+          "version": "repo-lines-v1:sha256:dae727f553bb9717952c2d34f07befd1abc1e9e5aa8b47f1dad2cd1ef2efda55:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhZWU3OTkzMGM4NGMyMDc1NDcwZmJlM2QyYzA1ZDNlNzFjZWU4ZjFlMzQ4N2RiZmI1YmEwZGRjNDRjNWIwOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5Y2MwN2Y2OGNhZTY0YTFiODk2MDI1MjYxMTJkMzIwMWQ0Y2VjY2Y3YTkxMzZhZGEyZTcyYzQ5MWU3MGI5YWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAzYzQyMzM3N2I3ODUwNDkyNDhmZDY0NDM3NjI5ODUyNzVlYmUxODM5NWNjNDg2MjI0NmQ5N2QzZmFlNDIwODEifQ"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0034-integration-test-harness.md#L95-L116",
+          "version": "repo-lines-v1:sha256:d9d87b2603bf585da044fc094fd3ee0d8b162ba3d7e56ab9e4604dc93cdec064:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhNGVjMWZjYTY2ZmQ2YWNjNGU4ZWJiNmFmMTg0ZTc5ZGY5OWY3NjI3NjllNmI0NzY3NDQxZGQxOWI2NTRlMTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxM2YwYjc5MzI2MWEzMjBiNzQxNjhkZDk1NDZiOTZjYjYzMDM0ODU4ZDQ4NDhkYmQ3YjQ2ZDZjODU5MTQ3ZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg4ZDBiZDhmN2Q5OTA4NGVkMjk5Zjc3ZTg4YzIzYmM2MTYzYzUzMTNmYjJkMDBiNWEzNTc5YmZkNTEwMDVhYTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1c1f50ae14b147788e7024840e0a2f3a",
+      "statement": "integration.test.ts implements the harness via startIntegration() that brings up a real WS server (port 0, known pairing token), a real MCP HTTP server pointed at it, and a mock extension that authenticates, announces presence with capabilities, and responds to forwarded requests with fixture data; a real MCP SDK Client over StreamableHTTPClientTransport then calls tools.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/integration.test.ts#L420-L460",
+          "version": "repo-lines-v1:sha256:d0d07246949ce5c8ba830d7f40064c593fb63b09de22e10255388dae7fbb23a8:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNmMzZmMzA4Nzk4ZTdlYmYzNDA3MWE2YzNhODhiZjIxODlmNTA5Njc2NTg4NTU2Zjc4ZWVjOTJhMDZhYWE2N2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ1ODNmZWI2NWE0NGJhZjA5Njg3OTI1NDFiM2ZjZDRhYWZjN2I0ZTFlMjVkYWUyMmNiMTRiOTdmNjkwNWZmM2QifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/integration.test.ts#L478-L530",
+          "version": "repo-lines-v1:sha256:f7406f74720543a5c168ba89d2f98fae7cf6caf67b335f8c0a029ceae9eb40bc:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzYWRjYWI2MmU0M2YwNDBmMzg4OTEzNjc5Zjk1MjljY2JhZmM3MGQyZjQ4MTdkMjUxMmE0YTQ4Y2I3ZGRhYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdmOTc4MzRkMWFhZTQyNTg2NjI4YTcxZjRiYzM4MWE1NWI5MzhkMDNjZWU2MDJhYmMyMDc4Y2QyYWUzYmIxYTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIxMzgyYjNhYWQzNDk4NGM4NTA3NTNhZmFlNzgyNjI1MGUxYjI0Mzg2MmE3ODM0NTlmY2IzNDljMTkxMDYwOWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ee6c5d76568d47e7a91a68549ccbc416",
+      "statement": "The integration harness verifies end-to-end responses for list_browsers, read_current_page, click_element, fill_input, fill_editable, set_checked, select_options, submit_form, navigate_to_url and a fill→submit lifecycle round-trip, and asserts structured error codes: browser_unavailable when no extension is connected, unsupported_scheme for an ftp:// URL rejected before reaching the extension, and 401 for unauthenticated MCP requests; the WS server answers list_browsers from presence data rather than forwarding to the extension.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/integration.test.ts#L27-L37",
+          "version": "repo-lines-v1:sha256:ce0fa95b06be4851a36685d69c6a8002cdabc0f267d180ced93ee17b73c4e31d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmYjlmMWI0Yzc5YzhjMTQyYzVhZjkxZTQ5NjAxNjYyYTdkNWMxZWMxMTkwNWI3ZDY4MzZmYzdiMWNjNmI1MGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViN2I3MjYxMzg2NGZlNTcwMmM0OTljYTJkNzdiZmNlY2MwMmY3NmY5YTIyMmZiNDEyYTNjOGY3MjdlOGVmNjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmODQ5Y2U2YzE0YjIwNzk0MDI4ZDIwOWU2NWY3ZTBhZTNlODVmMzYzMzNjNDE3Y2Y4NjRjNTg1MDBkZWQ2YzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk3N2IwNjczZjdhZjhlOTgzMzczN2JkYmE2NmEyZWNiYWUzZWVhZWNiZjcxMzJmODczODQyZjBiOWNhYjlmMjAifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/integration.test.ts#L350-L360",
+          "version": "repo-lines-v1:sha256:ae8dfb6c581574461e4f8b49c06bb0bc95f8618d17127fe5fa0f48c09ce26377:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyZTQwMDY2ZjM2NjE3YWI1NjU5MzMwOTQ4NGFjMDc3ZjM5NzQ5M2IwYzhhNTIwM2M2MDg4NDcyNjhiY2VhZWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhMGUzZWFiOTcwZTNiODk5MGYxNjljNzBmYzhlYjVmYmEyYzY1NzA1NzVmODkwN2FiM2RmM2VlNWUwMGE4MTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5MmZkYWRjYWNhMDc3M2IxYjRlOWJlZjFhOWRlNjM2NjYyODVjZDI1OGU2NjE4M2NhM2Y2ODA3ZjNkNzNmODgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJhZDE3OGNjMzZiMmMyZDRiNmY5ZmY1OWY0Nzk0M2UzNDJhMzY3ZmU5YzVlMGY3Y2ExMzc1ZjA1NzM2MzZkZTIifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/integration.test.ts#L401-L411",
+          "version": "repo-lines-v1:sha256:638f4687982b93ccb6ae813490d77accd98a23e2860347c63bfd48ac32b7742a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExZGY4N2E0NzMxNmM3MDhjNTUwMjA5OGU5YWY2YzQ0NTM0ZWI4MGJlYWRjZjYwNjMwMjhlZmNhODU5MzdhYmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MjIwZDFjOTgyNmFiYTNiYzc2MTRjOWQ4MDMyZDY3MDU1M2ZhZmI1ZmE5ZWQyZmU0MzZhMGRlZDQ3YjgzYjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUxM2ZkZGE3NDNiNzIzYWM1ZDQ5ZWQ3NzYxNWYxNmMxMmY5NDFkZTA4ZjM3YjM0YTQ4ZTRhOWY2YjVlOWIwZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlmYTVjZTNhN2JjODkwZGY5Yzc3NzVkMTFmNjg3ODQ1MzE4N2VlZGZhZjFiY2MyYzJkYzRkNDEzMWYyNDI2YTgifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/integration.test.ts#L44-L58",
+          "version": "repo-lines-v1:sha256:14a4b8e10ec9b3baea7a46d89667bf4753af93650912fabfbf24b3f2a616e6f8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0YmVhMTJmZDA5ZTM5NzU2N2UzNmI4YjAyMmExMTQ1ZmM1NmZiMmQwOWVmZGUzODNlN2M0N2VkNzFhMWU0NTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmMzIyMDUyM2M5M2IyZWRmNjdmNGY5OWYyYzg2Mjk1ODEwOTg1NjAxODQ2MzAzNGRiNDI2MWEwNDllNDFmMDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwMjM4YTc0Yzc5ZTg2NTZjNjFhYjBiYjhjZDQ5MGMxOWQxMGZhZjU3NTQxMDdmNWQyMjNlN2EzMDYxMmZiM2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlMWU5MzQxOWNiMmEzNWRmNmZkYWI3YzgwMzIwNzEzMWQzOWMyZjU4YmZhYWNjYjc0NTM5MTZlYmEzNjY0YWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a3a6ad82ebbc45eda82e4fd8833a1344",
+      "statement": "The root test command additionally runs `node --test scripts/*.test.mjs`, covering repo tooling and demo layouts: dev.test.mjs (scripts/dev.mjs helper), brijio-token.test.mjs (token generation), tooling.test.mjs, release-workflow.test.mjs, and multiple demo/marketing layout test files.",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L21-L21",
+          "version": "repo-lines-v1:sha256:b9542bf4e9f594bccac6d9320e082fd045867e1335241227ba83cc3b6d91386c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk1NDJiZjRlOWY1OTRiY2NhYzZkOTMyMGUwODJmZDA0NTg2N2UxMzM1MjQxMjI3YmE4M2NjM2I2ZDkxMzg2YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk1NDJiZjRlOWY1OTRiY2NhYzZkOTMyMGUwODJmZDA0NTg2N2UxMzM1MjQxMjI3YmE4M2NjM2I2ZDkxMzg2YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTlmNzY0YzZhOTkxZDM5Y2E4YTFkMWY1ODRhZWZkYTZlNGQxN2FlOWI0ODM1NzIyMmY5NmQyNjNmZGZiZmEzOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjBlOGM1ZGU4N2I3MWY4YjQ1MWI0NmFhYjJlNjk1ZTZmNzkxODljMjUyMTA5MmU2YjE3YTgyMmU3MzkzYmUyNSJ9"
+        },
+        {
+          "resource": "repo://scripts/dev.test.mjs#L1-L40",
+          "version": "repo-lines-v1:sha256:a85d3dcfb73128371f2e5e40896abb5f6cceb4a6a1197a686c2390d3b3ce5032:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiYmU2YWFhZjIxN2ZmMmIwNmViMjdjMTkwYjY5NzQ2ZTY5M2U1ZjhkNTVmODY1MzA4NTUxOTUyMzg2ZTEwNWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlOGQ1ZjUyYmZhMTY3YTM5MzhkNDQxM2ZmODc3MGZmZjg4NDE5M2Y1YjFhZWY3MzVlZGViNTc1YWI2MTYwZGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMxNzRkODg0Mzc0ZWE1ZGI5YTAwNjEwY2RhZDJmMmIxOGRjZDJlMzAwN2Y1ODIwODI4M2UwYmU4OWIwNzAyZjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7d6c964bc3004ef7836157187b03952b",
+      "statement": "AGENTS.md mandates TDD for behavior changes: write/adjust a test that fails for the expected reason first, implement the smallest change to pass, refactor only when necessary keeping the test green, then run relevant verification; for docs/config/tooling where a failing test is not meaningful, validate with the narrowest formatter/linter/build/inspection, and an ADR is required before implementing changes to product capability, cross-package protocol, architectural boundary, auth/trust boundary, or browser routing semantics.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L83-L111",
+          "version": "repo-lines-v1:sha256:4613ab9b5547e231cdbe22e1f3c53f8f417ab863421b55aedc6318b9a20b4eb7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3NDk4NjQ5Yjk3NGUzMWM2OGI1YTIyNzVhOTk5MzZiY2IzYjc1OTNmMDZlZmM1YzRmZmNjZjU4NWNiZGVhNzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxYjAxMDU0ODA4MTQzY2UzY2RkMDY5MGM0MGI0MTEwYzVhNDY1MWZiNjk3ZDc4ZjY5NTU4NWQ5ZGNhYWU5Y2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyNGI0ZWI2NDdkZDdiNTE3NmFkZGE0ODczMzhmNmFlNmY0MGE1NGYwOTNiNmJiMTdlMDMyMzU3OTE4MGZlM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU4ZTI3ZDFlODBiZDIzOTY2ZmIyYWY3NmE0ZjU3YzBlYTRmMjExZmUwNDQwMTFkNjgyNTI1MWJhNjE5YTdiYzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_855c7851261d43cf981cdfc6cad621e2",
+      "statement": "AGENTS.md's Verification section prescribes per-domain test+check commands (pnpm --filter @brijio/<pkg> test and check for shared/websocket/mcp/chrome/safari), cross-package changes run pnpm test and pnpm check, and before a PR the full CI gate is pnpm lint && pnpm build && pnpm test.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L143-L178",
+          "version": "repo-lines-v1:sha256:f4926a0474769a9f1526b5bae37f60de462142ceec13a0b92671d02b669e9657:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MGM4YmUzYjYzYmQ2NWViYmJiNmY0MjM5ODNmODRjMTUzYjcyNWNkMjE1Y2Q3NWJlM2FlYzJlMjBkODc3MDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJmMWIyMGUyY2I0ODhlMjNjN2ZlYjY2NzVmYTFmMmUyZTNjZDJmMmUzODg4OWFiOGFiNGNlODcxNjZhNmE4MjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIzZjgxZTRhMDJiYjUxNjVjNjBmODMxYWRhYjI1ZGJiMzQwZDA1ZDBjNDg5YjZiMjE5YmMzOTIyZWIzNzBhMmEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-26T14:40:59.176Z"
+  }
+}

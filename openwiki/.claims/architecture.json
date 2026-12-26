@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:714d2e5f68c044cf65401ea8dbc25e269e481f99fe179f6c1ac81958b213dbf8",
+  "claims": [
+    {
+      "id": "claim_0a4643b92dfb4639a2d2fee0f25e2f87",
+      "statement": "Brijio's runtime is an explicit request/response chain: Agent -> MCP Server -> WebSocket Server -> Browser Extension -> Browser Session, and the browser remains the source of truth rather than a cloned browser or a continuously streamed view.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L46-L49",
+          "version": "repo-lines-v1:sha256:3af8a80c95b9b72f18cdfdaaed0fe15983f79f8cd6a204879e54699c7c89a297:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTVlM2UxNDY0NTAzNmZiMjg4Nzc1ODRmN2Y0MTQ3Nzg0NTUxZTExNzI0YjQxZDNmYzAxZGE5MmFjMzBiOGZiOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjE5MDk2YzI2ZmI3N2NkMjY1MWMzNjZiNDVkYzc0ZTY3NzM0N2EzMzlmMTc0NDc2YWJlYTk2MzA4MDU4ZGU0MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTZhNGEwZGU0YmE4NzFkYzdmNTEzOTk2ODFiNzdmZGZkYzdlMDQyMDQ4ZDBkNWZmNzAxZDIxNGY5OGFiYmZlNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmRiMTJlYmRlMTQ4Mzc2NTc0MjJkMjQ2MzFiMzc0NmIxNTUwNmU1NGQ4OGMxNDM3ZjMyODJmNzhmMjk2MjY2ZCJ9"
+        },
+        {
+          "resource": "repo://README.md#L22-L25",
+          "version": "repo-lines-v1:sha256:e44ba58a784f1c266224bcf3c48ae7fdce6e93d0b28c511dd5ca53b7b202a0bd:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDZlMzFiOTMxNTRkOTg3MTYxNWFhYWM3MWMxODM1NjlmODNhZTNkODM3OWJhM2NkNmVkNTc2YjlhNmNlN2M3ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTdlNzc4MzUxOWRhYjFiNTY1Yzc3ZWUwNTNiOTNiNzlkZWNhYzZmOGM5NTE4ZmY3ZTkxNzdhOTg4ODgxYTVmMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjQ1M2MxODNiOTEwN2Y4Njk4MjNhYjc3ZWZmMzk2Y2QxMzc3NmFjNTkxZTIxMTcyYWFiZDZkZDBiNGE5YWRmYyJ9"
+        },
+        {
+          "resource": "repo://docs/architecture/ARCHITECTURE.md#L1-L25",
+          "version": "repo-lines-v1:sha256:0a7b92dcf4a1dbd8631cb982c4d4ff48a47639b0f5ac96c3cad80f422220884f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1MGM0MzE2ZGY0ZmI3OGQxNGIyNjQ3OGRmMWU3OWEwYjRjMmI1Nzc3N2E3OGY5MzAxMzdiOWYxNWY0MTljNjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyYWI3N2E0ZWJmNzg0NjEzZGNlY2ZkNGIwM2MwYzAwOTBjNGQ2ODVkOGE5Mjk1ODMxODYxMmZlZWQ3NjZlMzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdmYjNmOWI2ZTZmZWMyNTRiY2YwYzhiY2VjZjk4N2MyZDViZDQ3ZTQ5NDU2ZGIxNTg3NjQzMDU5YjVmZGMxMjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_341655fcb60543529a69ba5185500d0f",
+      "statement": "Every browser read or action is initiated by an explicit MCP tool or resource request; the extension is reactive and does not publish ambient browser state, stream screenshots, DOM changes, or history, or perform session cloning or cookie export.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L46-L61",
+          "version": "repo-lines-v1:sha256:7c8e28370b51fa91a36d25d3dd2a2a05ce9b83164d0004f8a4e0aeeb0a634ed0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1ZTNlMTQ2NDUwMzZmYjI4ODc3NTg0ZjdmNDE0Nzc4NDU1MWUxMTcyNGI0MWQzZmMwMWRhOTJhYzMwYjhmYjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMjYxN2MzNmJhNWNkYjVkYTM5NGNjOTE1YjM1NWQyMGYwZjQ0Nzc3M2RjMjlhNzk1ZGZkMTdmZGFlMDJlMGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE2YTRhMGRlNGJhODcxZGM3ZjUxMzk5NjgxYjc3ZmRmZGM3ZTA0MjA0OGQwZDVmZjcwMWQyMTRmOThhYmJmZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI1Y2FjZTVjM2FlMWE5NGZhOGY3ZTBlNjU3MTIxYTI2NjQ5NGVlMGFkOThlYWY4NDE5OWEyNmQzYjNjNzMyZmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4fad02b622f145b9abb052cf2caf9d77",
+      "statement": "The MCP server entrypoint servers/mcp/src/index.ts reads runtime options and calls startBrijioMcpHttpServer from src/http-server.ts to assemble the HTTP/MCP runtime.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L23-L31",
+          "version": "repo-lines-v1:sha256:3d00aa1aeb251fe077599e27c5fb84595661bcf9711c0513609920328f87299f:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTNhNmI0NmY0MjAxZDg4NDY5N2ExZWMzZmQyMDYxMWFlZGY3MTc1YzllZGI0MjE2NDczOWVlODBhZTQxYmEyZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGNkZGMwMzc4NzE5MTc5NTQzNjM1NmI1NTM2NWRkZTcwM2MyNzk0ZjY2NzdjY2NkZDhjMmIxM2Q1NGZlZTdmYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGQ1ZTYyODE4YmQwMzRkYmZlN2VlMmU5MWZiMGQyMzIwMTNmYTIyZWIxMzNiOWE3NDZiYjg1MmI2ZTEzYjY0NiJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L62-L79",
+          "version": "repo-lines-v1:sha256:6704e2fa0b48ccb66ab42ac56b9915699f94309ba3b95077dd1008573c675e0f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmNzUzZTBiZTRmOGZiMWI2MjlkNGY2ZDFkMzNkMDQyNDQwOTg2MzFmYTA1MWE0N2M1MTk4MGIwMDQxNjZlNzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5NWZhMGYxMTE3YjVlYTQwNDM0MTQwZGRlMWEzNDBjNzIwZGRiZjMyNjIxMmUxOTE4MzhkNGIxNTZkMzE2YmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxMzI5ZGJkNzlhODA1N2IyMjk4MjM3NjdiMjkwNjM2NTM0NjU3NTk0NDJjNDI3YTk2ZTc4MGQyZjM0ODU1ZWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJjYjZhOWNiYTAyNDNmY2MzZGIxNDRjNWRmZDRjMjZiNzgyN2U5NTc2YTFlOGEyZDM5ZTY0NDNkOGEyZTdkM2QifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/index.ts#L1-L19",
+          "version": "repo-lines-v1:sha256:a9133e63f19753f758235c75063718c8e461209ee3cd0e2ce9d45855be38b632:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MjAwOTY0YTk3ODYzNTUyMmIyYWIwOTBjNjUwNjVkOGVmOGU4NWM0NzMwYmIyZWIwNDYwZDM0YzY3N2RkYmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1ODBiNzY1MThkYWU5NzlmYWViZDAyMzY3YTI5MjkyYTUwZDk3NjA5MjI1MWEzOGE2Y2UzMDg4MGJhNDI4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bdd2f9d3c6734d6aa5d9fb61daec02b8",
+      "statement": "The MCP HTTP server requires MCP_HTTP_AUTH_TOKEN and derives host, port, path, allowed origins, and timeouts from environment variables.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L62-L79",
+          "version": "repo-lines-v1:sha256:6704e2fa0b48ccb66ab42ac56b9915699f94309ba3b95077dd1008573c675e0f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmNzUzZTBiZTRmOGZiMWI2MjlkNGY2ZDFkMzNkMDQyNDQwOTg2MzFmYTA1MWE0N2M1MTk4MGIwMDQxNjZlNzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5NWZhMGYxMTE3YjVlYTQwNDM0MTQwZGRlMWEzNDBjNzIwZGRiZjMyNjIxMmUxOTE4MzhkNGIxNTZkMzE2YmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxMzI5ZGJkNzlhODA1N2IyMjk4MjM3NjdiMjkwNjM2NTM0NjU3NTk0NDJjNDI3YTk2ZTc4MGQyZjM0ODU1ZWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJjYjZhOWNiYTAyNDNmY2MzZGIxNDRjNWRmZDRjMjZiNzgyN2U5NTc2YTFlOGEyZDM5ZTY0NDNkOGEyZTdkM2QifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/http-server.ts#L81-L86",
+          "version": "repo-lines-v1:sha256:81de65136669e414dac542213c3b36b3f0450eb93d667c40ee6e3008d4323ff8:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTVlNDE1N2U5NGM5MzQ1NTkwN2RiNmYzMTdlMDQ1ZWZiNmIyYjg1ODliODhkODIxYzBjMjIyNDc2ZGRmZjJkZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmFhZjRmZmU3OThjNTY4ZWYwZDQxOTQyNjI5NzZiZDBlOTdiODViYjU1NmZjMTM3MjcyYWI2MmE0N2E4ZDY0MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2QzM2E4MjE1ZmY0ZTc4NTk0MmEzOGEzNWNmMzhiNDc0ZmViMTk0OGJjYzg2MDdjMGVhZGQ5MTY2NGNjNGEwOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWE1MGRhMTE2ZDg1MjIwZTc5M2I4YWNhYzlkYWNjNDk1ODhmOTU1NTY3OTY2YjAxNDFkNmRhMjAxMzdmOGVhOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7ccf6a42d0704e12a03d01ad8955a108",
+      "statement": "createBrijioMcpServer registers the agent-facing tool set including list_browsers, list_tabs, read_current_page, click_element, fill_input, navigate_to_url, open_tab, form actions, batch, download, fetch_resource, and capture_screenshot, with optional browserInstanceId and tabId targeting on tool inputs.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L1-L31",
+          "version": "repo-lines-v1:sha256:94744090f7823e7b67b227b53251ca0679fd6e65cc3c5bb385c99144801cb21a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MjAwOTY0YTk3ODYzNTUyMmIyYWIwOTBjNjUwNjVkOGVmOGU4NWM0NzMwYmIyZWIwNDYwZDM0YzY3N2RkYmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwODY1OWRlMzBjZWQyMmRhODJmZjI1YjFjNzJmZDIwNWEwNjlhOGE3NTlkZjEzMGMxMDJlZDFkYjk3NTBmMTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE3YTllNWU5MjEwNzdhZGZhMTJlYjJlOTg5ODk2Mzg3NzE1MjY2NmVlZDE4ZjU3OTU2ZjU2NzQyODU0NjM0ZGIifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L49-L60",
+          "version": "repo-lines-v1:sha256:0e0c95fd07b983db66252faad286c2ff117ad5a158b773f948a2de73007373a0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmYjUxOTNkZmIzMmQ2OTdhNjUzMjcyNTllN2FkZWRhZDRjMmI0MjgxOTVjYTFlMTczMDQzMDE4ZDUzZWEyNjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4NDVjYmFmODYyODNhYmZkNDc4MDVhYWUyOWZlYzlkYjQxYWQ0ZTlkMzg4YWY4MTdiYWY2YWRmMWI5MmJmZDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY4YTBjOWIyMjJhOTFhMjFhNjUwNDRlNWVkNTMyYjIyNDlkMjY2YWRlMzljODczNjY4ZDhhYTE5MWQ3OWIxNWIifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/mcp-server.ts#L89-L118",
+          "version": "repo-lines-v1:sha256:b0917dcf65c508a2c3f97d8f578ef306b9985267e9f68c6b60a25ba9a244d4a7:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiY2FhMmU2Yzc2NjkwNTYwNWFmODA5MTMwNDI1NWVhMTNlYzA1OTA4YTcyMjg0NmZkNmRjYjQyYmIxZGRhZDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhYWU4YTBjYTc2Zjk4ZjdiN2RjNzk4NDk1MWQ2M2U1N2RiM2M2NDU1NzljYTUxYmFkNmE1MzlkNjE0ZWRiYmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1ZGE2OTk5MzBhMWE0YmI0OWIzY2Q2YTlmYjAxMjlmNjk0NDRhMGEzMDM2ZmZiNTNjOWMzOTJiZWIyYmI1NzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjNDMyYmRjMzAzNDNiM2RmNWFiY2QwNmJlYWYwYzU3MGE1ZjQ3MDJmZDQzYTY3NWJiZGEwZDY2MWVjNmNlNDcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ad7bee824e8c46c9a60c5f369225e27f",
+      "statement": "The WebSocket server entrypoint reads WEBSOCKET_HOST (default 0.0.0.0) and WEBSOCKET_PORT (default 8787) and calls createWebSocketServer from src/server.ts.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/index.ts#L1-L15",
+          "version": "repo-lines-v1:sha256:e0f6605a7e1def495322c60b48db3217cea305f32ac47b42db2662db837a1240:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzYTZhZjc0YjUxYTVlZDZjNzI1ZjllNGIxN2VkYzdiNzkzYjg4NGZmZTY2YmVjNjg5ZjkwYjljYTdlOGYxMDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwM2NmYWIzNjhmMDM1ZWFlZDY5ZGRmODMxMzhmY2VhYTI0OWUwYzRhY2MzZWFkYzdhZTE4MjcyNDcwZmI4MjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c004900645044cc2a92ef2b235924737",
+      "statement": "The WebSocket relay authenticates connections as BrijioRole extension or mcp against configured pairing tokens, scopes each connection by a scopeKey, tracks browser presence and pending requests, forwards envelopes to the target browser instance, and exposes a health endpoint reporting connected extensions and browser labels.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L16-L28",
+          "version": "repo-lines-v1:sha256:5453675ae822bdc66936cbba64fc5a797910fb6782ea2c6e560d157965c114cd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4NjJlYmMxYzA4N2QxMTk1MDk0NDNmZGE0YWUxNjBkMDVmYTYwYWIyODJjNDEyZTYzMjQzMGY3ZmUzMzE2ZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1ZTQ0ZWVlODNjNGM3YjM5MzlhMGUwODEwNDJlM2YwZjI5MzgyOGZhMDg2MTUyNmI1ODZjZTIxNWQ2NzYzNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiZGMxYjM0ZjhmOGVlMzhlMmM1MzExN2ZjYmFhNzYzMDlmOGRlOGEzYjRhZDlhMDE4N2U2MzE2NDU4YzczOWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUwZDQ1ZGY5ZjMwZTM1OTdhM2YwMWM4OTllMmRjY2I0ZWNmYjViNDM0NzA0MTU0NzcwMzZiMzM3ZjZkM2ZmMjQifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L67-L120",
+          "version": "repo-lines-v1:sha256:6b2644d97a47fd63f59b35fa646267e4801b0c2a11bd029c01a6a576e39f9bba:eyJzZWxlY3RlZExpbmVDb3VudCI6NTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkODQwMmQ4NjEzMzQ4MDliOGE2YWY0MmVhNTQwOTc4NjRkNmRkMjNlNDBmZGFjOWQ4ZjdiMDRiMmNmZWQ1Y2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0YTVjYWNkNWFiMzI1OTdjZjUxZmQ3NzZlMGNmYzNmODg3N2JjMGY2YzFjOTBmOTg0MzUyYmMwYjM0ZWRmZjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdiMjJjNWE1NmM3YTg3MDM1ZTA4YTYzMDFmMjczYzhkYzhlYzVkN2ZjMGM2ZDgyNjliMTU1ZTk0OTkwMTEzOTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQzZmI0MjFlNTAwMTIwMjczMTc1ZGQ1YzI2NDk4ZjU1NWRiYjJhNGZhYmQ1YTA2YTNmYzE3NjVhZjA4OGQyZWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_35f2d414048246b785337be3043116e0",
+      "statement": "packages/shared/src/index.ts re-exports the shared modules including protocol, page-content, page-context, background-controller, content-handler, page-reader, and batch-handler.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/index.ts#L1-L14",
+          "version": "repo-lines-v1:sha256:d77b9a3749a19ded81f80482377b5b0bba2345a7350c90d61c357b00ef42ee6e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmZTg1MjU4Njk4Zjk5NTg0NGU1MTJiOTE4NGVjZTk0OGU0NzQ0OWMyNTFkM2Q0N2Y3NzVlZDZjNjNmNTA4MDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxMWY0YmI3NTgwZTg0NjA1NjQxNjgyZTU2NjUyM2M1ZjE1Y2ZhZDZmODkzZjAwOTg0YzRhZTZhOGUyODQyOTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_06f84147a012493aaf9f6d891d4560c4",
+      "statement": "The canonical protocol in packages/shared/src/protocol.ts defines the WebSocketEnvelope with optional request id and a target carrying optional browserInstanceId and tabId plus an opaque payload, the BrijioRole union, BrowserPresence, BrowserCapability, and per-capability request/response message pairs.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L1-L24",
+          "version": "repo-lines-v1:sha256:7b105143ac0f39eb95c244f450ddedc62c33714a150af25af711452e2267288d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyMzM2OGUzODZlNWYwNTE4M2EwYzRkNzE1NGE5NzAxMjU5OGEyZThkOTJhMWJjZmI3MGRjZmJmZjkxODRhNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0OGY3ZWVmNDI0NDc4ODFkM2UwNzRiMzNhOGFkOTM2MDIzMTM2NDNmMmZhYThmNmY2ZDNhNWQ3YmZmNmMxNWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY0NjRjNWE0NTBiMzNhM2Y5YWYyZjg3Nzg4MjVhOGI5YTEyMmQ2ODQxYzcxZDBkMzYyOTUyNmJjZmZmNDY0Y2IifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L25-L46",
+          "version": "repo-lines-v1:sha256:1dd345ef5de6c20f090215d4a79c4c2b3a025638f29fa62f54223db58ec8ff47:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0ZTU1YTgzNzNkY2Y4NzBjOTc5MDdhMWUxNjZlYmIxYjNkMTMyYjljZDllNmY1MGJmNTE1MTA0MjRjYzM2OTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5YjQwMzkyOTAzMmNjNDYwNmFjM2VhN2Q5ZjhjYTM4OWJjNWRkY2I4MDc0MjRlN2RkNzA2N2EwODA0YTQzMWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdhODJjZmZiMGM1ODgyYTA2ZWVjM2I5ZDdjOTI1YzllYTMzZDEwNzA2NTFiMzllOTZjNWZmM2JhYjM1NWMzNTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljMTZkZTc4YjEwOWU4M2FjYWIxYzQ2YWZlMDY4MWM3ZWVjMzhmNGJlMDIwMmYyZmYyYmZjYjFkMGJiMDE1MjgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_361840b9790647dba2500f3742617f2b",
+      "statement": "The Chrome extension background.ts uses the chrome.* namespace and wraps the shared BrijioBackgroundController with Chrome-specific tab, scripting, download, screenshot, and client-side approval adapters.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/background.ts#L1-L33",
+          "version": "repo-lines-v1:sha256:8a822174bdad508be744456a770b9a10be097b6244ead4abb101a40a40564bf9:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MjAwOTY0YTk3ODYzNTUyMmIyYWIwOTBjNjUwNjVkOGVmOGU4NWM0NzMwYmIyZWIwNDYwZDM0YzY3N2RkYmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyNmIzMDIyMTc0NzE5ODA3ZDVlMjcyMDA5ZmNjYzA0OWY2OThmMDM5ZmRlMTA2M2JiMmJmOGM3NmYxYjY0ZWYifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/chrome/src/background.ts#L96-L132",
+          "version": "repo-lines-v1:sha256:514b3cad657c0d39917e38c5368c86a028b68620040acfc4b98157352873721b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5NWQ5OTMwMDhjMjcxOWUwNWUzZTUwNzNjNjM3ZDA0ZDE4NWQ3NTdkMDY1YTg5ODlmNWE2YzM3ODA1YmRlYTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUxNjk4NTNiYTk3OTQwMzVjMmZmYTk1ZTJjZjU3ZTk1YmU3ODAxMGUzYTZhMTgxOWE4NmE1YTM4MDBhODg3MDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxNGIxYzZhMzQ0ZWNjOWRjZWE0NGQ2NWJjOWJiYTc3NWQwMTZjMGI1MzI1ZjI2ZjlkMjY1NjBjZDc0OWY3YTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d7259f575d204e6da2f135cd96e77558",
+      "statement": "The Safari extension background.ts uses the browser.* namespace (per ADR 0019 and ADR 0051) with MV2 background scripts and platform-specific persistence, wrapping the same shared controller with Safari-specific adapters to reach Chrome feature parity.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/safari/src/background.ts#L1-L34",
+          "version": "repo-lines-v1:sha256:77465e715183e606b1cdcf9b2a26b58c1aa6063c36d7c18eca71b40354685504:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MjAwOTY0YTk3ODYzNTUyMmIyYWIwOTBjNjUwNjVkOGVmOGU4NWM0NzMwYmIyZWIwNDYwZDM0YzY3N2RkYmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIwNzk2OGZiNGQ5NjFiNDYxZWFlYzQ5YjY2ODBhN2QyOWMwMmI3YTI4NTM1NmQxODQ3ZDgzNWM5ZjE0ODMxYTgifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/background.ts#L46-L58",
+          "version": "repo-lines-v1:sha256:d96dab5eea5a76cef5427d1139fca81be7934f4175fa0b034bd16f9fccca9e2d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNDMwYzYxY2ZhZGM0MjE4YzY1MWNkMGEwODE2MzJiYjA1YmRkMGMyZjQzMDZkYmU3NmQ0MTY2OTdlZjMwZTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxZWQ5NGVhM2FmMWI3YmI2NDM5Mjc5MjQyNzdhMGRlMzc4OTM2MDIzMWFhZDE4YTEyY2NjZmRlNGExZTZkYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJkMWY1ZTcxYjM0NDIwMzFkOTQ1OWE0OWQ2YzU3ODg0ODE3MTRhMzVkMmUwYTVhOGYxOTNlYWVjZTFjMWRiMGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExNzMxNjUwOGIwOTY1OGMyNTA1MmI2NDVmMjJiMmRlZDlmODM5OTMxMmNkZjJlZjU5ZmU0MTVhMTMzYWVlMDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0be34ddbc5084209a6f071a45b50f965",
+      "statement": "Ownership is layered per AGENTS.md: shared protocol and browser-agnostic behavior in packages/shared; relay authentication, presence, and routing in servers/websocket; agent-facing tools, resources, prompts, and skills in servers/mcp; browser-specific integration in the Chrome and Safari extensions with thin adapters and shared behavior kept shared.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L91-L98",
+          "version": "repo-lines-v1:sha256:d2023123b60cd45722e501e2cb59ca676d099257f4a3f4762e22ece526d9c7b9:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWMxMzBkY2Q3YzU5NzcxNWZiNzcxZTc2YTY4ODg2YjgyNjhlNWQ3NDI2MjMwMmY1Nzc2MzUxODQzZGFiYTE0NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWQzM2YxMGFjZDY5MDRmNjczNmU0MzFhNjQyNDU0ODM4ZjNhYWQzZGYzMzAzOGU4OWE3YThhOWViNzI4NzA4ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjJhZmU3NDlhNTE0MjQ2ZDE3MmI4M2IzOGQxNmQ4ZjdkODljNjBkODU3Y2Q2OTMwNTQ1MTAwZGYyNjI4NTQ3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjNmMDU3MGIwOTU0MmYwZjM3OTEyYjRiMmI2MWFhM2M3NDFmMzMwMjg3OTdhYzM1MGQ5ZTQzNmQwNmRmNWMyYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_452d479406b14419b8750d44e91cab58",
+      "statement": "The cross-layer change path for protocol or browser capability changes is: shared protocol -> WebSocket relay -> MCP surface -> shared controller -> Chrome adapter -> Safari adapter -> integration tests.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L100-L104",
+          "version": "repo-lines-v1:sha256:ed3d2ff53e053f6d148e6b48c9f894935deb8bc63d0cfd23538de72417a6d720:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzYyMjZhMzU5MTZkZjIzOGJmYjU4ODJjZGE5ZjU2MmYyZmFjOGY4Njc5Yzc0ODY0Nzc1YmY4NzE3NzcyNWQ1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmM2MzhmMGU0ZDlmZmIxNWY5NWE4MjJiMzk3NzQ3NjEwYjcxZmE5ZjY2NDljZmI1MWI1N2I2MzhjNDFkMTVhYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTE0YjMwZjJmOTliZTllZWJmNzU5OGMzNWUxZWZkM2RjNTkzMjdhYjBhYjRiMDc4MzU3OTAzNzU2ODAwZTg0OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmQ3OGQ5ZTZkOGVlYTVkYmVjYWRiMGI3N2I4ZDMyYmViMTZmOTU1MDRjNzI3ODg5NDg0OTE0NWI2NTM0OTU2MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6d487e70ec6848b084035a47df417284",
+      "statement": "Browser calls use explicit per-call browserInstanceId and optional tabId targeting with no hidden selected-browser or selected-tab session state; when tabId is optional the documented active-tab fallback applies unless an accepted ADR changes it.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L106-L110",
+          "version": "repo-lines-v1:sha256:0b835225d9a111bec32dd07d58f45615c651b3b33860aed269ba44975c94263f:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWI2MzRmMWI4YWJmNGE3NzViYjY3MTUwNzBjMDliOTU5MjNkYTQ4OWRhODY2MThiNzdkY2JkNGViNDk4ZWI3NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODcxMzE5ZjkwYzI4MWJjZDlmMGMxNGRhZDc4ZDFmN2MyY2E4NDVjNzYwYWRkNjU0NjIzMWMwNGYzOTE3MTdhMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTc0NTE3YTg0ODc3ZTM4OTcyZjEyOWM4MjlmM2Q1OWQ5MGRlZmFjNDFhMjdjNDhiZjdiYWU1ODk3ZjdjMTI4MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjgzMTY5ODdhNDM3NjY3YjM2MDNhOGY2N2U2ZDZiMWE5YmMzNzJmNTBhODViNjQwZWQyOTIxODEwYWRhNGE5NiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b7368a468f944364819b0bdb52aa51e3",
+      "statement": "ADR 0060 (Proposed) adds the list_tabs tool, an optional tabId targeting parameter on all tools, and a content-script indicator on the controlled tab, preserving per-call targeting and Chrome/Safari parity.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0060-explicit-tab-listing-and-selection.md#L10-L16",
+          "version": "repo-lines-v1:sha256:2c86d9844463d5dbc22a69f0e9d9f723f14f8c6ca6636694924cdf59efd6157c:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQwMDU2MDBmMTk5YmM1MjIyMDAzMjNhNGVkYzIzZTVkODM4MjEwMGI0ZTcyODJkYjcyNTBmZDVjODQ5MGY5OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjc4MTBmZTIwZTUzMmU2YWUzMTE5OTU3MGViZWQ2ZTQxNTVkNjgwMWNkNTMxYTNhN2RhZDNlYzY5ZjBlMmM3YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjcwNmYzMWM2NWFiYjZjNzUyMzU2NDVmYzEwNTZkNGQwMTdkN2U2YmJhZTdlY2NjNTJmMzUxZmI0OGJjYzNkNCJ9"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0060-explicit-tab-listing-and-selection.md#L24-L33",
+          "version": "repo-lines-v1:sha256:c70280f2d057d753f9058f40b0c3b76dbc13cb1607e098a884e0d0b87d1d98dd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk2YjdlMWMzMTExYTg0NWYwNzVjMWUxZDIyZjczOTZlNTM1MDMzYmU5YTViMzAwOGU0NzlmMGViNTU3ODJhNWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxZGI0MTRhYjNiMmNkYjUwODg1M2QwOTQ1NDNjYzNkZWE4Y2VhODM1NDIxZDI4ZThmYzZhYTY2NjhhZTVlYzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4MzdiNWE2YzE5ZGNiOGMwNTQxNmQ3MDRkY2FjZTM1NTcyYjVkYTk5NTJjZDYwNWZkMWQ4ODVkZmVhZWM1NDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVhNWQ2Mjc5ZjQwOTc2MmJjNTJlMjNjNzNhYmE3ZDc2NmQ3NzJiNGIyYTU3OTRmYjMxNDdhZTc2MDA0M2U3NDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8ce044ca102648d9b0613200f8353507",
+      "statement": "ADR 0062 (Proposed) threads tabId from MCP tool input through the relay to the extension's chrome.tabs.get / browser.tabs.get with a backward-compatible active-tab fallback when tabId is absent; before it, tabId was accepted by the MCP schema but silently dropped at the extension.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0062-thread-tabid-through-action-stack.md#L10-L16",
+          "version": "repo-lines-v1:sha256:c692edabf47db1ff27bd9cec013fde8ca078dcd90119947ed85bf376414d83bd:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU1ZjNhZjI4ZmYzNDYwZDc4MjY3NGM5NDRhMDUwNTZmYTQ3YTE5ODYwNzZmY2YzNjY4ZTY2NDVlNDc2NWYzYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGM2YzQ2ZjQ5MWJlYjViOGYxYjU3NTFhZDllYWM0YmU5ZDk2MGQ3MTU4NjkyNDQ5MGQ3NDU1ZTBlYTNkNTFhNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzhjZjhiZjYxYjc5NmQ2NTM0YTg4MTZhNjlhMzNiNWVjM2JkOTYyODhkODMxYTk4M2VhODI5MzAwYzQ2M2QyMCJ9"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0062-thread-tabid-through-action-stack.md#L18-L37",
+          "version": "repo-lines-v1:sha256:014b10e356fb4b29be9bb8a87e9c5c42ec3dbae32395cd64ad1836982e1df5f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxOWRmMjUyMWYxZDI0ODNkNTUwYTYwOTIyNGI2YWVkZGY1Mjg0YTg1ZmMwZjhlYWQ4YzVkZTk2NmI5NmY5MTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmM2QxNGI2YmFiMTI3Y2JlYjM1NzJkMDU1ZDk1OTRmODM2ZTUxMmI4MDIyMTFhNDNlOGZmNzQyZjIwMDc1NTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkYzMzM2FjMDMyOTFlOTdhMTIxMjJkNjRjMGUxODk3Yjc0YTAwZDAwZGM5ZTg0MTc5ZGIwNjFjYjE0OWQyZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlmYmQ2Y2MxMDViNjJhZGJkMmU0NjcwZDU2MmI1MGQ2MTJiODk5OWU2NzA4MDVlMzcxZWMyMmY0NzM2MjU2MGMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_afa5e842686540e5b779986b88ed83f9",
+      "statement": "ADR 0063 (Accepted) adds the open_tab tool and open_tab/open_tab_response protocol pair, letting the agent create a new HTTP/HTTPS tab and receive its tabId for subsequent targeting without disturbing the original tab.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture/decisions/0063-open-tab-action.md#L10-L16",
+          "version": "repo-lines-v1:sha256:29feb2c1fa3f8b636e84e5a9d52874f603c6fcc41e6497348502e39badbaccef:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzFjNDJlMWVhNDA1Yjg1YWQ0NjNhYTM5YWZlNmNkODg0Y2YzZWE2MWY2Y2YxZTQ1MjIxZWQyOWRjNzVlYjQ4MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzVjMjZkZGJjZWRlYTE1NmFhYzkyZTQ3YWRmODIwMmE3OTk4NTY3YTBiMTJhYWFiYWU3MWEzNjBiNjVjMmQ2MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTMwYjRkN2U5NzkyOWU1ZTMyNjhmNTM0M2E1OTc4YmZiMGM2ZDAwZmZkNjg3NWM1NzYwN2UxOWRmMGNmMWFhZiJ9"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0063-open-tab-action.md#L18-L35",
+          "version": "repo-lines-v1:sha256:04e579c357dd12b17e2c5de14ef812a5641d4d60d9ece2af81f7008384c0fc63:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMyOGIwOWU5NDJlMGUyYzBlOWVkOTA0ODkyNmY2ZDc1NDlhOTMyYTY1NGY4OGI4NjUwM2Y0OGRjOTk2ODkwNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1NTUwZjI1NTEzNzBhNzQ1MjM2MjcyNTM0MTM2NmFhZDM3ODM2MDhmZWY4OWUyNDEyNDNiOWRjMTYwMmJmMTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAzM2M0NDM0YTU0NTI3NjU4YWViMDU2OWY1OGY1ZDNlZjAyNTgxOTk1NDRkNDZkNWFjYjI4MTE2MjMzNTYxMDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQyNjFkZDI2MDMzZjU1MDJiZmU5ZDk5OGEwZjllMjAyMmNhM2E0MzkxMDcwZWFiNThmM2Y4YmQ5NjY4OTNkN2UifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4f602679f75042969a5fbf1c8e86bc7d",
+      "statement": "An ADR is required before implementation when a change alters a product capability, cross-package protocol, architectural boundary, authentication or trust boundary, or browser routing/targeting semantics.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L61-L79",
+          "version": "repo-lines-v1:sha256:5556f81999357bc6ffaf683ea14034cb4b44614e4202c58a077b98f4b44eab0a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMjYxN2MzNmJhNWNkYjVkYTM5NGNjOTE1YjM1NWQyMGYwZjQ0Nzc3M2RjMjlhNzk1ZGZkMTdmZGFlMDJlMGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3ZTY1YWNlNmFhNmIzZmQxYjRiNDc0ZmFjZGYwYWFlMTMwNDQ2YmMyYjgzZTg3NjcyZDY5MmFlNjUxNGVhZDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmN2IwYmY0YjU1ZDA2NmUwODg5M2RmOGQ4ODhkMDhiODIyMzE4OGZjZWFlY2I3MjlkN2IxNGFlZTQyM2NiNmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIyNGI0ZWI2NDdkZDdiNTE3NmFkZGE0ODczMzhmNmFlNmY0MGE1NGYwOTNiNmJiMTdlMDMyMzU3OTE4MGZlM2QifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-26T14:40:59.176Z"
+  }
+}
