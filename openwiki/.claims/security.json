@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:ec4522c79af0ece8a513a963d6ec061b0bcf84351c1dab801d5b722784dffa45",
+  "claims": [
+    {
+      "id": "claim_c4687f81a6504a1dbf6148817e1f6893",
+      "statement": "Brijio's request path is a fixed, separately-authenticated chain Agent → MCP Server → Brijio Relay → Browser Extension → Browser Session, with distinct trust semantics at each hop: the MCP server validates all agent requests, the MCP server and relay authenticate with separate tokens and the relay does not inspect payloads, the relay and extension authenticate with a pairing token and the extension does not trust the relay for confidentiality, and the extension reads page content as structured data without executing it.",
+      "evidence": [
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L36-L46",
+          "version": "repo-lines-v1:sha256:cb16ff0eaf5f7311ad3b5256a6c78b067fd3e8286cb80b8e3d7fe58cf430520a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI4M2YyOTg1ZDQ5MWNiNDg3ZWJkZDI2Y2Q5NWI0YTc4MGRhYmQxNjYwNDM0Nzg0NGMyNmM0NjYyMDExZTkyMTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE2OWM3NGJkYmI5ODFlNjc2YzU0OWZiYWEyMzQ0YmVmZjkxY2ZlM2EwMjYxMDRlYzMxMTVhODRiZWFhYTk5NTYifQ"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L48-L53",
+          "version": "repo-lines-v1:sha256:e038e92f5f9e8c04c6cfd48930d5487d4c349407c32bbfa4b3bb9a71df835ea0:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2FjYzFhMGEwNjgyY2I1MWIzNGIzYzY3ZDZkMGU3M2ZmOTk3NjYyZWI2YzMzMGIyMjhjYjQ4ZWM3OWY5MzY3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjQ1YTAxZWQwZmM4MzMwMjQyZDZlZDYwMDE5ZjQ2ODc3OWNkNGNkY2Y0ZWZlM2M1M2RkYjdjMTYyYmNiMTFhZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWRkNjMzMWJiMTNjZmIwZjFmZmZkODI4ZDUyYjViOGJmOTYxNTBiMjg4Y2RlNjU1NWUwMTU4MTM5NDY2MGE1MyJ9"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L9-L33",
+          "version": "repo-lines-v1:sha256:6b939a77788d34178d54a8f28cb114cd703aa04b4f23278e53f8b2558dc889d8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxOWI4YjBmYjI0MzUzZTBjYTNiYTA2Mzg5YzE4OTU3ZmQ5YjdhNTFiNmE4Mzk3MWNkNDhiNDgxYzE0MTRmMTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmNjg1ODNlMjM0MTY2MDRiNDQ5ODY4MWE3NzIxMzU2ZDY1YTljMmYyMjVkNzc5ZjI2OGEwOWM2NGQ2MTEyY2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_798833a105e74a02b4bb0a09c5e48e82",
+      "statement": "The relay routes messages between authenticated parties without needing to inspect message payloads; end-to-end encryption is planned but not yet implemented, so today the relay is trusted only as transport (not as a data processor) and E2E is defense in depth.",
+      "evidence": [
+        {
+          "resource": "repo://docs/security/THREAT_MODEL.md#L35-L39",
+          "version": "repo-lines-v1:sha256:1d7c44488c21bc3b9f07457c21b24b6ffcbd86fa4ca1a4d98f8d0f3bc7b33348:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzRlNDMxODUyN2UzZDgwZGFkN2NkZDUzZTY1NzNjZDAwMmUzNDAzYzBlMmQwYzIxNWUwYmJhNWZkYjAyM2Q3MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODQyMGYyZTMwNWY0ODczNWZlMWNmOWViMTNmYzBkZTZkNDY1YjY4MThlNzEwZWE5MTEyMmIxMjM0OTAxM2VhNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTY4YmQ0YzY5MDhkNTc5YjgwMmQ4NDE5NzVkMDViNjhjODNiNTc1MWI1ZmE4NGE5NmNlMTkxOTE1YjdkYWQ1NCJ9"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L21-L23",
+          "version": "repo-lines-v1:sha256:9c8426815783f4ed90b0cfd9f9ccef62209add54aed15cd6b616bf8c239fae4b:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2IwYzg4YTg4ZGE3Yjk2ODhlZWM2ODExOGU4OWYxMzEzOTFhN2M4ZjJlNThkNDk5MTQzZGFlZjllYmY1NjgwYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjAxMjVmYzRhNGZiNDMxMjZiZGFhMTE5OTkyYjM4M2Y0YTE2YTViMzk0ZThlMzVmYzE2NTBjYjNjYTUwMDBiOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTYxOTJhMDIzZWM1Zjg3OWVmNDA2OTc4OThkZTQzMDg5MDg1Yjg5MmFlZTA2NTk5NTFmNTEwNDhlNGFkODU3NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDZjYTBkOTAwMmZlNGYzMWZhZjc0NDE4MzI0ZDc5MDAxYWZkMGVjYjBkODMzYjJhN2NhYjI0Y2FlMjQwNjQ5YyJ9"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L38-L43",
+          "version": "repo-lines-v1:sha256:148d6d813803355dbdb192b44e7e73cae7b371a7ec76818400a8c7aca3805d80:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTM2Njg4MWFjODhhMDQ1YTQ4ZWFkMzg0OTYxNTFhNzMwOGE1M2Q0M2VlNjI4ZjYxMjc4YmU3MDcwYzg1ZTVmNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmIxYjFlYTI3OGJjNWJmODc2NjkwZTg0OWQ5NTRlOTVjMGJkNTE2MWI5ZWIwMWE5NzU2MTNmMjIzZjRhYWE0NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjU1NGI2NDA0ZWI4NTFmOTQyYmM1NjUyMzQ4NzRlZTE2NWQ1NjIyZWFkNjAwZTQ0ZWRhZTdkYjY5MGM3NjJjZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6a2feb31919347649ae1b6c0876ed106",
+      "statement": "Brijio's stated security goals are to protect browser sessions, avoid credential exposure, minimize unnecessary data transfer, reduce trust in relay infrastructure, and maintain user control, realized architecturally via explicit request/response flows, no continuous streaming, user-controlled browser connections, and progressive disclosure.",
+      "evidence": [
+        {
+          "resource": "repo://docs/security/THREAT_MODEL.md#L15-L28",
+          "version": "repo-lines-v1:sha256:917f46b5a2fec6d3b09d83808398f7c1658d6fbe273625241a42d79f09d601d9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4ZDE4ZGNmMGVhYWQzNmI1NDM5ODJjZjk3OGI3ZTQxNGM5YWFkNTllZDUyN2ZhYjBmYTIxNzkzMGFlNDdkOTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzZTE3ZTVlZDk2NzA3MWRhYTg4MDZjNGQ1ZWFiOTYxZTIyM2Y3YmVjOWE3NTg2ODBjNjgxMTIzY2Y5NDEyYzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdjNzc1OGIyNjVlY2VkNWQ0MTM4Y2Y0Njc5ZGI2YjMxNjQ2MDM3MDk0NmYwNDNkMGFiYWJiNDQwOTIyMmJjNjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVkMGIyZDZhMDY2NDg2MjRhZDI4ZWI1ZWY5NTAxNjhmZDUzNGRhMThmMzY3YWU4NThhMjc5ZTYwNTNmYTNiMDYifQ"
+        },
+        {
+          "resource": "repo://docs/security/THREAT_MODEL.md#L6-L11",
+          "version": "repo-lines-v1:sha256:1497f685771379a2f468d5f9ea694f565606bb19b75f9e0f296c1a319cfe457f:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDBjMjk4NmM2MzI3ODJhOTZiOGQyYzk3NGNjZWFiYWRmMjFiODM1OWViOTc1M2U0MWZjZDQ5NmJjYzNlZmQ4NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjA4MmRkYWJhZGNmZmQ4YzVjNjM5YjlhMjk0N2Q2MmM3YWQxNjE0YTc4NGYzNDdhNzE4ZTc4MjVlNzg3NWYwNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2M3NzU4YjI2NWVjZWQ1ZDQxMzhjZjQ2NzlkYjZiMzE2NDYwMzcwOTQ2ZjA0M2QwYWJhYmI0NDA5MjIyYmM2MiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_375539683f2f49fab58ef4cba14eecf2",
+      "statement": "Brijio's threat model names four attacker classes — malicious agent, compromised relay server, network attacker, and malicious website — with architectural mitigations: explicit request/response and no continuous streaming for malicious agents, content-blind routing plus future E2E encryption and self-hosting for a compromised relay, TLS plus auth tokens plus future E2E for network attackers, and least-privilege permissions plus read-only structured (non-executed) content for malicious websites.",
+      "evidence": [
+        {
+          "resource": "repo://docs/security/THREAT_MODEL.md#L13-L47",
+          "version": "repo-lines-v1:sha256:63d976ec814153aee521f56320b125494e0a313d2a3151e17befcdbd351e926a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2MjcxZjVlZjhmODA1YzIwYWVlZDMwZGRkZTRmZjU5MmE3YTk0Yjg3YTIxNTJlY2U0MGFmNjE5ODYzNmViMzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVmY2IyYjg5M2E0MDhjN2IyODkxZjE0ZDIxMDA3YjU2Mzc0OGU2YmY1NzI0OTlmMzk4N2RiOWEyZGE2YmI0MDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEzMzNmNzZlMzI3MGUzMGUzMGNjNmM0NDY3ZDYyYzcxOWNmY2YzMDUzY2JiOGE5NzgzODg0NjdiNjkwY2JhYzUifQ"
+        },
+        {
+          "resource": "repo://docs/security/THREAT_MODEL.md#L3-L4",
+          "version": "repo-lines-v1:sha256:34efe72309e83987ee1fb34da1ed3c16afd5e7de3401be9907944c2597d9af02:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzEzM2JiNjRkNWJiOTg3NGViZjk3Y2JkNmJhYzYyNzQ5NTZkZTI3M2ZkMThjZjY5N2ZmMGUwNzAyOGQ5MjY5MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmQ0NTJhNGI4ZDNmNjQ5YjBmNWQ3NWVjOTk3M2RjMDNlNTFlMGYxYWQ2NWViNjBhMzI3Njg0NGIzYTg0OThhNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmM0YWM2MjMyMGJiMjJhOGNjZTdmZjRjMTc5YzkzOTVlODc3MGJkOTllMTRjYjQ2YjgyNWFjNTljYTZlYjBiOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6ba330f99558409580c4b389c3d28f35",
+      "statement": "Client-side action approval is a security control: the MCP server marks approval-gated actions and the extension requests explicit user approval before executing them; approval state is held only in extension memory, scoped to the active tab origin plus action type, and cleared when the bridge disconnects or the extension reloads.",
+      "evidence": [
+        {
+          "resource": "repo://docs/artifacts/client-side-action-approval.md#L1-L9",
+          "version": "repo-lines-v1:sha256:3c063ad3e3adbab15ee40d02a109616749405be4f2d73cfed1604ccbbb84ecd5:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWJiZDdlM2IxZjM4OTExMGZmMDY1ZjE4ZjQzYTIwZDJhOGVlOGFhZmQ3MjFlMDExYzE1OTIwMDA4MTZjMzQ0YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2RmZWU1ZDcxNmUzNjQ5NTcxZDQ2Y2VlMzg1MjVmZTFmZDkyMTgxYzEwYzQ0YmI2MGQ2YzgyYTBlNDJjNzg5OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGUyNThmYjBmMjA4OTE4MGZjNDExNmI5MTFhOTY0NjE5MGY2MTYxZWZkZDA5NzdiM2E0YWYyYTAzZGUxMWIxZCJ9"
+        },
+        {
+          "resource": "repo://docs/artifacts/client-side-action-approval.md#L11-L21",
+          "version": "repo-lines-v1:sha256:ed89c4f37f71e8924c313ca36cdb9d8cd8d8e490fd85a286813f4a79295613d2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmOTFkNmRlZjI5N2MwY2QwYTczMjQ3NTY2MjY0ZjdhODQzNWE5Njc0NmMxMmMwNDVjNWMwYmM3NjdjZjcyNDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyMTgxNTVkNzBlMDQ3NjM1ZGQ1ZjYzYjQzMzA5OWVjZGYwZDYxMzExZmU4NzYzNmU0MGJhMDU5MDk2YzJiYTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc2ZDdjNzYyOTBhZmRlYjc2MmE0MGU5ZTk2MmI0YWYyOTQxMDhjYzk0Y2I0NzcwZTY5ZTU0OTliMTBjYmI5YWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJiY2FlMmE5ZDk4Y2IwMzQwYjI1ZDcyNjU0ZWI4YmZhYmQ1ZDE4ZTA4NGE1MDI5MDNiMzM4ZTNjNmFmYmZmNWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_80623c6fa1fe4ef69373d9ec3424de9c",
+      "statement": "Brijio's explicit non-goals, framed as product boundaries rather than missing features, are: no cookie export, no session cloning, no browser mirroring, no continuous screenshots, no continuous DOM streaming, no background surveillance, no credential extraction (password fields return browser_error on fill attempts), no MFA interception, and no browser history collection.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L41-L51",
+          "version": "repo-lines-v1:sha256:29cb4bb58c03e329bacbb8489d9d3b1cdd16143c0d90c8728a5bfe0922b12d10:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5M2VkZmNlMWQ5MTk2YzA2ZDQ3NmMyNjVkOGU3ZDQ2NTgxNDMwMjdmYmY0MDlmYTQ5MDE5YTcyMzE4NWNmOTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3YjJiZDdmNDY4NTA1ZTI1NDkxZjQ0NTEyNjIyZjFiODEzMDliZWVhNjIwYTdjYmRmMjI5MTUxN2RiYTc1MDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM1N2MxYjk0YTI1MzFjMmVlM2JlZDRhYjM5YjE3YzdkYmIzMjgxY2E5MjNkYWMwYzQ2MzVmNmNjYTdkMmJjZDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMyNDZlOWY1NTgyZTViNDEwMzU4NmViOTg5N2JkZTcyN2MzMzEwMTExNjIwOWZkMWVlMDRhMDE3MGYxMTI5M2EifQ"
+        },
+        {
+          "resource": "repo://docs/project/CAPABILITY_MATRIX.md#L183-L195",
+          "version": "repo-lines-v1:sha256:3c08f6099424c171e338e18b0de07c70157f97f758741cddad3ce47e22c6acb9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhZTFmNWI3MGNiNGRiMDU0OTFjNGIxNjY0M2MyY2YyMTNiMmI1NzA0NTNjOTNlZDU1MTgzNmExN2ZkNDhhMjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5MTlmNDc4NjczYzlmNjM1ZWNjYmU1OGU5NzI0MTczOWJmYmJhMTdkMWRjODk0YzBlZTI2MWI3ZjVlNzA2MTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRlZDRkZDJkMTc0Y2VmMTAzYTk2NzU4NDUyYThmMjE5MDA1MTE1YzcyOGI5MWE3OWM4NzVmMjI2YmU1ZTU3MmQifQ"
+        },
+        {
+          "resource": "repo://docs/security/SECURITY_GUARANTEES.md#L10-L48",
+          "version": "repo-lines-v1:sha256:b99325d0ce883a3e9f76b8a585fad9d185209deedd4f0c1412bdab2d175ecf49:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzODYxZmVjY2RjZjFkYTBkNzMyMDVhYjI2MjY2ZmYyZWFjZjU2MWEyYmQ2Nzg3ZjM4MzdjMjUwOWMwZTI2MTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2MjRjMTEyNDEzY2ZkYjBkZDIzOWYyMzNlMmZkZTJiZTUxOWEyZmQ0OTA3ZWQ3MzdjYjIyZDdiN2Q0MTNlMjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fc7944b8099e4501b941e9c545615135",
+      "statement": "The extension authenticates to the relay with a pairing token while the MCP server authenticates with a separate MCP auth token; browser identity is placed in the pairing token and agent authorization in the MCP auth token, so the two trust domains are deliberately separated.",
+      "evidence": [
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L18-L23",
+          "version": "repo-lines-v1:sha256:a39196e545fae34f2a01b98d1bd55f3b3b5849156c33a765fd931d4b281f89c2:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjAxMjVmYzRhNGZiNDMxMjZiZGFhMTE5OTkyYjM4M2Y0YTE2YTViMzk0ZThlMzVmYzE2NTBjYjNjYTUwMDBiOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWFiNTBlOTcyNGEzMzljM2Q4NDUxZjgwMjllZDY0OTg0NTc0ZmE1NmVjNzJlZDE2ODRmY2FlODk1OGM2ODc4ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDZjYTBkOTAwMmZlNGYzMWZhZjc0NDE4MzI0ZDc5MDAxYWZkMGVjYjBkODMzYjJhN2NhYjI0Y2FlMjQwNjQ5YyJ9"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L36-L42",
+          "version": "repo-lines-v1:sha256:7bd923800109255d8f07ce4072846c4c526e6c6eee64231d5d85733a9ebaea3f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTJlYjQxNWMxOWNiNzdmNmNkMTFmYTUxNDc3MjE1OTQxNTdiZDU2YzAyMGRjMGY1ZTQyODVmNjNhYjdiNjY3NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjgzZjI5ODVkNDkxY2I0ODdlYmRkMjZjZDk1YjRhNzgwZGFiZDE2NjA0MzQ3ODQ0YzI2YzQ2NjIwMTFlOTIxMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzY4OGI5OGM4ZmI5N2U0ZTMyYTJjMDUyMDRhNjJmOTljMmM0NmNkMjI3OGM5ODk5MDYxN2VhYWU3ZWNhNDJjZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5b8f1972be1d4b51971e8b89d2b3ece2",
+      "statement": "The user explicitly starts and controls browser connections; the extension connects and disconnects only on explicit user action, no data flows without an explicit MCP tool call, and keepalive messages contain no browser state.",
+      "evidence": [
+        {
+          "resource": "repo://docs/project/CAPABILITY_MATRIX.md#L119-L120",
+          "version": "repo-lines-v1:sha256:62ab1a7d08922f040189a012e36c6dbcb1ad93f7e4657f61460f00dece2a1525:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTUyMjlkM2ViMzM4OWQ4MzRmZDZmNjI5YWMzZWY1Y2NkMzJkNTFlOWMwMWUxMGE2ODJkY2UwYzBlMWE1MzVhYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjMxNmY3YjYxMTVjMTNkZjRlYmNkYzI4NDJhNDM0YzMwMTAyNTBmZjc3NWNiNzVkNGIyMzgyYzU0MmQ1ZTllNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjMyMTIyMzQ4MmFmZDc4Zjg4ZTUxZTdmZjNjNjdmMDVmNGJlOTdjNDUzM2EzYzhjN2Q1MTUyNjhhOTQxNzZmZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTI2ZTE2YzlkMzIzYmExZjM2OTQ5ZWMwYjFmMTkxZGEwMGUzNDkwYzc2M2JkZGI2NTc2OTBjMjA0NzJiMzdkOCJ9"
+        },
+        {
+          "resource": "repo://docs/project/CAPABILITY_MATRIX.md#L188-L195",
+          "version": "repo-lines-v1:sha256:fbe09ce2bebf76f9770b3dc493364adbfe4dabd3bff4da42abbdd4c73933c3ee:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTkxOWY0Nzg2NzNjOWY2MzVlY2NiZTU4ZTk3MjQxNzM5YmZiYmExN2QxZGM4OTRjMGVlMjYxYjdmNWU3MDYxMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDJjYTlkYjEyOGJhNWNiOTcyNWQ2MDJmNzc1ZWQ2OTgzYzJkODQ4YjVlY2ZmMDdiM2Y2YTNlOGI5YTVlYzBlYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGVkNGRkMmQxNzRjZWYxMDNhOTY3NTg0NTJhOGYyMTkwMDUxMTVjNzI4YjkxYTc5Yzg3NWYyMjZiZTVlNTcyZCJ9"
+        },
+        {
+          "resource": "repo://docs/security/THREAT_MODEL.md#L49-L52",
+          "version": "repo-lines-v1:sha256:8a332367a10cb986ca7147c3540389ce7315065aa2c8941e823d4c4048f0d2e9:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWMwMThkMGI2Y2I0ODU5NTlmZThmYzhhZDliODdlMjU2OGMwZTkxNzhlNzhlM2FiMmNhZDllZmM1ZGJmNmFhNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDdhZGZhMmNiMDQ0N2YwMjY0NjhlOWYxOThhYTYxOTM2NWU2ZTAzOWFlNmUyY2IzNDEwMWYwNDE0MzNmZWE5ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWZiMDc5YzlmZjI3MGYxMTJmYTE5NDcwN2FmZjg5ZWVhNjA3ZmU1ZWEyYTBhZDk1NjYwOTg5MTI5YmMyZjE5ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4a8ba0eb80224cdf9232c63ec210e8ee",
+      "statement": "The trust boundaries document sets a guiding rule for new features: 'Does this change expand trust in any party that should not be trusted?', and if yes the feature needs additional safeguards before it can be accepted; changes to auth, routing, browser-state exposure, or page-reading behavior must be re-checked against the security docs first because many design choices are security choices.",
+      "evidence": [
+        {
+          "resource": "repo://docs/project/CAPABILITY_MATRIX.md#L243-L248",
+          "version": "repo-lines-v1:sha256:027bd62111cd02f12aca4f50f7921206c1fdb5213f8a40709f8cb8a73a825585:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmQ5NjNhMWIwMjVhZjRmNmFmMzYxYmQwZDk1ZDIzYmE4MGUwMzE2NDI2YTMwNGE5MWU5MDIzYmIwMzM1MzJiNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjgwMDU4NjkxZDcyNGU4YTBmYjU5MmYyYThlMDBlYmQ4MzI0MDcwMjFkZGQ5NjIzOGMxOTc3MzMwYjE2NGIzOSJ9"
+        },
+        {
+          "resource": "repo://docs/security/TRUST_BOUNDARIES.md#L66-L73",
+          "version": "repo-lines-v1:sha256:7bd820402e7f5965bc866ead6e57ed683096183dcab42f3623b4938fbb9448e0:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzYwZmQ1ZTBjYTljNzFkYjg1ZTA5NTMzMzhmZmRlMGUyOWVlZDUyMzg3MzU4NmZmMmQzMTJjNWI1N2NmNTM2MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGIxNjNiZGNmMTYxNjc3YzcxNDA0ZTNiMTFiODlkZWJjZTFmYjZjODM4OThhMmI4ZGEwZDBmODU4ZTM1ZTY2ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T15:05:36.942Z"
+  }
+}

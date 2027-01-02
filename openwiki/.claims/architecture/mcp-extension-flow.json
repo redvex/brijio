@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:0905c5aecc0e2b78b8885aa5e38390bee5d0ef7aad08ee1f0b4c356db3868db0",
+  "claims": [
+    {
+      "id": "claim_836ab34b57564479bdb3f528f2c1fa70",
+      "statement": "Tab targeting is per-call and stateless: each request envelope carries its own target.tabId, the extension resolves it independently, and BrijioBackgroundController never remembers a selected tab between requests, so two concurrent tool calls can safely target different tabs. When tabId is absent the shared page-reader helpers fall back to the active tab via tabs.query({active:true,currentWindow:true}).",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1783-L1800",
+          "version": "repo-lines-v1:sha256:8daac2edfe40b3d6edb84a6e0036847c056c22b8bc5b0143ca79ab1926fba0e7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU2OWJiZDIxOWY2NzkzZmYxYjRlMWYzZTBlMjZiYjE3NzM2MzhlNWFjN2Y3MDc4ODVlZWU3YmYyYzQwMDg4NWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-reader.ts#L113-L147",
+          "version": "repo-lines-v1:sha256:0b50418a6d101f0f9800441f926e93c9b2b91d83fc2bda2dc1c18af8a5a8db86:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkMDY5MDBjMTUzZTQ2N2RiYzNmYmNjOWM1MGNjZWFhODQ5YjVjMWVkNGE2MmI0MDQzZGQ5ZjBmMmY5NmZiZjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkNWMzODMzMGE5NTU1MDRiOTAxZGVhZTZhNjQ0YTAyMGIwMTVlN2QwZDFmM2Y2MzYzMjA3YjA2NmUwNjc5YzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjViNDk1MzdkYmViYzRhMTdjY2U4MzBlNzcxNDQxMjNmZDc3MGRiNjBlMDU5MDVlN2ZmMjEzZDgwYTg1MThkNjQifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/page-reader.ts#L205-L243",
+          "version": "repo-lines-v1:sha256:d937d049761438429f6f7bf2325fa05d54186d4efa69ff6ea50961228a6c05ad:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzMjc5NjJiNDM3MjRmM2FkZGJmOTJhYjMxZWJkODZkN2Y2MjY1NWM5ZDE5NTIwZDJhMmJhZDQzNWJhM2NiNDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdhOGY1MGQ5MTUxMzQyNWUwYTk4M2ZkMmM2ZWNiNzY5Mjk2NjY4MTBmODRkOTNlYjRiYmE1ZjE2NzIzOTE1YzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxZTgyNTc1NDM5MjZiYzViODRjMjY4NGQwYzcwY2FkZDI5MmI3NmJmZDkyMGUxMTQzZThhMTVmZTlmMWM0MTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_94e24fe8a7474ab5ac407a082524da1f",
+      "statement": "The MCP websocket-client opens a fresh WebSocket to the relay for every tool call, performs a one-shot auth handshake, sends the targeted request, waits for the matching response by requestId, and closes the socket; there is no persistent MCP-to-relay connection.",
+      "evidence": [
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L698-L803",
+          "version": "repo-lines-v1:sha256:bb8855e6018435cc3c0f7353b3149f3829bcc14857e1523450b4ff90dec305db:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA2LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0N2FiYzIzYjY3OTAyOTJlZmQ1ZGYwYzg2MjE5YTU3YWJkNWRlYzVlOTVkNTUwMTJkZTZkYmY0ZGZiMTI0MDM1IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0ODkzZjQwZTM3ODFlYjg5NmM4MmQwNDZhMDgwNjdhMTFlMzVjZGYyZjFkZmFmMjZmZWE5MGI4ZGI2Njc2NDEzIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJjM2NhM2VjMWJhM2Y3MjNmZmMzZTJmZDQxZjQ4ZjE1ZjM4Y2E0MjU0MTIxOTZjNGRjOThlOGQzNDBkN2EzMmYwIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJkY2Y5NWYyYTJmZjQ1NDQyZTEzNWQwNGY2NmZiMjU0YmE3MDEwZWUzMmJlOGIzYWNhMDAyNzNlMTc3ZDA5ZjIzIn0"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L856-L858",
+          "version": "repo-lines-v1:sha256:14aec92443c7ab8bb09cff729050cd16a4efb1cecb1306f8fce64e4fefe968f9:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmFhYWIxZmM2NDhmN2M2MmEyNzVlMjg2NjQzNmE0NjFmNzhlMmEzZWNmYjcxZDYwYjY0NWNjMzkzNWRhNTEwYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzQwYzVkM2RjM2E3NzMwNzkzYzg5Mjc5NDhiNTU5NjY0MjA3Zjc5YmE4Nzc3M2MyMTUwMDQ0MzE5NjJmZDQ4OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDYzNzAwMTlmMGQxMjBiMzU1N2M0MmQwNjIxZmQ4N2Y1NGFhNzhkMTZhYTdiNWJjMGU1ZjQzMDI1YzU2MzZmYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0471439424e448219b9831092a676c6e",
+      "statement": "requestBrijio adds a target object carrying browserInstanceId and/or tabId to the request envelope only when either is present via targetEnvelope; when both are absent the bare envelope is sent unchanged.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L1-L7",
+          "version": "repo-lines-v1:sha256:afd38d3fa9cef48187dadd86012af68a3ae5644cc7e12e92896874aef1be1dad:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzIzMzY4ZTM4NmU1ZjA1MTgzYTBjNGQ3MTU0YTk3MDEyNTk4YTJlOGQ5MmExYmNmYjcwZGNmYmZmOTE4NGE2MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdlNTc4OGQ1ZDlkNzNkMjRhODFkYmMwYTVhNzRiZmE4MmM5YzNiM2FmOTllNTJhZjc5NmU5MGI0NjhhOGEzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTA0NzM1MTBiMWUwMzY3YmU0MWZjM2YyOTk2YTYzZGU2ZmRiNWQ4ZmI2ZDFlZTY5OGIxYzdmMDllMjRjNTA0NCJ9"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L805-L836",
+          "version": "repo-lines-v1:sha256:638efbd52ea327e6b21d36307596c1aa5c1272f72ae457226aef9960fee95acc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhNGQzYTFkNjg5Y2EzOGI2MWFjYmM1ODQ0YWRlZmI3ZDI2OWNjY2Q3MDJiZTk1ZGQ4ZDJlNDRjNTM3MzJhOWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyYWEwZmY5YmQ2YzIxNGMzNTk1YTY1ZDNjMmJiZDIzZmU4M2FlOWVjMjU2MmVjZjA5N2M4OWRhYThlNGJmZjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_382a3ddd20224f0b95802dfb676d6ea4",
+      "statement": "The WebSocket relay authenticates both mcp and extension roles with the same pairing token and derives a scopeKey as sha256(token) that is the tenant boundary; an MCP client can only reach extensions paired with the same token. After auth, extensions announce browser presence keyed by scopeKey:browserInstanceId.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/protocol.ts#L16-L18",
+          "version": "repo-lines-v1:sha256:a8f99f02da218cabd6e95c9cb7ffc963fa0b303b84f2c3a84212e4155ca2c78e:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjg1NjA4MjIzZTc4NDQzODUzMzQyYWZmMTlmZDg5MDk0ZjZmOTVlYjk2M2IxMDA4MDdmZTc1N2M2ZjljYTljMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGY5ZTkwNDY1YmM3M2FiMzc4MDcyNTRjMWM3Njg1MzBkYWM2MjE5ZmNlYjdkYTgxZTljNzc3OTFhMmFiMjNkMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L164-L200",
+          "version": "repo-lines-v1:sha256:783b6f1dcfc6b9b024100fdf7072e5e9b7d7436d0020e23376e669a2cacc3f95:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2NjA0MzA5ZDkxN2FiMjIzMmFhZGFmYjc4ZDc3YTQ0NjA2Y2YxYWIwZTg2NjVjOWIyN2QwMWIzOTBjZTczZmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1MDEyYzYwZDk4ODZlMzU4NzdkZWU5NmZlZTU4YTQyMGM4ZmExZjc1OWZkMDVjNTRhZjAyYTNlMjk5OTFmN2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcwM2EwZDYzYTFjODIzMDU3YTNhNjMwM2RlMzkyNzc2OTBhZDFkZTc4NjFkMzZiYzcyZTYwNjQwMDIwMjI5ZWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aaa66407323140e2a1f66f7edcf477ac",
+      "statement": "The relay routes MCP requests by selecting a browser via target.browserInstanceId (exact match, or sole browser, else browser_unavailable or ambiguous_browser_target), registers pendingRequests keyed by scopeKey:requestId, and forwards the full unmodified envelope to the extension. Responses are routed back via routeExtensionResponse matching the same scopeKey:requestId; the relay does not interpret target.tabId.",
+      "evidence": [
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L286-L307",
+          "version": "repo-lines-v1:sha256:f60428253fdf9b6cb9e9a8a8d004f22f92ff1b5948ddb8e882c2ce0d98df443d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3NmFlNDYxNjUwNTUwMTU4ODY4NzUwMzNlOTFhZTIwNWM5N2ZhOWRlNmQ3N2VjZjYyNWI2NzIxNzRhNTNiNDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM0MGM1ZDNkYzNhNzczMDc5M2M4OTI3OTQ4YjU1OTY2NDIwN2Y3OWJhODc3NzNjMjE1MDA0NDMxOTYyZmQ0ODgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVlZTkzOWU1ZWIyOTJmZDk4MDBiYTMzMWYzYmMxOTI0ZThjMjNlMTY2MmI2MzRjODQ2ODQyNTExNDQzZDc2MDkifQ"
+        },
+        {
+          "resource": "repo://servers/websocket/src/server.ts#L334-L392",
+          "version": "repo-lines-v1:sha256:6b9983bc135ee93af60a2c5c5cb9db6beb3bac91330e1fb26a2e6811911243ab:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkODAzYzAwYmY4M2JhY2Y1Mzc4NmMzMGNlYjk2MDI5MjAxYjMyYmNjNjQ5YTgxNjM3ZThjZWFmZjRmOTZmMmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQyYzNiMzhmNDllY2M5YWNlMTliNmUzZDRmOGMxMTY4YmJjMWYyYjk5ZmY4ODZjNTc4YTYyMWMwYzU4OTNjYjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFmNDZjZjhmYWRhYzNjYzk2NTQ5N2E1YjU0MWY0ODRlNjMzZmRhYzdhNjQ1NTJiYjYyZDAwODVjZGQ0NDYyMmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_17c99d793b87473bb3a0919dbdb6167a",
+      "statement": "BrijioBackgroundController.handleSocketMessage extracts a numeric tabId from message.target.tabId (string parsed via Number.parseInt) and threads it into page-state handlers (page context, page content, perform action, perform batch, navigate to url). Browser-level handlers (list tabs, open tab, download status/file, fetch resource, screenshot) intentionally do not receive tabId.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1783-L1800",
+          "version": "repo-lines-v1:sha256:8daac2edfe40b3d6edb84a6e0036847c056c22b8bc5b0143ca79ab1926fba0e7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU2OWJiZDIxOWY2NzkzZmYxYjRlMWYzZTBlMjZiYjE3NzM2MzhlNWFjN2Y3MDc4ODVlZWU3YmYyYzQwMDg4NWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L564-L700",
+          "version": "repo-lines-v1:sha256:1ea98ff688102f8edba6d0aff6d00828178cc8b1560d25801e51d0af079a1830:eyJzZWxlY3RlZExpbmVDb3VudCI6MTM3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJkNzg4NWI3ZWE0ZGU0MmQzN2IxYmNhYjZjMzZlZDI1ZTRjMjYzYjljYzkwMzViYjI1MmQzODU2NmE5MzJmMGM5IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJjM2NmMzcwZGNlMjRkYTNmZThiZGNhNTZmOGExN2EzMzE5MWNlOTI5M2ZiYWEzOTlmMmU2NzE0YWRkYzBjMWQ4IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI2ZDk3ZmZhMDdiNzA5MWM5MTg3ZGViNDEwMmNiYTJjZDkyM2ViNTBiNjgwNDk0NzcxMTdkOTcxYzhiY2ExOWRkIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJiM2MwNTFiMTRhMzgzODk0MDM0MDI2ZDk2NjM2N2U3Mjc4YTYyMjg2N2ViMmQyZTY4ZTE1MGE1ZjdhMzhhZjBiIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_672e9c5d93fc4e5fbbf3a88d1c3b012c",
+      "statement": "Adding or changing an MCP tool input usually requires updating servers/mcp/src/protocol.ts (envelope builder and parser) and packages/shared/src/background-controller.ts (dispatch handler and adapter interface) together; the websocket-client builds the envelope from protocol.ts and the controller recognizes it via is*Envelope guards, so both must agree on the payload shape or the controller silently drops the message.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L564-L700",
+          "version": "repo-lines-v1:sha256:1ea98ff688102f8edba6d0aff6d00828178cc8b1560d25801e51d0af079a1830:eyJzZWxlY3RlZExpbmVDb3VudCI6MTM3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJkNzg4NWI3ZWE0ZGU0MmQzN2IxYmNhYjZjMzZlZDI1ZTRjMjYzYjljYzkwMzViYjI1MmQzODU2NmE5MzJmMGM5IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJjM2NmMzcwZGNlMjRkYTNmZThiZGNhNTZmOGExN2EzMzE5MWNlOTI5M2ZiYWEzOTlmMmU2NzE0YWRkYzBjMWQ4IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI2ZDk3ZmZhMDdiNzA5MWM5MTg3ZGViNDEwMmNiYTJjZDkyM2ViNTBiNjgwNDk0NzcxMTdkOTcxYzhiY2ExOWRkIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJiM2MwNTFiMTRhMzgzODk0MDM0MDI2ZDk2NjM2N2U3Mjc4YTYyMjg2N2ViMmQyZTY4ZTE1MGE1ZjdhMzhhZjBiIn0"
+        },
+        {
+          "resource": "repo://servers/mcp/src/page-actions.ts#L104-L121",
+          "version": "repo-lines-v1:sha256:ece2f8b7f3ad681d1df207238547356246e78d0f3251594c5b611d5987050875:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExNTFhYzVkYzM0NDU5Mjc2ZDY2MjI3ZGRmMTJmYmFjNjkzYmU5NGMzZTQ4YzlhYzhhZWQ4Yjk1Y2E2Y2ZiNWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAzMjNiY2MxMzdkOTVjOTE3MDgxYTgwNzdkYWQ2OWJkMmM3MjE0ZDc0MzAzMTFmMjFjZmNjYzQ2OGM4MDI2MDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI2MmZmOWFmODQ2OGI5MzEyYjQ4MjRhMTgwMGE4ZWI2ZWFjNDczZDQxYTliODI5OWQxMjJkNWY5MGNhNDM2MzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhYTRmY2Y5OGMwNzIwZGZhY2U0NjMzOTk3NTQ0M2RkZmVmY2ZkNjE3ZDI5M2U5Nzg5MTNlN2Y1YTQ1ZmExZDgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e7035b44a63f4f25b6272fef7fb3485e",
+      "statement": "Chrome uses MV3 with a service_worker background module and the chrome.* namespace; Safari uses MV2 with non-persistent background scripts and the browser.* namespace. Despite these differences, both instantiate the shared BrijioBackgroundController and share the page-interaction path through page-reader helpers, so per-call tabId targeting works identically on either browser. Safari text-only badges are no-ops for color calls, and Safari downloads are fire-and-forget with downloadStatus returning not_supported.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/manifest.json#L2-L8",
+          "version": "repo-lines-v1:sha256:1655d990af57cc39e0a10a2803e7eb367f1fd3fdd7648220783cdd514a6c1a9b:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2MyNjhiMmZmN2M0YWNhODc2YmRhMDA4MmNmZjI1NTgyYzVkZDgzYTUxOWVlN2ViODE3Zjk0Yjg4OWNkMjY0MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmU5ZTJhMjE4MTVhMWQ1NTk4Njc2ZjY1NWI5YjQzM2RjMzBiZDkyOWFlMTQ4MWMwODg0NDlkOTA2YWFmOTAyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTIxOGRmOWI0MTJjNDY4MWRiODU0MGM4YzBhNGY1ODM1ZDI3NzUzYjJlOTQ2ZjY4NmNlZTFiMGVkNmEwMzc0MiJ9"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/manifest.json#L2-L9",
+          "version": "repo-lines-v1:sha256:eb3c164205a1c1f62faf3710b129ff7fffcaf186132558825cb060dca4331e20:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTU5YzU1YWNkMTM3N2U4ZmJhZTdlNzRiNzgxZWM5ZDliOTA5MGQyYmVjZGJiZGRhNzU3NmEwNzJmZDU4MjVlMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1Y2QyZmI0ZjNkZjg4NDUxNTI1NWIzOTUyM2YyZjhiNTQ3MmJlZWE5ZjU2NmZmY2EyMDRkYjgwMjU2MTA0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTQzZDBjNzJhNmI1Y2EzMTBkZTljZGU3ZDRmYjIwYjFlZDY3NmM4YTg3YzRjOTVlNWI4NjVjZGE5YWQ1NWYxZSJ9"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/background-entry.ts#L83-L120",
+          "version": "repo-lines-v1:sha256:bbbc536e7b556da07eb384d6ee43d35a269631d76efecd7878f4f7ce41908f2c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkNDlhMjczYmFjOTUzMDUzZGNlM2UyNmY4MGMxZTVkMmU1Yjc5ODM4ZWJiODNiNDg0YTJmYzA5ZGE0ZmRjNmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjYjEwODQ3ZDAzMjViZjkzMmI5MDUzMWE3YWYyYWZkMmVkOGVmZmVmYzk3YzE1N2JhMzE1OWNhZGRkYTNhYjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5Nzc0MTJiYTM1ODYzODM2YTZjNDBiOWRlNWE0NDViODgyYzIyNzI5MjIwNmNhYWMyMGY2Yzg4MjI0OTJjMDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdmYjViMjg2NjM1MzAxZDQxNzE0ZmE5ZjdjZWUxMzZjMThlM2NkYTgwZGUwZGQ1MWRlMzhjMmU4ZjFhMTdlMTcifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/background.ts#L191-L238",
+          "version": "repo-lines-v1:sha256:2ff97f066fecd5dfa7c65689bb580eb6c510849701f88513cd06c0657ca61a6c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkZTQwZDkwNDYyNjRkODA1MjZiOTc5ODBjMGEzMjJiMDUzZjVhNTNkZjkyNGUzN2JmZWI1YjUwZTVmNDU0OGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxZmVmNzM2Mzg4MTZlNzlkYWJmZmM2NzRiZGNmOWZkMTQ0MDY4YjEwZjgwNjdkNDY4NDA4MWY0OWU2MDQyMTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU1MmExNzg2ZjBkYWViNmIxNzhlZTFiODYwMGRkYzYyZmRjN2Y4YmRmMmZmZTI3NWE1YjlhMTI5OGE4OGYyMjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3065aff6ae614486bd3323b92d110137",
+      "statement": "The capture_screenshot tool targets the active visible tab via tabs.captureVisibleTab on both Chrome and Safari rather than honoring tabId, because captureVisibleTab only captures the focused window's visible tab.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/chrome/src/background.ts#L527-L562",
+          "version": "repo-lines-v1:sha256:f484d98fc261bb2f4a1a477396d0436888616be34810fccc7c0b5c4c3d845531:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkOWJmZThiYTNlNjgyMGE2M2E1ZjNlMjY1MzlhNWEyODM3ZmZlYWQ3YzAzODA3Zjg2M2U5M2JjYjkxODlkZGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExZjA4Zjc4YTgyNWU2ZjZkOWUxNzQzZWJkZTkxMWFhZjM0YmMyYTBhNTVkZDEyODY5ZGJjMWViZTRiMDFhOTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRjYTllNGUxODg1MWE5ZjczZmMxM2IwNjA4OGQ2NTMzNTEwOTBmZDI5MDJjZjQ5Nzk0NWM2ZTFkOGNkMDAxODYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgwZTlmZmE5YzZjN2RkMmMzYmE1YTMxYjAzMWU4YzEwYmVjODMzM2Q4NzYzZTg0ZjIxYTk4ODkyZTZiMDU3MzkifQ"
+        },
+        {
+          "resource": "repo://clients/extensions/safari/src/background-entry.ts#L165-L200",
+          "version": "repo-lines-v1:sha256:3798167a7780a7e7065677e641999eef09a15aa6d043dec8cd0599afd4b7c8c2:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxZWIzMWNkMWM3MDNmZDlkMDlkMTI3MzEzNGFlMjM3MDc2OThjZWQyMTA1NjI5ZTNlZTYzODA5N2MxNDMwODAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1OTNhYWI2NDdlODg5YmYwM2YwNDIwMzE4OGY1ODFjMmJlMTEwNjkxNDk1OGFiZDc2MmVkNjhjOTg0OWNmY2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ4OGRhZTdkY2FmNWEwMjJkY2UxMmI5ODdlODcyN2FmOTVlNWUyZmRiMmY1ZmIxMTAyM2U1OWRmNTQ3M2UyMmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_41ed24db5ece420ebdc3e96b39f0fd3c",
+      "statement": "Approval-gated actions (submit_form, download_file, fetch_resource) use approvalTimeoutMs instead of timeoutMs on the MCP websocket-client side and run through ensureApprovedAction in the controller, which gates execution on user approval before performing the action.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/background-controller.ts#L1000-L1100",
+          "version": "repo-lines-v1:sha256:5ae5ab09dbf7bbdcd81a5df26eba6f9092fde1d0cdcb5d1d7ca23446f6054f56:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0MDAyYWY3MzQ1NjQxYzBjYmNmZTU1ZTg4ZjIzNmZjMjRhMmFlYzhlYTRjOGRlNmM3MjMzMjc1ZWFiZDMzMmYzIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIyN2ZkOTg4ZjRlNjhjY2NkMjk4MWFiM2FlZDhiYjljZDRjMTU4Zjc2N2RjZjlhMTAyNWI1MGIxZTUzZjk5OTY5IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI2NTYyZDhmZTAyZDU5OTA2M2IyNWI4ZDhlN2ZjNTI4Yjc3Y2M0NWI5ZjQ5MTBiMTlmMjcwN2Y1YjQ4MzE5MWYwIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyNzUzZmQ4YWMyZDI2ODRmZWZlYzYyMjAxYjJlZjMwNTI1ODZjZjUzODM0Nzg2MzgwMmRkYWFkZGQyYzZlMzk5In0"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L225-L243",
+          "version": "repo-lines-v1:sha256:d90cb4ad1ad5c3f8960fe16f32738f3f6193bd76f7d30a8c8dcc3c79897c08d1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmZWUwNWMyYThlODQxMDhmMDQwN2NjZWFlNDkwNDM5ODRjNGFjYzM1ZmZkMjkwMGE1MzRiZDU5YjIyNzZjNGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY1YjBmMzMwZTFkOTM4MGU5NTUxYmY5NzJmN2JkZDZkNTNkYzVlMTkyMGI0YzU4MDQzZGRmODcxMjdjOTQ2OTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE5ZTg0NGI3NjYyNTMzMGQ4NDU0YWRlY2Y5NmJlMmYzODVkNGI3YWY1YjQxMzg4OTc4NzVjNjIzNGM2NmNmMmQifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T15:05:36.942Z"
+  }
+}
