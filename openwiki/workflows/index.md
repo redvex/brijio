@@ -1,3 +1,4 @@
 # Files
 
-- [Multi-tab Workflow](multi-tab.md) - How agents use explicit per-call tabId targeting for reads, actions, batch operations, and navigation. Covers list_tabs, open_tab, and the recommended multi-tab workflow.
+- [Client-Side Action Approval Workflow](action-approval.md) - How browser-mutating MCP actions (submit_form, fetch_resource, download_file) require in-browser user approval, where approval state lives, and how timeouts, session grants, and batches behave.
+- [Multi-tab Workflow](multi-tab.md)

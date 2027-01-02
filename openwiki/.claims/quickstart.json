@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:be6cb20627c5726b5b37c81392516276c05fafcd43e9eb602b54c233ec20b6ed",
+  "claims": [
+    {
+      "id": "claim_4775646ceba2478b81f960fe4e12f063",
+      "statement": "Brijio is intentionally reactive: the browser extension connects only after explicit user action and agents must request browser state or perform actions through explicit request/response tool calls rather than continuous streaming; the product explicitly avoids cookie export, session replication, and browser cloning.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L44-L48",
+          "version": "repo-lines-v1:sha256:b5615bdcff701df843c88a09c78012c2a3c63e5077ca40f23503a2acf11cb110:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTY0M2EwYWM3NTVkM2ExMWM4ZjIzOGJkMDc1YTg2MGI4NmEwYWU0Y2M2YjkzNmI5OTA5NzVjZGY2ZmM4ZmExNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmJiZDc2ODc1ZGIzZGM1OTNkYzkyY2Y2YzliMDBlZDI4YTlhNTlmNjc0YWExZGQ0MmI0YzFjZmJkNzEzZmE4NSJ9"
+        },
+        {
+          "resource": "repo://README.md#L64-L72",
+          "version": "repo-lines-v1:sha256:9b9aa9c5ed1cc0fcff53a1cc1ff461ab2573f4fafe5ee163fe2b5a2066bc700c:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM4YmYyYWI1ZTQ4YzliYWJmZDdiN2NkY2E3YjFiYmU4OTQ2MDJhYTA5YWIxYmVhMmNlMGNiNjRlMTRiYzE4YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmM3ZTE5OTg1ZjEwOWQ2NTk1ODFlYjY5Mzg5YWExNTBjMDlhOTBiNWEyMjQzZmQyZDI2MTg2MWQwNWUyMTk4MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTE3YTZkYzg4YzVjNThiMDQyNDdlZTgyZGRjYjc0YThiMWNmYmU1NGY5MDBiZjI0NTBiZjdlM2U3ZWNiMGUzMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bcb1c4a047034d778ed0537bca429264",
+      "statement": "The pnpm-workspace.yaml declares the monorepo workspace as packages/*, servers/*, and clients/extensions/*; package.json fixes the package manager to pnpm@10.32.1 with engines node>=22.0.0 and pnpm>=9.0.0.",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L28-L31",
+          "version": "repo-lines-v1:sha256:c1673064b9441bc241221b0d6d3026a5c7f2b8665fd3f7ce7d5fd66cd545a3f3:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWY2MDE1NTQxMjJlZmU4NTVkNTZlMTBjYzliYWYyMDMxY2EzZjRhYjExY2RiYTIyZjFlYmM1ZDM5YTc1NTgyNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdlNTc4OGQ1ZDlkNzNkMjRhODFkYmMwYTVhNzRiZmE4MmM5YzNiM2FmOTllNTJhZjc5NmU5MGI0NjhhOGEzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTUxMzdhZGFiNGM1MTNmMWM5Y2IzNmM0MWRlOThkNDk5OTA5ZWRhZDBlYTE5N2VmYjU2MDEwMTgwMDBjMzg2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSJ9"
+        },
+        {
+          "resource": "repo://package.json#L7-L7",
+          "version": "repo-lines-v1:sha256:74c11bdcc2002f83d367fa6f66b432d263f121f72e02aeec2481f8bacddeb41b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzRjMTFiZGNjMjAwMmY4M2QzNjdmYTZmNjZiNDMyZDI2M2YxMjFmNzJlMDJhZWVjMjQ4MWY4YmFjZGRlYjQxYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzRjMTFiZGNjMjAwMmY4M2QzNjdmYTZmNjZiNDMyZDI2M2YxMjFmNzJlMDJhZWVjMjQ4MWY4YmFjZGRlYjQxYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTcyNjBjODk3ODc5MmY1MjA3MzAzMTJmZmE1YTg1NjFhYjc3YTMxNzYyYTJlNjZkMDRmMjIyNmRmNzM3ZDY4NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTUyMGVjMmMyOTU5YmU2NmJjZjQxYTM0MDE1MDdlYzBlZmE3YmM3ZWE1MTliYWQyZDc0N2NkOTdkYzViYjdmMyJ9"
+        },
+        {
+          "resource": "repo://pnpm-workspace.yaml#L1-L4",
+          "version": "repo-lines-v1:sha256:99661f5af286f08d5d66e437f506df6a7e6b191f73541f3a6ce794b9bc204830:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWRiMDc2ZWI4MGFkZTE5ZmVhM2UwYTQzMTk4NmI2NTVmNWZhNTllZDYyNjdlMTA3ZDY4OGI2MWMzZjQyMTc5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGM1MzRlZTJhZmViNGMzZjc1OGM1NGU1YjY1Y2JmOWVkYWE5ODdmY2FhODZhZmQ4ZDQwZDNiY2MxZWNkMzIxMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_021a74d2788642038677b89ab5b7e98d",
+      "statement": "packages/shared/src/protocol.ts defines the cross-package protocol envelope (WebSocketEnvelope) and is the single source of truth for shared shapes consumed by both servers and browser extensions.",
+      "evidence": [
+        {
+          "resource": "repo://packages/shared/src/protocol.ts#L1-L1",
+          "version": "repo-lines-v1:sha256:723368e386e5f05183a0c4d7154a97012598a2e8d92a1bcfb70dcfbff9184a60:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzIzMzY4ZTM4NmU1ZjA1MTgzYTBjNGQ3MTU0YTk3MDEyNTk4YTJlOGQ5MmExYmNmYjcwZGNmYmZmOTE4NGE2MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzIzMzY4ZTM4NmU1ZjA1MTgzYTBjNGQ3MTU0YTk3MDEyNTk4YTJlOGQ5MmExYmNmYjcwZGNmYmZmOTE4NGE2MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjQ5MmE4NDE0MTk2YzQyZWJmMWMxZDdmZWNmZDUxMmVjNGY1MmFjNDc2MDExZDE3MjRmNTBhOTJhMDkxNGQzNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_97ad846023f54163aa6086981dab6f3f",
+      "statement": "clients/extensions/firefox is reserved but not implemented; its packaging, permissions, and user-control behavior should be designed in a separate ADR before implementation starts, while Chrome is the reference client and Safari reuses @brijio/shared with platform-specific adapters.",
+      "evidence": [
+        {
+          "resource": "repo://clients/extensions/firefox/README.md#L1-L7",
+          "version": "repo-lines-v1:sha256:5343cc47a419111f9f4e40dbcd9dc3f5e3edc781178c32b7732c7ebe4470c07a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODY1ZDA4OTIxNjg5YmNjYmM1ZmVhOTE4ZGY2ZWMzZDkzZDZkMGY1NGQxMzAyMWQ3ZmQzODAwZjZiMzU1Y2QwYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDVhZWJkZTkyZjAwYzY5Nzk5OWQzYmRjODY1MTEyYTcyNWRmNjYzODMwZTAyYzk5NWEzYTNiMGUxZGU4NjgxYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2I2NjIzMGYwODc0Nzg5MDcyMTJmOTY2YjljMzYxNGExMDJkOTcyZGEwMDEzZjFiMTdlMzBhZmUxNzlmZjFlMSJ9"
+        },
+        {
+          "resource": "repo://docs/architecture/decisions/0019-safari-web-extension-and-shared-extension-package.md#L9-L28",
+          "version": "repo-lines-v1:sha256:e6055ffc4e8e182444a732ee7a0f9924ae0ee98fc678b8e76fa4530fac7f5f56:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5NWJlODczYmRhMDRlMWRjYmEwM2Q0ZWM0ZDUyNWY1M2MwOWNiNmJlMmEzNDJkZWEyMmMxNDMxNzU1MjUzZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0ZTU4YzlkMWJmNjcxZDhhMGVkOThkZmVkYzEyZTUwZTFhMTRlMjllNmY0ZDljNTNjYjJiYzBhYzM3ZjU2ODQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg1MjQwNDFhMDFkYWIyZTFhODk3OWVlZmY2MTkxNzM0ODY4NjdhYmU4Y2M2ZGI2MDdiY2Q5MWFlOTlmYzVjZDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhZTBjZDg2MWE2NzIyMGMzMTZjN2FhYmU3MWNmMDc4NzUwZDJiMTk3MzY5ZmU2MjJmNDkyMTc4OTlhM2MxYmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_038147ac79ed476197318ac9b485b8a1",
+      "statement": "The runtime request path is Agent -> MCP Server -> Brijio Relay (WebSocket) -> Browser Extension -> Browser Session, and the MCP server opens a fresh per-call WebSocket to the relay for each tool call with no persistent MCP-to-relay connection.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L96-L115",
+          "version": "repo-lines-v1:sha256:1c9fe6439cdad3d5524bc1387c9d328edb7e88fedbdc78fa3698d7b7f758dc43:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiNzAxMDMzOTg2MGVhOGI2ODRhMzU0NTEyMWM3OWU0Y2FmYzA0ZGM2ODhjNzBlMjU2MWQ2ZDE3NTI2YWIwOWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0NTQ2OTUyZDJmYTAzODI2ZjRhNTkyZjkxN2I4Yjk1NmIyNDlhNDg4ODhlMWE3NGI4YzllMmZlYzI4YjhkODciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJjYzU1Mzk5MDIzOGE0NjViMWVjMDdiMTAxMmRjYWM5YTNjZmVkZTE5MmEwYjRmMjNmNTY0OGM3MDRlMGQwNTYifQ"
+        },
+        {
+          "resource": "repo://servers/mcp/src/websocket-client.ts#L697-L732",
+          "version": "repo-lines-v1:sha256:056f50c0bc0c86abdca1ca339e6c7f678fb2f2f18a86ae608f4d34ec1b52d2ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2YzgzODliMTQ1NjMxZmU1Y2VmNGY0ODNlZmIwYTkwYTdhYjk2ZDQ4YjE0MmZmNDA4OWE0NjIxMWJjNWVkN2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5NTk3Y2VlZTM3OTZiNjIzOTYzMGFkODc1NTI3ZTljNDIyMzUxNmI1MTc3ZmY3NDM5N2Q3ZDAwY2RhM2FjZGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyN2RmZjk0Nzk3MWFmZDRmMDQ1Njg5ZTgzODNkNTAxMGNiOWYxMTI2ZDBmOWY5NjU0ZTJmMTMzOTM2OTEyNjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c2347d1ebd5f4cbfb50d3d0ba9817f75",
+      "statement": "The root README and docs/project/CAPABILITY_MATRIX.md are the product framing and product contract sources of truth, distinguishing implemented, planned, and intentionally unsupported capabilities.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L43-L48",
+          "version": "repo-lines-v1:sha256:8ec48088e0439f8c4787d2a8fa3880395ce92bf75cc8f8229d63b6a34540ba03:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGRjOTllNzA4MGM4M2Y1Zjg1Y2YxYmZiZmJiM2E5YWQxZjQ5N2I4MmQ1MjczMzM3MTU1YjlmOTNhNjFjMjNlMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTJhMWY3Njc4ZDFlN2QwMzU5ODQ4ZDgwY2RkMzdkNjBmZGVhNmY0YjAwZjk4NDY4ZDgxYjQwZWYxNWY1NjQxZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmJiZDc2ODc1ZGIzZGM1OTNkYzkyY2Y2YzliMDBlZDI4YTlhNTlmNjc0YWExZGQ0MmI0YzFjZmJkNzEzZmE4NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T15:05:36.942Z"
+  }
+}
